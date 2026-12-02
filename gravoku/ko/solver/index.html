@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>블록 퍼즐 솔버: 블록 블라스트 같은 8x8 퍼즐의 답 찾기 (무료·설치 없음)</title>
+<meta name="description" content="지금 판과 블록 3개를 넣으면 가장 좋은 배치 순서를 알려 주는 무료 솔버. 스크린샷에서 판을 읽고, 계산은 모두 브라우저 안에서 끝납니다. 설치와 회원가입이 없습니다.">
+<link rel="canonical" href="https://dldlstjq1212-spec.github.io/gravoku/ko/solver/">
+<link rel="alternate" hreflang="en" href="https://dldlstjq1212-spec.github.io/gravoku/solver/">
+<link rel="alternate" hreflang="ko" href="https://dldlstjq1212-spec.github.io/gravoku/ko/solver/">
+<link rel="alternate" hreflang="ja" href="https://dldlstjq1212-spec.github.io/gravoku/ja/solver/">
+<link rel="alternate" hreflang="x-default" href="https://dldlstjq1212-spec.github.io/gravoku/solver/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gravoku">
+<meta property="og:title" content="블록 퍼즐 솔버: 블록 블라스트 같은 8x8 퍼즐의 답 찾기 (무료·설치 없음)">
+<meta property="og:description" content="지금 판과 블록 3개를 넣으면 가장 좋은 배치 순서를 알려 주는 무료 솔버. 스크린샷에서 판을 읽고, 계산은 모두 브라우저 안에서 끝납니다. 설치와 회원가입이 없습니다.">
+<meta property="og:url" content="https://dldlstjq1212-spec.github.io/gravoku/ko/solver/">
+<meta property="og:image" content="https://dldlstjq1212-spec.github.io/gravoku/assets/og-ko.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#080d2a">
+<link rel="icon" href="../../assets/favicon.png" type="image/png">
+<link rel="preload" href="../../assets/wordmark.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=2db4bc00">
+<script type="application/ld+json">{"@type": "WebApplication", "name": "8x8 블록 퍼즐 솔버", "url": "https://dldlstjq1212-spec.github.io/gravoku/ko/solver/", "description": "지금 판과 블록 3개를 넣으면 가장 좋은 배치 순서를 알려 주는 무료 솔버. 스크린샷에서 판을 읽고, 계산은 모두 브라우저 안에서 끝납니다. 설치와 회원가입이 없습니다.", "inLanguage": "ko", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "Gravoku", "url": "https://dldlstjq1212-spec.github.io/gravoku/"}, "@context": "https://schema.org"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="mark" href="../../ko/">Gravoku</a><nav><a href="../../ko/">오늘의 퀴즈</a><a href="../../ko/solver/" aria-current="page">블록 퍼즐 솔버</a><a href="../../ko/always-solvable/">항상 답이 있을까?</a></nav><div class="langs"><a href="../../solver/" hreflang="en" lang="en">English</a><a href="../../ja/solver/" hreflang="ja" lang="ja">日本語</a></div></div></header>
+<main class="wrap">
+<h1>8x8 블록 퍼즐 솔버</h1>
+<p class="lead">판과 블록 세 개를 넣으면 놓는 순서와 자리를 알려 줍니다. 블록 블라스트처럼 8x8 판에 블록 세 개씩 놓는 게임에 쓸 수 있습니다.</p>
+<section class="solver" id="solver" data-t="{&quot;cell&quot;:&quot;{r}행 {c}열&quot;,&quot;filled&quot;:&quot;찬 칸 {n}개&quot;,&quot;shape&quot;:&quot;블록 {n}칸, 가로 {w} 세로 {h}&quot;,&quot;piece&quot;:&quot;{n}번 블록&quot;,&quot;where&quot;:&quot;맨 위 왼쪽이 {r}행 {c}열&quot;,&quot;lines&quot;:&quot;{n}줄 사라짐&quot;,&quot;found&quot;:&quot;이 순서로 놓으세요&quot;,&quot;foundLines&quot;:&quot;모두 {n}줄이 사라집니다. 놓는 방법 {ways}가지를 비교해 공간이 가장 잘 남는 것을 골랐습니다.&quot;,&quot;foundNone&quot;:&quot;이번에는 지워지는 줄이 없습니다. 놓는 방법 {ways}가지를 비교해 공간이 가장 잘 남는 것을 골랐습니다.&quot;,&quot;none&quot;:&quot;셋을 모두 놓을 방법이 없습니다&quot;,&quot;nonePartial&quot;:&quot;모든 순서와 자리를 확인했습니다. 그래도 {n}개까지는 이렇게 놓을 수 있습니다.&quot;,&quot;noneAll&quot;:&quot;어느 블록도 들어갈 자리가 없습니다.&quot;,&quot;apply&quot;:&quot;이대로 놓고 다음 블록 넣기&quot;,&quot;pick&quot;:&quot;먼저 블록을 하나 이상 골라 주세요.&quot;,&quot;busy&quot;:&quot;모든 순서와 자리를 확인하는 중…&quot;,&quot;error&quot;:&quot;계산하지 못했습니다. 새로고침한 뒤 다시 해 주세요.&quot;,&quot;badImage&quot;:&quot;이미지를 열지 못했습니다. PNG나 JPG 스크린샷을 골라 주세요.&quot;}" data-worker="../../assets/solver-worker.js?v=2db4bc00">
+<div>
+<h2>1. 판 채우기</h2><p class="hint">찬 칸을 누르거나 문질러 칠하세요.</p>
+<div class="s-board" role="group" aria-label="8x8 판"></div>
+<div class="s-tools"><label class="btn quiet" tabindex="0">스크린샷에서 읽기<input type="file" class="s-file" accept="image/*" hidden></label><button type="button" class="btn quiet s-clear">판 비우기</button><button type="button" class="btn quiet s-sample">예시 보기</button><span class="s-count" aria-live="polite"></span></div>
+</div>
+<div>
+<h2>2. 블록 세 개 고르기</h2><p class="hint">칸을 고르고 아래에서 모양을 누르세요. 고른 칸을 한 번 더 누르면 비워집니다.</p>
+<div class="slots"><button type="button" class="slot" aria-label="1번 블록 칸"></button><button type="button" class="slot" aria-label="2번 블록 칸"></button><button type="button" class="slot" aria-label="3번 블록 칸"></button></div>
+<div class="palette"></div>
+<details class="draw"><summary>목록에 없는 모양 직접 그리기</summary><div class="draw-grid"></div><button type="button" class="btn quiet draw-use">이 모양 쓰기</button></details>
+<button type="button" class="btn s-solve">답 찾기</button>
+</div>
+<div class="shot" hidden><p class="hint">노란 격자를 판에 맞추세요. 안쪽을 끌면 움직이고, 오른쪽 아래 점을 끌면 크기가 바뀝니다. 그림은 이 기기 밖으로 나가지 않습니다.</p><div class="pic"><canvas></canvas><div class="frame"><span class="knob"></span></div></div><div class="row"><button type="button" class="btn shot-read">판 읽기</button><button type="button" class="btn quiet shot-close">취소</button></div></div>
+<div class="s-out" aria-live="polite" hidden></div>
+</section><article>
+<h2>답을 고르는 기준</h2>
+<p>세 블록을 놓는 순서 6가지와 자리를 하나도 빼지 않고 확인합니다. 그중에서 줄을 많이 지우면서도 다음 블록이 들어갈 공간이 가장 잘 남는 배치를 고릅니다. 판을 볼 때 따지는 것은 네 가지입니다.</p>
+<ul>
+<li>3x3 블록이 들어갈 자리가 몇 군데 남는지</li>
+<li>다섯 칸짜리 막대가 가로와 세로로 들어가는지</li>
+<li>사방이 막힌 한 칸짜리 구멍이 생기는지</li>
+<li>찬 칸끼리 얼마나 뭉쳐 있는지</li>
+</ul>
+<p>이 기준으로 컴퓨터가 혼자 두게 했더니 블록 세 개를 140번 받을 때까지 버텼습니다(중앙값). 줄만 많이 지우게 했을 때는 13번이었습니다. 자세한 결과는 <a href="../../ko/always-solvable/">시뮬레이션 글</a>에 있습니다.</p>
+<h2>자주 묻는 것</h2>
+<h3>스크린샷이 잘못 읽히면 어떻게 하나요?</h3>
+<p>격자를 판 테두리에 맞추고 다시 읽어 보세요. 블록과 빈칸의 색이 비슷한 테마에서는 몇 칸이 틀릴 수 있습니다. 틀린 칸은 눌러서 고치면 됩니다. 블록 세 개는 직접 골라야 합니다.</p>
+<h3>콤보 점수도 계산하나요?</h3>
+<p>아니요. 점수 규칙은 게임마다 달라서 오래 버티는 배치를 고릅니다. 오래 버티면 점수도 대개 따라옵니다.</p>
+<h3>항상 답이 있나요?</h3>
+<p>아니요. 무작위로 블록을 주는 게임이라면 판이 찰수록 셋을 모두 놓을 수 없는 경우가 늘어납니다. 얼마나 자주 그런지는 <a href="../../ko/always-solvable/">직접 세어 보았습니다</a>.</p>
+</article>
+<section class="promo"><img src="../../assets/icon.webp" width="92" height="92" alt="Gravoku" loading="lazy"><h2>판을 기울이는 블록 퍼즐, Gravoku</h2><p>익숙한 8x8 블록 퍼즐에 중력을 더했습니다. 놓을 곳이 없을 때 판을 통째로 기울이면 모든 블록이 쏟아지며 줄이 연쇄로 터집니다. 하트도 대기 시간도 없고 인터넷 없이도 됩니다.</p>
+<div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.islee.gravoku&amp;hl=ko&amp;referrer=utm_source%3Dsite%26utm_medium%3Dsolver%26utm_campaign%3Dko">Google Play에서 무료로 받기</a><small>안드로이드 · 광고 포함, 인앱 구매 선택</small></div></section>
+</main>
+<footer><div class="wrap"><p>Gravoku를 만드는 개인 개발 스튜디오의 사이트입니다. 쿠키나 추적 도구를 쓰지 않습니다. <a href="https://dldlstjq1212-spec.github.io/">문의 · 개인정보처리방침</a></p><p>Block Blast!(블록 블라스트)는 Hungry Studio의 게임이며, 이 사이트와 Gravoku는 그 회사와 관계가 없습니다.</p></div></footer>
+<script src="../../assets/engine.js?v=2db4bc00" defer></script><script src="../../assets/solver.js?v=2db4bc00" defer></script>
+</body>
+</html>

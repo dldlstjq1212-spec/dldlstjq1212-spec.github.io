@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ブロックパズル ソルバー:ブロックブラスト系8x8パズルの置き方を計算(無料)</title>
+<meta name="description" content="今の盤面と3つのブロックを入れると、一番いい置き方と順番を計算する無料ソルバー。スクショから盤面を読み取り、計算はすべてブラウザの中で完結。インストールも登録も不要です。">
+<link rel="canonical" href="https://dldlstjq1212-spec.github.io/gravoku/ja/solver/">
+<link rel="alternate" hreflang="en" href="https://dldlstjq1212-spec.github.io/gravoku/solver/">
+<link rel="alternate" hreflang="ko" href="https://dldlstjq1212-spec.github.io/gravoku/ko/solver/">
+<link rel="alternate" hreflang="ja" href="https://dldlstjq1212-spec.github.io/gravoku/ja/solver/">
+<link rel="alternate" hreflang="x-default" href="https://dldlstjq1212-spec.github.io/gravoku/solver/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gravoku">
+<meta property="og:title" content="ブロックパズル ソルバー:ブロックブラスト系8x8パズルの置き方を計算(無料)">
+<meta property="og:description" content="今の盤面と3つのブロックを入れると、一番いい置き方と順番を計算する無料ソルバー。スクショから盤面を読み取り、計算はすべてブラウザの中で完結。インストールも登録も不要です。">
+<meta property="og:url" content="https://dldlstjq1212-spec.github.io/gravoku/ja/solver/">
+<meta property="og:image" content="https://dldlstjq1212-spec.github.io/gravoku/assets/og-ja.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#080d2a">
+<link rel="icon" href="../../assets/favicon.png" type="image/png">
+<link rel="preload" href="../../assets/wordmark.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=2db4bc00">
+<script type="application/ld+json">{"@type": "WebApplication", "name": "8x8ブロックパズル ソルバー", "url": "https://dldlstjq1212-spec.github.io/gravoku/ja/solver/", "description": "今の盤面と3つのブロックを入れると、一番いい置き方と順番を計算する無料ソルバー。スクショから盤面を読み取り、計算はすべてブラウザの中で完結。インストールも登録も不要です。", "inLanguage": "ja", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "Gravoku", "url": "https://dldlstjq1212-spec.github.io/gravoku/"}, "@context": "https://schema.org"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="mark" href="../../ja/">Gravoku</a><nav><a href="../../ja/">今日のクイズ</a><a href="../../ja/solver/" aria-current="page">ソルバー</a><a href="../../ja/always-solvable/">必ず解ける?</a></nav><div class="langs"><a href="../../solver/" hreflang="en" lang="en">English</a><a href="../../ko/solver/" hreflang="ko" lang="ko">한국어</a></div></div></header>
+<main class="wrap">
+<h1>8x8ブロックパズル ソルバー</h1>
+<p class="lead">盤面と3つのブロックを入れると、置く順番と場所を計算します。ブロックブラストのように、8x8の盤面に3つずつ置くゲームで使えます。</p>
+<section class="solver" id="solver" data-t="{&quot;cell&quot;:&quot;{r}行{c}列&quot;,&quot;filled&quot;:&quot;埋まっているマス {n}&quot;,&quot;shape&quot;:&quot;{n}マスのブロック、横{w} 縦{h}&quot;,&quot;piece&quot;:&quot;ブロック{n}&quot;,&quot;where&quot;:&quot;左上が{r}行{c}列&quot;,&quot;lines&quot;:&quot;{n}列消える&quot;,&quot;found&quot;:&quot;この順番で置いてください&quot;,&quot;foundLines&quot;:&quot;合わせて{n}列消えます。{ways}通りの置き方を比べて、スペースが一番よく残るものを選びました。&quot;,&quot;foundNone&quot;:&quot;今回は消える列がありません。{ways}通りの置き方を比べて、スペースが一番よく残るものを選びました。&quot;,&quot;none&quot;:&quot;3つとも置ける方法はありません(詰み)&quot;,&quot;nonePartial&quot;:&quot;すべての順番と場所を確認しました。{n}個まではこう置けます。&quot;,&quot;noneAll&quot;:&quot;どのブロックも入る場所がありません。&quot;,&quot;apply&quot;:&quot;このとおり置いて次のブロックへ&quot;,&quot;pick&quot;:&quot;先にブロックを1つ以上選んでください。&quot;,&quot;busy&quot;:&quot;すべての順番と場所を確認しています…&quot;,&quot;error&quot;:&quot;計算できませんでした。再読み込みしてからもう一度お試しください。&quot;,&quot;badImage&quot;:&quot;画像を開けませんでした。PNGかJPGのスクショを選んでください。&quot;}" data-worker="../../assets/solver-worker.js?v=2db4bc00">
+<div>
+<h2>1. 盤面を入力</h2><p class="hint">埋まっているマスをタップするか、なぞって塗ってください。</p>
+<div class="s-board" role="group" aria-label="8x8の盤面"></div>
+<div class="s-tools"><label class="btn quiet" tabindex="0">スクショから読み取る<input type="file" class="s-file" accept="image/*" hidden></label><button type="button" class="btn quiet s-clear">盤面を空にする</button><button type="button" class="btn quiet s-sample">例を見る</button><span class="s-count" aria-live="polite"></span></div>
+</div>
+<div>
+<h2>2. ブロックを3つ選ぶ</h2><p class="hint">枠を選んで、下の形をタップします。選んだ枠をもう一度押すと空になります。</p>
+<div class="slots"><button type="button" class="slot" aria-label="ブロック1の枠"></button><button type="button" class="slot" aria-label="ブロック2の枠"></button><button type="button" class="slot" aria-label="ブロック3の枠"></button></div>
+<div class="palette"></div>
+<details class="draw"><summary>一覧にない形を自分で描く</summary><div class="draw-grid"></div><button type="button" class="btn quiet draw-use">この形を使う</button></details>
+<button type="button" class="btn s-solve">置き方を計算</button>
+</div>
+<div class="shot" hidden><p class="hint">黄色い格子を盤面に合わせてください。内側をドラッグで移動、右下の丸をドラッグで大きさを変えられます。画像がこの端末の外に送られることはありません。</p><div class="pic"><canvas></canvas><div class="frame"><span class="knob"></span></div></div><div class="row"><button type="button" class="btn shot-read">盤面を読み取る</button><button type="button" class="btn quiet shot-close">キャンセル</button></div></div>
+<div class="s-out" aria-live="polite" hidden></div>
+</section><article>
+<h2>どうやって選んでいるか</h2>
+<p>3つのブロックを置く順番6通りと、置ける場所をひとつ残らず確認します。その中から、列を多く消しながら、次のブロックが入るスペースが一番よく残る置き方を選びます。盤面を評価するときに見ているのは次の4つです。</p>
+<ul>
+<li>3x3のブロックが入る場所がいくつ残るか</li>
+<li>5マスの棒が横向きと縦向きで入るか</li>
+<li>四方をふさがれた1マスの穴ができないか</li>
+<li>埋まったマスがどれだけまとまっているか</li>
+</ul>
+<p>この基準でコンピューターに遊ばせると、3つ組を140回受け取るまで続きました(中央値)。列を多く消すことだけを目標にすると13回でした。詳しい結果は<a href="../../ja/always-solvable/">シミュレーションの記事</a>にあります。</p>
+<h2>よくある質問</h2>
+<h3>スクショがうまく読み取れません</h3>
+<p>格子を盤面のふちに合わせてから、もう一度読み取ってください。ブロックと空きマスの色が近いテーマでは、数マスまちがえることがあります。まちがったマスはタップで直せます。3つのブロックは手で選んでください。</p>
+<h3>コンボの点数も計算しますか?</h3>
+<p>いいえ。点数のルールはゲームによって違うので、長く続く置き方を選びます。長く続けば、点数もたいてい伸びます。</p>
+<h3>必ず答えがありますか?</h3>
+<p>いいえ。ブロックをランダムに配るゲームなら、盤面が埋まるほど3つとも置けない場面が増えます。どのくらい起きるのかは<a href="../../ja/always-solvable/">実際に数えてみました</a>。</p>
+</article>
+<section class="promo"><img src="../../assets/icon.webp" width="92" height="92" alt="Gravoku" loading="lazy"><h2>盤面を傾けるブロックパズル、Gravoku</h2><p>おなじみの8x8ブロックパズルに重力を加えました。置く場所がなくなったら盤面を丸ごと傾けて、全部のブロックを落とせます。列が連鎖で消えていきます。ハートも待ち時間もなく、オフラインでも遊べます。</p>
+<div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.islee.gravoku&amp;hl=ja&amp;referrer=utm_source%3Dsite%26utm_medium%3Dsolver%26utm_campaign%3Dja">Google Playで無料ダウンロード</a><small>Android・広告あり、アプリ内課金は任意</small></div></section>
+</main>
+<footer><div class="wrap"><p>Gravokuを作っている個人開発スタジオのサイトです。Cookieやトラッキングは使っていません。 <a href="https://dldlstjq1212-spec.github.io/">お問い合わせ・プライバシーポリシー</a></p><p>Block Blast!(ブロックブラスト)はHungry Studioのゲームです。このサイトとGravokuは同社とは関係ありません。</p></div></footer>
+<script src="../../assets/engine.js?v=2db4bc00" defer></script><script src="../../assets/solver.js?v=2db4bc00" defer></script>
+</body>
+</html>

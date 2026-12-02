@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Is an 8x8 block puzzle always solvable? I simulated 210,750 deals</title>
+<meta name="description" content="How often do games like Block Blast deal three pieces that cannot all be placed? A simulation of 210,750 deals on an 8x8 board, plus a comparison of four ways to play.">
+<link rel="canonical" href="https://dldlstjq1212-spec.github.io/gravoku/always-solvable/">
+<link rel="alternate" hreflang="en" href="https://dldlstjq1212-spec.github.io/gravoku/always-solvable/">
+<link rel="alternate" hreflang="ko" href="https://dldlstjq1212-spec.github.io/gravoku/ko/always-solvable/">
+<link rel="alternate" hreflang="ja" href="https://dldlstjq1212-spec.github.io/gravoku/ja/always-solvable/">
+<link rel="alternate" hreflang="x-default" href="https://dldlstjq1212-spec.github.io/gravoku/always-solvable/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gravoku">
+<meta property="og:title" content="Is an 8x8 block puzzle always solvable? I simulated 210,750 deals">
+<meta property="og:description" content="How often do games like Block Blast deal three pieces that cannot all be placed? A simulation of 210,750 deals on an 8x8 board, plus a comparison of four ways to play.">
+<meta property="og:url" content="https://dldlstjq1212-spec.github.io/gravoku/always-solvable/">
+<meta property="og:image" content="https://dldlstjq1212-spec.github.io/gravoku/assets/og-en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#080d2a">
+<link rel="icon" href="../assets/favicon.png" type="image/png">
+<link rel="preload" href="../assets/wordmark.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=2db4bc00">
+<script type="application/ld+json">{"@type": "Article", "headline": "Is an 8x8 block puzzle always solvable?", "description": "How often do games like Block Blast deal three pieces that cannot all be placed? A simulation of 210,750 deals on an 8x8 board, plus a comparison of four ways to play.", "url": "https://dldlstjq1212-spec.github.io/gravoku/always-solvable/", "inLanguage": "en", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "image": "https://dldlstjq1212-spec.github.io/gravoku/assets/og-en.jpg", "author": {"@type": "Organization", "name": "Gravoku", "url": "https://dldlstjq1212-spec.github.io/gravoku/"}, "publisher": {"@type": "Organization", "name": "Gravoku", "url": "https://dldlstjq1212-spec.github.io/gravoku/"}, "@context": "https://schema.org"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="mark" href="../">Gravoku</a><nav><a href="../">Daily puzzle</a><a href="../solver/">Block puzzle solver</a><a href="../always-solvable/" aria-current="page">Is it always solvable?</a></nav><div class="langs"><a href="../ko/always-solvable/" hreflang="ko" lang="ko">한국어</a><a href="../ja/always-solvable/" hreflang="ja" lang="ja">日本語</a></div></div></header>
+<main class="wrap">
+<h1>Is an 8x8 block puzzle always solvable?</h1>
+<p class="lead">I had a computer play an 8x8 block puzzle and, for every deal of three pieces, checked whether any way to place them existed.</p>
+<article>
+<p><strong>Short answer: no.</strong> If pieces are dealt at random, some hands cannot be placed no matter what you do. Keep the board open, though, and it almost never happens. With fewer than 16 cells filled it happened 10 times in 86,016 deals. With 40 or more it was 38%.</p>
+
+<h2>How the odds change as the board fills</h2>
+<p>The second column is how often all three pieces could not be placed in any of the six orders. The third column is how often a solution existed but <em>the wrong order would have blocked you</em>.</p>
+<div class="scroll"><table><thead><tr><th>Cells filled</th><th>No solution</th><th>Wrong order loses</th><th>Deals checked</th></tr></thead><tbody><tr><td>0–7</td><td>0%</td><td>0%</td><td>5,856</td></tr><tr><td>8–15</td><td>0.012%</td><td>0.0025%</td><td>80,160</td></tr><tr><td>16–23</td><td>0.1%</td><td>0.068%</td><td>99,308</td></tr><tr><td>24–31</td><td>1.8%</td><td>2.1%</td><td>21,866</td></tr><tr><td>32–39</td><td>12.8%</td><td>20.3%</td><td>3,254</td></tr><tr><td>40–47</td><td>37.6%</td><td>44.6%</td><td>303</td></tr></tbody></table></div>
+<p class="note">A careful program rarely lets the board get crowded, so the fuller ranges have fewer samples. Ranges with under 100 deals are left out.</p>
+<p>Once the board is close to half full, losing to the wrong order is more common than having no solution at all. That is the case for looking at all three pieces before you place the first one. Order only ever matters for one reason: an earlier piece has to clear a line before a later one fits. If nothing clears, every order ends in the same board.</p>
+
+<h2>Which way of playing lasts longest</h2>
+<p>Same rules, four ways to play. I counted how many deals of three pieces each one received before getting stuck. Bars show the median.</p>
+<ul class="bars"><li style="display:contents"><span class="name">Place pieces anywhere</span><span class="bar"><i style="--v:0.0214"></i>3</span></li><li style="display:contents"><span class="name">In the order dealt, wherever clears the most lines</span><span class="bar"><i style="--v:0.0286"></i>4</span></li><li style="display:contents"><span class="name">Plan the order of all three, clear the most lines</span><span class="bar"><i style="--v:0.0929"></i>13</span></li><li style="display:contents"><span class="name">Plan all three, leave the best empty space</span><span class="bar"><i style="--v:1.0000"></i>140</span></li></ul>
+<p class="note">Games played, top to bottom: 4,000, 4,000, 1,200, 1,200. A game was stopped at 400 deals, which 159 games reached with the last method.</p>
+<p>Chasing lines one piece at a time was barely better than placing pieces anywhere. Looking at all three pieces and choosing the order lasted 3.2 times as long. Caring about <strong>the shape of the empty space</strong> as well lasted 11 times as long as that.</p>
+
+<h2>Four habits worth copying</h2>
+<ol>
+<li><strong>Look at all three before placing one.</strong> Decide where the biggest piece goes, then use the others to make that room.</li>
+<li><strong>Always keep one 3x3 space.</strong> No other piece needs so much room at once.</li>
+<li><strong>Do not box in single cells.</strong> They stay until you get a one-cell piece or the whole line clears.</li>
+<li><strong>Do not split the board to clear one line.</strong> The last two bars above are the gap between watching only lines and watching the space too.</li>
+</ol>
+<p>If you are staring at a tight board right now, put it into the <a href="../solver/">solver</a>. It uses the same rules as the last method here.</p>
+
+<h2>How I counted</h2>
+<p>The board is 8x8, and full rows and columns clear at the same time. Each deal was three pieces, drawn with equal chance from 37 shapes counting each orientation, with no rotation allowed. The set is the single cell, bars of 2 to 5, 2x2, 2x3, 3x3, the small and large corner, and L, J, T, S and Z. To decide whether a hand was solvable, I checked all six orders and every position to the end.</p>
+<p>Real games may differ. Block Blast and many others do not publish exactly how they choose pieces, and they may look at your board and deal something that fits. In that case unsolvable hands would be rarer than in this table. Boards made by people are also messier than the ones this program makes, so at the same number of filled cells you may get stuck more often.</p>
+<p>The <a href="../assets/engine.js">code</a> behind these numbers is the same file that runs the solver on this site.</p>
+</article>
+<section class="promo"><img src="../assets/icon.webp" width="92" height="92" alt="Gravoku" loading="lazy"><h2>Gravoku, the block puzzle you can tilt</h2><p>It is the 8x8 block puzzle you know, plus gravity. When you run out of room, tilt the whole board: every block pours that way and lines clear in chains. No hearts, no waiting, and it works offline.</p>
+<div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.islee.gravoku&amp;hl=en&amp;referrer=utm_source%3Dsite%26utm_medium%3Darticle%26utm_campaign%3Den">Get it free on Google Play</a><small>Android. Contains ads, in-app purchases are optional</small></div></section>
+</main>
+<footer><div class="wrap"><p>Made by the small indie studio behind Gravoku. This site uses no cookies and no tracking. <a href="https://dldlstjq1212-spec.github.io/">Contact and privacy policy</a></p><p>Block Blast! is a game by Hungry Studio. This site and Gravoku are not affiliated with them.</p></div></footer>
+
+</body>
+</html>

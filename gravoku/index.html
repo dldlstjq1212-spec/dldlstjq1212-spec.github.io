@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gravity Puzzle: tilt the board once, collect all 4 gems (play in browser) | Gravoku</title>
+<meta name="description" content="A free gravity puzzle you can play right in the browser. Tilt the board once and collect all four gems. Three new puzzles every day, and only one direction works in each.">
+<link rel="canonical" href="https://dldlstjq1212-spec.github.io/gravoku/">
+<link rel="alternate" hreflang="en" href="https://dldlstjq1212-spec.github.io/gravoku/">
+<link rel="alternate" hreflang="ko" href="https://dldlstjq1212-spec.github.io/gravoku/ko/">
+<link rel="alternate" hreflang="ja" href="https://dldlstjq1212-spec.github.io/gravoku/ja/">
+<link rel="alternate" hreflang="x-default" href="https://dldlstjq1212-spec.github.io/gravoku/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gravoku">
+<meta property="og:title" content="Gravity Puzzle: tilt the board once, collect all 4 gems (play in browser) | Gravoku">
+<meta property="og:description" content="A free gravity puzzle you can play right in the browser. Tilt the board once and collect all four gems. Three new puzzles every day, and only one direction works in each.">
+<meta property="og:url" content="https://dldlstjq1212-spec.github.io/gravoku/">
+<meta property="og:image" content="https://dldlstjq1212-spec.github.io/gravoku/assets/og-en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#080d2a">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="preload" href="assets/wordmark.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=2db4bc00">
+<script type="application/ld+json">{"@type": "VideoGame", "name": "Gravoku: Gravity Block Puzzle", "alternateName": "Gravoku", "url": "https://dldlstjq1212-spec.github.io/gravoku/", "description": "A free gravity puzzle you can play right in the browser. Tilt the board once and collect all four gems. Three new puzzles every day, and only one direction works in each.", "inLanguage": "en", "genre": "Puzzle", "gamePlatform": ["Android", "Web browser"], "operatingSystem": "Android", "applicationCategory": "Game", "image": "https://dldlstjq1212-spec.github.io/gravoku/assets/og-en.jpg", "installUrl": "https://play.google.com/store/apps/details?id=com.islee.gravoku", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "Gravoku", "url": "https://dldlstjq1212-spec.github.io/gravoku/"}, "@context": "https://schema.org"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="mark" href="./">Gravoku</a><nav><a href="./" aria-current="page">Daily puzzle</a><a href="solver/">Block puzzle solver</a><a href="always-solvable/">Is it always solvable?</a></nav><div class="langs"><a href="ko/" hreflang="ko" lang="ko">한국어</a><a href="ja/" hreflang="ja" lang="ja">日本語</a></div></div></header>
+<main class="wrap">
+<h1>Tilt the board once and collect all four gems</h1>
+<p class="lead">Every block slides the way you tilt, and full lines vanish as they form. Only one of the four directions works.</p>
+<section class="quiz" id="quiz" data-t="{&quot;no&quot;:&quot;Daily puzzle #{n}&quot;,&quot;ask&quot;:&quot;Puzzle {n}. Which way will you tilt?&quot;,&quot;again&quot;:&quot;You already solved this one (try {n}). Feel free to replay it.&quot;,&quot;chain&quot;:&quot;Chain x{n} · Gems {g}/4&quot;,&quot;win&quot;:&quot;Yes! A {n}-step chain took all four gems.&quot;,&quot;lose&quot;:&quot;Nope, {g}/4 gems. Try another direction.&quot;,&quot;share&quot;:&quot;Gravoku tilt puzzle #{n}&quot;,&quot;copied&quot;:&quot;Copied&quot;,&quot;copy&quot;:&quot;Copy the text below&quot;,&quot;error&quot;:&quot;The puzzle did not load. Please refresh the page.&quot;}" data-src="assets/q/" data-days="360">
+<div class="stage"><button type="button" data-dir="U" aria-label="Tilt up"></button><button type="button" data-dir="L" aria-label="Tilt left"></button><button type="button" data-dir="R" aria-label="Tilt right"></button><button type="button" data-dir="D" aria-label="Tilt down"></button><div class="board" role="img" aria-label="Swipe the board, tap a yellow arrow, or use the arrow keys."></div></div>
+<div>
+<p class="q-no"></p>
+<div class="q-tabs"><button type="button" class="q-tab" aria-label="Puzzle 1">1</button><button type="button" class="q-tab" aria-label="Puzzle 2">2</button><button type="button" class="q-tab" aria-label="Puzzle 3">3</button></div>
+<p class="q-msg" aria-live="polite"></p>
+<div class="row"><button type="button" class="btn q-next" hidden>Next puzzle</button></div>
+<p class="note">Swipe the board, tap a yellow arrow, or use the arrow keys.</p>
+<div class="q-done" hidden><p>You solved all three. New puzzles arrive tomorrow.</p><div class="row"><button type="button" class="btn quiet q-share">Share your result</button><a class="btn" href="https://play.google.com/store/apps/details?id=com.islee.gravoku&amp;hl=en&amp;referrer=utm_source%3Dsite%26utm_medium%3Dquiz%26utm_campaign%3Den">Play more in the game</a></div></div>
+</div>
+</section><article>
+<h2>How to read a board</h2>
+<p>You do not have to play out all four directions in your head. Start with the lines that hold gems.</p>
+<ul>
+<li><strong>Count the blocks in each lane.</strong> Count columns when you tilt up or down, rows when you tilt sideways. If all eight lanes hold at least one block, at least one line is certain to clear. If even one lane is empty, no line across them can fill.</li>
+<li><strong>Lines clear in mid-fall.</strong> A row vanishes the moment it is full, even before it lands, and whatever sits above keeps falling. That is where chains come from.</li>
+<li><strong>Rows are only half of it.</strong> Tilt sideways and it is the columns that fill and vanish.</li>
+</ul>
+<p>The first puzzle of the day takes a 2-step chain, the second a 3-step chain, and the third at least 4. The third one always has a decoy direction that collects two or three gems.</p>
+<h2>How this works in the game</h2>
+<p>In Gravoku you place blocks to clear lines, and that fills a gravity gauge. Once it is full you can tilt the board just like in this puzzle. Saving it for an emergency or spending it on a big chain now is the main decision you keep making. Later levels add ice, balloons, warp walls, arrow cells and bosses.</p>
+</article><div class="shots"><img src="assets/shot-en-1.webp" width="360" height="640" alt="Gravoku" loading="lazy"><img src="assets/shot-en-2.webp" width="360" height="640" alt="Gravoku" loading="lazy"><img src="assets/shot-en-3.webp" width="360" height="640" alt="Gravoku" loading="lazy"><img src="assets/shot-en-4.webp" width="360" height="640" alt="Gravoku" loading="lazy"></div>
+<section class="promo"><img src="assets/icon.webp" width="92" height="92" alt="Gravoku" loading="lazy"><h2>Gravoku, the block puzzle you can tilt</h2><p>It is the 8x8 block puzzle you know, plus gravity. When you run out of room, tilt the whole board: every block pours that way and lines clear in chains. No hearts, no waiting, and it works offline.</p>
+<div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.islee.gravoku&amp;hl=en&amp;referrer=utm_source%3Dsite%26utm_medium%3Dhome%26utm_campaign%3Den">Get it free on Google Play</a><small>Android. Contains ads, in-app purchases are optional</small></div></section>
+</main>
+<footer><div class="wrap"><p>Made by the small indie studio behind Gravoku. This site uses no cookies and no tracking. <a href="https://dldlstjq1212-spec.github.io/">Contact and privacy policy</a></p><p>Block Blast! is a game by Hungry Studio. This site and Gravoku are not affiliated with them.</p></div></footer>
+<script src="assets/engine.js?v=2db4bc00" defer></script><script src="assets/quiz.js?v=2db4bc00" defer></script>
+</body>
+</html>
