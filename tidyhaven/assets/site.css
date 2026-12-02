@@ -39,6 +39,11 @@ p{margin:.6em 0 0;max-width:62ch}
 .lang ul{position:absolute;right:0;top:calc(100% + 6px);z-index:5;margin:0;padding:8px;list-style:none;background:var(--paper);border:2px solid var(--line);border-radius:14px;min-width:190px;box-shadow:0 10px 24px rgba(92,64,51,.16)}
 .lang li a{display:block;padding:7px 10px;border-radius:8px;color:var(--cocoa);text-decoration:none}
 .lang li a:hover{background:var(--clue)}
+.lang summary b{display:none}
+
+/* 설치 단추: 도구·인쇄용 쪽은 본문의 설치 단추가 화면 몇 개 아래라 위 띠에 늘 작게 둔다 */
+.get{font:600 .95rem/1 var(--head);color:#fff;text-decoration:none;white-space:nowrap;padding:9px 14px 10px;border-radius:999px;border:2px solid #3B6B1D;background:linear-gradient(var(--leaf2),var(--leaf));text-shadow:0 1px 2px #2F5C12}
+.get:hover{filter:brightness(1.05)}
 
 /* 버튼 = 게임의 초록 알약 */
 .btn{display:inline-block;font:600 1.12rem/1.2 var(--head);color:#fff;text-decoration:none;text-align:center;padding:15px 28px 17px;border-radius:999px;border:3px solid #3B6B1D;background:linear-gradient(#8CCB52,var(--leaf2) 46%,var(--leaf) 54%);box-shadow:inset 0 -5px 0 rgba(47,92,18,.35),inset 0 3px 0 rgba(255,255,255,.35);text-shadow:0 1px 2px #2F5C12,0 0 2px #2F5C12;cursor:pointer}
@@ -170,7 +175,9 @@ ul.plain li{margin:.45em 0}
 .lang summary::after{content:"";display:inline-block;width:.45em;height:.45em;margin-left:.55em;border:solid var(--cocoa);border-width:0 2px 2px 0;transform:translateY(-.2em) rotate(45deg)}
 .two.start{align-items:start}
 .nono+.plist{margin-top:26px}
-@media (max-width:900px){.lang{margin-left:auto}.nav{order:3;width:calc(100% + 36px);margin:0 -18px;padding:3px 14px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;white-space:nowrap}.nav::-webkit-scrollbar{display:none}.nav a{font-size:.95rem;padding:8px 10px}.nav a:focus-visible{outline-offset:-3px}}
+@media (min-width:1281px){.top .wrap{width:min(1240px,100% - 36px);flex-wrap:nowrap;column-gap:14px}.nav a{padding:7px 8px;white-space:nowrap}:is(:lang(fr),:lang(pt-BR),:lang(es)) .top .wrap{flex-wrap:wrap}:is(:lang(fr),:lang(pt-BR),:lang(es)) .nav{order:3;width:100%;margin:0 -8px}:is(:lang(fr),:lang(pt-BR),:lang(es)) .get{margin-left:auto}}
+@media (max-width:1280px){.get{margin-left:auto}.top .wrap{column-gap:8px}.nav{order:3;width:calc(100% + 36px);margin:0 -18px;padding:3px 14px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;white-space:nowrap}.nav::-webkit-scrollbar{display:none}.nav a{font-size:.95rem;padding:8px 10px}.nav a:focus-visible{outline-offset:-3px}}
+@media (max-width:480px){.brand{font-size:1.2rem;gap:8px}.brand img{width:34px;height:34px}.get{font-size:.88rem;padding:8px 11px 9px}.lang summary{padding:6px 9px}.lang summary span{display:none}.lang summary b{display:inline}}
 @media (max-width:560px){.rooms{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 8px;font-size:.85rem;line-height:1.35}.plist{grid-template-columns:repeat(3,minmax(0,1fr))}.btns .btn{width:100%}.won .btns .btn{width:auto}}
 
 .won .res{font-weight:600;font-variant-numeric:tabular-nums}
@@ -287,3 +294,14 @@ ol.plain{padding-left:1.3em;max-width:64ch}ol.plain li{margin:.45em 0}
 .mini i.f{background:var(--wood)}.mini i.n{background:#E4F3D6;box-shadow:inset 0 0 0 2px var(--leaf)}.mini i.f.n{background:var(--leaf)}
 #printsheet{display:none}
 @media print{body>*{display:none!important}body{background:#fff}#printsheet{display:block!important;text-align:center}#printsheet svg{width:min(100%,17cm);max-height:23cm}#printsheet p{font-size:9pt;color:#777;max-width:none}}
+
+/* 오늘의 노노그램을 다른 사이트에 넣기 */
+.code{display:block;width:100%;max-width:760px;margin-top:18px;padding:14px;border:2px solid var(--line);border-radius:14px;background:#fff;color:var(--cocoa);font:400 .86rem/1.5 ui-monospace,Consolas,monospace;resize:vertical}
+body.embed{background:transparent}
+.embed .nono{max-width:none;padding:12px}
+.embed .won .btn{font-size:1rem;padding:9px 18px 11px;border-width:2px}
+.embed .won .btns{margin-top:8px;gap:8px}
+.embed .won p{margin-top:.35em;font-size:.95rem}
+.embed p{margin:8px 4px 0;max-width:none;font-size:.95rem}
+.embed>p a{display:inline-flex;align-items:center;gap:8px;color:var(--cocoa);font-weight:600}
+.embed>p img{border-radius:7px}

@@ -10,6 +10,11 @@
     get(k) { try { return localStorage.getItem('th.' + k); } catch { return null; } },
     set(k, v) { try { v == null ? localStorage.removeItem('th.' + k) : localStorage.setItem('th.' + k, v); } catch { /* private mode */ } }
   };
+  const copy = async text => { /* inside another site's iframe the clipboard API is blocked, so fall back to a hidden field */
+    try { await navigator.clipboard.writeText(text); return true; } catch { /* blocked */ }
+    const t = el('textarea'); t.value = text; t.style.cssText = 'position:fixed;top:0;opacity:0'; document.body.append(t); t.select();
+    let ok = false; try { ok = document.execCommand('copy'); } catch { /* blocked */ } t.remove(); return ok;
+  };
   const solvedIds = () => new Set((store.get('solved') || '').split(',').filter(Boolean));
   const runs = line => { const r = []; let n = 0; for (const v of line) { if (v) n++; else if (n) { r.push(n); n = 0; } } if (n) r.push(n); return r.length ? r : [0]; };
 
@@ -172,7 +177,7 @@
       b.addEventListener('click', async () => {
         const text = `${D.name}, ${dateOf(n)}\n${bits.join(' · ')}\n${location.origin + cfg.dailyurl}`;
         if (navigator.share && matchMedia('(pointer:coarse)').matches) { navigator.share({ text }).catch(() => { }); return; }
-        try { await navigator.clipboard.writeText(text); b.textContent = D.copied; } catch { prompt('', text); } setTimeout(() => { b.textContent = D.share; }, 1800);
+        if (await copy(text)) b.textContent = D.copied; setTimeout(() => { b.textContent = D.share; }, 1800);
       });
       const row = el('div', 'btns'); row.append(b); return [el('p', 'res', bits.join(' · ')), row, ...(n === today ? [el('p', '', T.tomorrow)] : [])];
     };
@@ -186,6 +191,7 @@
     open(today);
   }
 
+  document.querySelectorAll('[data-copy]').forEach(b => { const t = b.textContent; b.addEventListener('click', async () => { if (await copy(document.getElementById(b.dataset.copy).value)) { b.textContent = b.dataset.done; setTimeout(() => { b.textContent = t; }, 1800); } }); });
   const here = document.querySelector('.nav [aria-current]'); if (here) here.parentNode.scrollLeft = here.offsetLeft - 60; /* phones: one scrolling row */
   window.TH = { Nono, el, f, store, runs, T, N, cfg, thumb, calm, solved: solvedIds }; /* maker.js, advent.js */
   if (document.querySelector('[data-one],[data-stage],[data-daily]')) fetch(cfg.data).then(r => r.json()).then(data => {
