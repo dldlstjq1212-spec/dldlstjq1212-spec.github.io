@@ -156,6 +156,7 @@
     }
   }
 
+  const here = document.querySelector('.nav [aria-current]'); if (here) here.parentNode.scrollLeft = here.offsetLeft - 60; /* phones: one scrolling row */
   window.TH = { Nono, el, f, store, runs, T, N, cfg }; /* maker.js */
   if (document.querySelector('[data-one],[data-stage]')) fetch(cfg.data).then(r => r.json()).then(data => {
     document.querySelectorAll('[data-one]').forEach(root => {

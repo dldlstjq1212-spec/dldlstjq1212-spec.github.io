@@ -36,50 +36,8 @@
     return { w, h, g, name, by };
   }
 
-  /* ---------- solver: line logic first, then branching; stops at two answers ---------- */
-  function line(a, clue) {
-    const n = a.length, k = clue.length, W = k + 1, pre = new Uint8Array((n + 1) * W), suf = new Uint8Array((n + 2) * W), z = new Int16Array(n + 1);
-    for (let i = 0; i < n; i++) z[i + 1] = z[i] + (a[i] === 0 ? 1 : 0);
-    pre[0] = 1;
-    for (let i = 1; i <= n; i++) for (let j = 0; j <= k; j++) {
-      let ok = a[i - 1] !== 1 && pre[(i - 1) * W + j];
-      if (!ok && j) { const s = i - clue[j - 1]; ok = s >= 0 && z[i] === z[s] && (s === 0 ? j === 1 : a[s - 1] !== 1 && pre[(s - 1) * W + j - 1]); }
-      pre[i * W + j] = ok ? 1 : 0;
-    }
-    if (!pre[n * W + k]) return null;
-    suf[n * W + k] = 1;
-    for (let i = n - 1; i >= 0; i--) for (let j = k; j >= 0; j--) {
-      let ok = a[i] !== 1 && suf[(i + 1) * W + j];
-      if (!ok && j < k) { const e = i + clue[j]; ok = e <= n && z[e] === z[i] && (e === n ? j === k - 1 : a[e] !== 1 && suf[(e + 1) * W + j + 1]); }
-      suf[i * W + j] = ok ? 1 : 0;
-    }
-    const one = new Int16Array(n + 1), zero = new Uint8Array(n);
-    for (let i = 0; i < n; i++) if (a[i] !== 1) for (let j = 0; j <= k; j++) if (pre[i * W + j] && suf[(i + 1) * W + j]) { zero[i] = 1; break; }
-    for (let j = 0; j < k; j++) for (let s = 0; s + clue[j] <= n; s++) {
-      const e = s + clue[j];
-      if (z[e] !== z[s] || !(s === 0 ? j === 0 : a[s - 1] !== 1 && pre[(s - 1) * W + j]) || !(e === n ? j === k - 1 : a[e] !== 1 && suf[(e + 1) * W + j + 1])) continue;
-      one[s]++; one[e]--;
-    }
-    const out = new Int8Array(n); let c = 0;
-    for (let i = 0; i < n; i++) { c += one[i]; out[i] = c > 0 ? (zero[i] ? -1 : 1) : 0; }
-    return out;
-  }
-  function solve(w, h, rc, cc, until) {
-    const found = []; let steps = 0, gave = false;
-    const go = g => {
-      if (found.length > 1 || gave) return;
-      if (++steps > 3000 || performance.now() > until) { gave = true; return; }
-      for (let again = true; again;) {
-        again = false;
-        for (let y = 0; y < h; y++) { const a = g.subarray(y * w, y * w + w), o = line(a, rc[y]); if (!o) return; for (let x = 0; x < w; x++) if (a[x] < 0 && o[x] >= 0) { a[x] = o[x]; again = true; } }
-        for (let x = 0; x < w; x++) { const a = new Int8Array(h); for (let y = 0; y < h; y++) a[y] = g[y * w + x]; const o = line(a, cc[x]); if (!o) return; for (let y = 0; y < h; y++) if (a[y] < 0 && o[y] >= 0) { g[y * w + x] = o[y]; again = true; } }
-      }
-      const k = g.indexOf(-1); if (k < 0) { found.push(g); return; }
-      for (const v of [1, 0]) { const n = g.slice(); n[k] = v; go(n); }
-    };
-    go(new Int8Array(w * h).fill(-1));
-    return { found, gave };
-  }
+  /* ---------- one answer? (logic.js) ---------- */
+  const { solve } = window.TH.logic;
   const clues = r => { const v = runs(r); return v[0] === 0 ? [] : v; };
   function check(w, h, g, ms = 900) {
     const on = g.map(v => v >= 0), n = on.filter(Boolean).length; if (n < 6) return { s: 'empty', diff: [] };
