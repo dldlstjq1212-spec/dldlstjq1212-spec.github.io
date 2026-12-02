@@ -110,7 +110,7 @@ td img{height:34px;width:46px;object-fit:contain;vertical-align:middle;margin-ri
   var D = JSON.parse(document.getElementById('data').textContent), T = D.t, KEY = 'pawlings-play-1';
   function $(s) { return document.querySelector(s) }
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e }
-  function fmt(s, o) { return s.replace(/\{(\w+)\}/g, function (_, k) { return o[k] }) }
+  function fmt(s, o) { return s.replace(/\{(\w+)\}/g, function (_, k) { return o[k] }).replace(/\b1 births\b/, '1 birth') }
   var by = {}; D.breeds.forEach(function (b) { by[b.id] = b });
   function list(kind) { return D.breeds.filter(function (b) { return b.kind === kind }) }
   function rng(seed) { var a = seed >>> 0; return function () { a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296 } }
