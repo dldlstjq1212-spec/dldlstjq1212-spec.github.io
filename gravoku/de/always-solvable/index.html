@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hat ein Blockpuzzle wie Block Blast immer eine Lösung? 210.750 Runden simuliert</title>
+<meta name="description" content="Wie oft bekommst du bei 8x8-Spielen wie Block Blast drei Blöcke, die nicht alle passen? Eine Simulation mit 210.750 Runden und ein Vergleich von vier Spielweisen.">
+<link rel="canonical" href="https://dldlstjq1212-spec.github.io/gravoku/de/always-solvable/">
+<link rel="alternate" hreflang="en" href="https://dldlstjq1212-spec.github.io/gravoku/always-solvable/">
+<link rel="alternate" hreflang="ko" href="https://dldlstjq1212-spec.github.io/gravoku/ko/always-solvable/">
+<link rel="alternate" hreflang="ja" href="https://dldlstjq1212-spec.github.io/gravoku/ja/always-solvable/">
+<link rel="alternate" hreflang="de" href="https://dldlstjq1212-spec.github.io/gravoku/de/always-solvable/">
+<link rel="alternate" hreflang="fr" href="https://dldlstjq1212-spec.github.io/gravoku/fr/always-solvable/">
+<link rel="alternate" hreflang="es" href="https://dldlstjq1212-spec.github.io/gravoku/es/always-solvable/">
+<link rel="alternate" hreflang="pt" href="https://dldlstjq1212-spec.github.io/gravoku/pt/always-solvable/">
+<link rel="alternate" hreflang="x-default" href="https://dldlstjq1212-spec.github.io/gravoku/always-solvable/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gravoku">
+<meta property="og:title" content="Hat ein Blockpuzzle wie Block Blast immer eine Lösung? 210.750 Runden simuliert">
+<meta property="og:description" content="Wie oft bekommst du bei 8x8-Spielen wie Block Blast drei Blöcke, die nicht alle passen? Eine Simulation mit 210.750 Runden und ein Vergleich von vier Spielweisen.">
+<meta property="og:url" content="https://dldlstjq1212-spec.github.io/gravoku/de/always-solvable/">
+<meta property="og:image" content="https://dldlstjq1212-spec.github.io/gravoku/assets/og-de.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#080d2a">
+<link rel="icon" href="../../assets/favicon.png" type="image/png">
+<link rel="preload" href="../../assets/wordmark.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=f95aba9f">
+<script type="application/ld+json">{"@type": "Article", "headline": "Hat ein 8x8-Blockpuzzle immer eine Lösung?", "description": "Wie oft bekommst du bei 8x8-Spielen wie Block Blast drei Blöcke, die nicht alle passen? Eine Simulation mit 210.750 Runden und ein Vergleich von vier Spielweisen.", "url": "https://dldlstjq1212-spec.github.io/gravoku/de/always-solvable/", "inLanguage": "de", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "image": "https://dldlstjq1212-spec.github.io/gravoku/assets/og-de.jpg", "author": {"@type": "Organization", "name": "Gravoku", "url": "https://dldlstjq1212-spec.github.io/gravoku/"}, "publisher": {"@type": "Organization", "name": "Gravoku", "url": "https://dldlstjq1212-spec.github.io/gravoku/"}, "@context": "https://schema.org"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="mark" href="../../de/">Gravoku</a><nav><a href="../../de/">Tagesrätsel</a><a href="../../de/solver/">Löser</a><a href="../../de/always-solvable/" aria-current="page">Immer lösbar?</a></nav><div class="langs"><a href="../../always-solvable/" hreflang="en" lang="en">English</a><a href="../../ko/always-solvable/" hreflang="ko" lang="ko">한국어</a><a href="../../ja/always-solvable/" hreflang="ja" lang="ja">日本語</a><a href="../../fr/always-solvable/" hreflang="fr" lang="fr">Français</a><a href="../../es/always-solvable/" hreflang="es" lang="es">Español</a><a href="../../pt/always-solvable/" hreflang="pt" lang="pt">Português</a></div></div></header>
+<main class="wrap">
+<h1>Hat ein 8x8-Blockpuzzle immer eine Lösung?</h1>
+<p class="lead">Ich habe einen Computer 8x8-Blockpuzzle spielen lassen und bei jeder Runde mit drei Blöcken geprüft, ob es überhaupt eine Möglichkeit gibt, sie zu legen.</p>
+<article>
+<p><strong>Kurze Antwort: nein.</strong> Werden die Blöcke zufällig verteilt, gibt es Hände, die sich auf keine Weise legen lassen. Hältst du das Brett frei, passiert das fast nie. Waren weniger als 16 Felder belegt, kam es in 86.016 Runden 10-mal vor. Bei 40 oder mehr Feldern waren es 38 %.</p>
+<h2>Je voller das Brett, desto öfter geht nichts mehr</h2>
+<p>Die zweite Spalte zeigt, wie oft sich die drei Blöcke in keiner der sechs Reihenfolgen legen ließen. Die dritte zeigt, wie oft es zwar eine Lösung gab, <em>die falsche Reihenfolge</em> aber in die Sackgasse führt.</p>
+<div class="scroll"><table><thead><tr><th>Belegte Felder</th><th>Keine Lösung</th><th>Falsche Reihenfolge verliert</th><th>Geprüfte Runden</th></tr></thead><tbody><tr><td>0–7</td><td>0 %</td><td>0 %</td><td>5.856</td></tr><tr><td>8–15</td><td>0,012 %</td><td>0,0025 %</td><td>80.160</td></tr><tr><td>16–23</td><td>0,1 %</td><td>0,068 %</td><td>99.308</td></tr><tr><td>24–31</td><td>1,8 %</td><td>2,1 %</td><td>21.866</td></tr><tr><td>32–39</td><td>12,8 %</td><td>20,3 %</td><td>3.254</td></tr><tr><td>40–47</td><td>37,6 %</td><td>44,6 %</td><td>303</td></tr></tbody></table></div>
+<p class="note">Ein sorgfältiges Programm lässt das Brett selten voll werden, deshalb gibt es für volle Bretter weniger Messwerte. Bereiche mit unter 100 Runden fehlen.</p>
+<p>Ist das Brett fast halb voll, scheitert man öfter an der Reihenfolge als an einer fehlenden Lösung. Darum lohnt es sich, alle drei Blöcke anzusehen, bevor man den ersten legt. Die Reihenfolge ist nur aus einem Grund wichtig: Ein früherer Block muss eine Reihe abräumen, damit ein späterer passt. Verschwindet keine Reihe, führt jede Reihenfolge zum selben Brett.</p>
+<h2>Welche Spielweise hält am längsten durch</h2>
+<p>Gleiche Regeln, vier Spielweisen. Gezählt habe ich, wie viele Runden mit drei Blöcken jede bekam, bis nichts mehr ging. Die Balken zeigen den Median.</p>
+<ul class="bars"><li style="display:contents"><span class="name">Blöcke irgendwo hinlegen</span><span class="bar"><i style="--v:0.0214"></i>3</span></li><li style="display:contents"><span class="name">In der gegebenen Reihenfolge, wo die meisten Reihen verschwinden</span><span class="bar"><i style="--v:0.0286"></i>4</span></li><li style="display:contents"><span class="name">Reihenfolge aller drei planen, meiste Reihen abräumen</span><span class="bar"><i style="--v:0.0929"></i>13</span></li><li style="display:contents"><span class="name">Alle drei planen und den besten Platz lassen</span><span class="bar"><i style="--v:1.0000"></i>140</span></li></ul>
+<p class="note">Gespielte Partien von oben nach unten: 4.000, 4.000, 1.200, 1.200. Nach 400 Runden war Schluss, das haben mit der letzten Spielweise 159 Partien erreicht.</p>
+<p>Wer Block für Block nur auf Reihen achtet, ist kaum besser als jemand, der die Blöcke irgendwo hinlegt. Alle drei Blöcke anzusehen und die Reihenfolge zu planen, brachte das 3,2-Fache. Wer dazu auf die <strong>Form der freien Fläche</strong> achtet, kommt davon noch einmal auf das 11-Fache.</p>
+<h2>Vier Gewohnheiten zum Nachmachen</h2>
+<ol>
+<li><strong>Erst alle drei ansehen, dann legen.</strong> Such zuerst den Platz für den größten Block und schaff ihn mit den anderen.</li>
+<li><strong>Immer einen 3x3-Platz freihalten.</strong> Kein anderer Block braucht auf einmal so viel Raum.</li>
+<li><strong>Keine einzelnen Felder einschließen.</strong> Sie bleiben, bis ein Einzelblock kommt oder die ganze Reihe verschwindet.</li>
+<li><strong>Das Brett nicht für eine Reihe zerteilen.</strong> Die letzten beiden Balken oben zeigen den Unterschied zwischen „nur Reihen“ und „auch der Platz“.</li>
+</ol>
+<p>Sitzt du gerade vor einem engen Brett? Gib es in den <a href="../../de/solver/">Löser</a> ein. Er rechnet nach denselben Regeln wie die letzte Spielweise hier.</p>
+<h2>So habe ich gezählt</h2>
+<p>Das Brett hat 8x8 Felder, volle Zeilen und Spalten verschwinden gleichzeitig. Jede Runde bringt drei Blöcke, gleich wahrscheinlich aus 37 Formen gezogen, wobei jede Drehung einzeln zählt. Drehen darf man nicht. Dabei sind das Einzelfeld, Balken mit 2 bis 5 Feldern, 2x2, 2x3, 3x3, der kleine und der große Winkel sowie L, J, T, S und Z. Ob es eine Lösung gibt, habe ich über alle sechs Reihenfolgen und jede Position vollständig geprüft.</p>
+<p>Echte Spiele können davon abweichen. Block Blast und viele andere verraten nicht genau, wie sie Blöcke auswählen. Vielleicht schauen sie auf dein Brett und geben dir etwas, das passt. Dann wären unlösbare Hände seltener als in dieser Tabelle. Bretter von Menschen sind außerdem unordentlicher als die des Programms, bei gleich vielen Feldern kann es also auch öfter klemmen.</p>
+<p>Der <a href="../../assets/engine.js">Code</a> hinter den Zahlen ist dieselbe Datei, mit der auch der Löser auf dieser Seite arbeitet.</p>
+</article>
+<section class="promo"><img src="../../assets/icon.webp" width="92" height="92" alt="Gravoku" loading="lazy"><h2>Gravoku, das Blockpuzzle zum Kippen</h2><p>Das bekannte 8x8-Blockpuzzle, dazu kommt Schwerkraft. Wenn kein Block mehr passt, kippst du das ganze Brett: Alle Blöcke rutschen in eine Richtung und Reihen verschwinden in Ketten. Ohne Herzen, ohne Wartezeit und auch offline.</p>
+<div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.islee.gravoku&amp;hl=de&amp;referrer=utm_source%3Dsite%26utm_medium%3Darticle%26utm_campaign%3Dde">Kostenlos bei Google Play</a><small>Android. Enthält Werbung, In-App-Käufe sind freiwillig</small></div></section>
+</main>
+<footer><div class="wrap"><p>Die Seite des kleinen Indie-Studios hinter Gravoku. Keine Cookies, kein Tracking. <a href="https://dldlstjq1212-spec.github.io/">Kontakt und Datenschutz</a></p><p>Block Blast! ist ein Spiel von Hungry Studio. Diese Seite und Gravoku stehen in keiner Verbindung zu dem Unternehmen.</p><p>Weitere kostenlose Tools vom selben Studio: <a href="/pawlings/mix/">Mischlings-Simulator für Hunde und Katzen (Englisch)</a> · <a href="/tidyhaven/de/play/">Nonogramme online</a></p></div></footer>
+
+</body>
+</html>

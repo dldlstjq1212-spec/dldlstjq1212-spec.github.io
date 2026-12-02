@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Block Blast et les puzzles 8x8 ont-ils toujours une solution ? 210 750 tirages simulés</title>
+<meta name="description" content="Dans un jeu comme Block Blast, à quelle fréquence reçoit-on trois blocs impossibles à poser ? Une simulation de 210 750 tirages sur un plateau 8x8, et quatre façons de jouer comparées.">
+<link rel="canonical" href="https://dldlstjq1212-spec.github.io/gravoku/fr/always-solvable/">
+<link rel="alternate" hreflang="en" href="https://dldlstjq1212-spec.github.io/gravoku/always-solvable/">
+<link rel="alternate" hreflang="ko" href="https://dldlstjq1212-spec.github.io/gravoku/ko/always-solvable/">
+<link rel="alternate" hreflang="ja" href="https://dldlstjq1212-spec.github.io/gravoku/ja/always-solvable/">
+<link rel="alternate" hreflang="de" href="https://dldlstjq1212-spec.github.io/gravoku/de/always-solvable/">
+<link rel="alternate" hreflang="fr" href="https://dldlstjq1212-spec.github.io/gravoku/fr/always-solvable/">
+<link rel="alternate" hreflang="es" href="https://dldlstjq1212-spec.github.io/gravoku/es/always-solvable/">
+<link rel="alternate" hreflang="pt" href="https://dldlstjq1212-spec.github.io/gravoku/pt/always-solvable/">
+<link rel="alternate" hreflang="x-default" href="https://dldlstjq1212-spec.github.io/gravoku/always-solvable/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gravoku">
+<meta property="og:title" content="Block Blast et les puzzles 8x8 ont-ils toujours une solution ? 210 750 tirages simulés">
+<meta property="og:description" content="Dans un jeu comme Block Blast, à quelle fréquence reçoit-on trois blocs impossibles à poser ? Une simulation de 210 750 tirages sur un plateau 8x8, et quatre façons de jouer comparées.">
+<meta property="og:url" content="https://dldlstjq1212-spec.github.io/gravoku/fr/always-solvable/">
+<meta property="og:image" content="https://dldlstjq1212-spec.github.io/gravoku/assets/og-fr.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#080d2a">
+<link rel="icon" href="../../assets/favicon.png" type="image/png">
+<link rel="preload" href="../../assets/wordmark.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=f95aba9f">
+<script type="application/ld+json">{"@type": "Article", "headline": "Un puzzle de blocs 8x8 a-t-il toujours une solution ?", "description": "Dans un jeu comme Block Blast, à quelle fréquence reçoit-on trois blocs impossibles à poser ? Une simulation de 210 750 tirages sur un plateau 8x8, et quatre façons de jouer comparées.", "url": "https://dldlstjq1212-spec.github.io/gravoku/fr/always-solvable/", "inLanguage": "fr", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "image": "https://dldlstjq1212-spec.github.io/gravoku/assets/og-fr.jpg", "author": {"@type": "Organization", "name": "Gravoku", "url": "https://dldlstjq1212-spec.github.io/gravoku/"}, "publisher": {"@type": "Organization", "name": "Gravoku", "url": "https://dldlstjq1212-spec.github.io/gravoku/"}, "@context": "https://schema.org"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="mark" href="../../fr/">Gravoku</a><nav><a href="../../fr/">Casse-tête du jour</a><a href="../../fr/solver/">Solveur</a><a href="../../fr/always-solvable/" aria-current="page">Toujours une solution ?</a></nav><div class="langs"><a href="../../always-solvable/" hreflang="en" lang="en">English</a><a href="../../ko/always-solvable/" hreflang="ko" lang="ko">한국어</a><a href="../../ja/always-solvable/" hreflang="ja" lang="ja">日本語</a><a href="../../de/always-solvable/" hreflang="de" lang="de">Deutsch</a><a href="../../es/always-solvable/" hreflang="es" lang="es">Español</a><a href="../../pt/always-solvable/" hreflang="pt" lang="pt">Português</a></div></div></header>
+<main class="wrap">
+<h1>Un puzzle de blocs 8x8 a-t-il toujours une solution ?</h1>
+<p class="lead">J’ai fait jouer un ordinateur à un puzzle de blocs 8x8 et, à chaque tirage de trois blocs, j’ai vérifié s’il existait une façon de les poser.</p>
+<article>
+<p><strong>Réponse courte : non.</strong> Si les blocs sont tirés au hasard, certains tirages sont impossibles quoi que tu fasses. Mais avec un plateau dégagé, cela n’arrive presque jamais. Avec moins de 16 cases remplies, c’est arrivé 10 fois sur 86 016 tirages. Avec 40 cases ou plus, c’était 38 %.</p>
+<h2>Plus le plateau est plein, plus on se bloque</h2>
+<p>La deuxième colonne indique combien de fois les trois blocs ne rentraient dans aucun des six ordres. La troisième, combien de fois une solution existait alors que <em>le mauvais ordre</em> menait à l’impasse.</p>
+<div class="scroll"><table><thead><tr><th>Cases remplies</th><th>Aucune solution</th><th>Le mauvais ordre bloque</th><th>Tirages vérifiés</th></tr></thead><tbody><tr><td>0–7</td><td>0 %</td><td>0 %</td><td>5 856</td></tr><tr><td>8–15</td><td>0,012 %</td><td>0,0025 %</td><td>80 160</td></tr><tr><td>16–23</td><td>0,1 %</td><td>0,068 %</td><td>99 308</td></tr><tr><td>24–31</td><td>1,8 %</td><td>2,1 %</td><td>21 866</td></tr><tr><td>32–39</td><td>12,8 %</td><td>20,3 %</td><td>3 254</td></tr><tr><td>40–47</td><td>37,6 %</td><td>44,6 %</td><td>303</td></tr></tbody></table></div>
+<p class="note">Un programme prudent laisse rarement le plateau se remplir, il y a donc moins de mesures pour les plateaux chargés. Les tranches de moins de 100 tirages ne sont pas affichées.</p>
+<p>Quand le plateau est presque à moitié plein, on perd plus souvent à cause de l’ordre que faute de solution. D’où l’intérêt de regarder les trois blocs avant de poser le premier. L’ordre ne compte que pour une raison : un bloc doit effacer une ligne pour que le suivant rentre. Si aucune ligne ne s’efface, tous les ordres donnent le même plateau.</p>
+<h2>Quelle façon de jouer tient le plus longtemps</h2>
+<p>Mêmes règles, quatre façons de jouer. J’ai compté combien de tirages de trois blocs chacune recevait avant de se bloquer. Les barres montrent la médiane.</p>
+<ul class="bars"><li style="display:contents"><span class="name">Poser n’importe où</span><span class="bar"><i style="--v:0.0214"></i>3</span></li><li style="display:contents"><span class="name">Dans l’ordre reçu, là où le plus de lignes s’effacent</span><span class="bar"><i style="--v:0.0286"></i>4</span></li><li style="display:contents"><span class="name">Prévoir l’ordre des trois, effacer le plus de lignes</span><span class="bar"><i style="--v:0.0929"></i>13</span></li><li style="display:contents"><span class="name">Prévoir les trois, laisser le meilleur espace</span><span class="bar"><i style="--v:1.0000"></i>140</span></li></ul>
+<p class="note">Parties jouées, de haut en bas : 4 000, 4 000, 1 200, 1 200. Une partie s’arrêtait à 400 tirages ; 159 parties y sont arrivées avec la dernière méthode.</p>
+<p>Chasser les lignes bloc par bloc fait à peine mieux que poser n’importe où. Regarder les trois blocs et choisir l’ordre multiplie la durée par 3,2. Faire attention en plus à <strong>la forme de l’espace vide</strong> la multiplie encore par 11.</p>
+<h2>Quatre habitudes à prendre</h2>
+<ol>
+<li><strong>Regarde les trois blocs avant d’en poser un.</strong> Choisis la place du plus gros, puis sers-toi des autres pour la libérer.</li>
+<li><strong>Garde toujours une place 3x3.</strong> Aucun autre bloc ne demande autant d’espace d’un coup.</li>
+<li><strong>N’enferme pas de case isolée.</strong> Elle reste là jusqu’à un bloc d’une case ou jusqu’à ce que toute la ligne s’efface.</li>
+<li><strong>Ne coupe pas le plateau en deux pour une seule ligne.</strong> Les deux dernières barres ci-dessus montrent l’écart entre regarder les lignes et regarder aussi l’espace.</li>
+</ol>
+<p>Tu es coincé en ce moment ? Entre ton plateau dans le <a href="../../fr/solver/">solveur</a>. Il applique les mêmes règles que la dernière méthode.</p>
+<h2>Comment j’ai compté</h2>
+<p>Le plateau fait 8x8, et les rangées et colonnes pleines s’effacent en même temps. Chaque tirage donne trois blocs, choisis avec la même probabilité parmi 37 formes en comptant chaque orientation, sans rotation possible. On y trouve la case seule, les barres de 2 à 5, les blocs 2x2, 2x3 et 3x3, le petit et le grand angle, et les formes L, J, T, S et Z. Pour savoir si un tirage avait une solution, j’ai vérifié les six ordres et tous les emplacements jusqu’au bout.</p>
+<p>Les vrais jeux peuvent faire autrement. Block Blast et beaucoup d’autres ne publient pas en détail leur façon de choisir les blocs, et ils peuvent tenir compte de ton plateau pour te donner quelque chose qui rentre. Les tirages impossibles seraient alors plus rares que dans ce tableau. Les plateaux des humains sont aussi plus désordonnés que ceux du programme : à nombre de cases égal, tu peux te bloquer plus souvent.</p>
+<p>Le <a href="../../assets/engine.js">code</a> qui a produit ces chiffres est le même fichier que celui du solveur de ce site.</p>
+</article>
+<section class="promo"><img src="../../assets/icon.webp" width="92" height="92" alt="Gravoku" loading="lazy"><h2>Gravoku, le puzzle de blocs qui s’incline</h2><p>Le puzzle de blocs 8x8 que tu connais, avec la gravité en plus. Quand plus rien ne rentre, incline tout le plateau : les blocs glissent tous du même côté et les lignes disparaissent en chaîne. Sans vies, sans attente, et même hors ligne.</p>
+<div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.islee.gravoku&amp;hl=fr&amp;referrer=utm_source%3Dsite%26utm_medium%3Darticle%26utm_campaign%3Dfr">Gratuit sur Google Play</a><small>Android. Avec publicités, achats intégrés facultatifs</small></div></section>
+</main>
+<footer><div class="wrap"><p>Le site du petit studio indépendant qui crée Gravoku. Aucun cookie, aucun pistage. <a href="https://dldlstjq1212-spec.github.io/">Contact et confidentialité</a></p><p>Block Blast! est un jeu de Hungry Studio. Ce site et Gravoku n’ont aucun lien avec cette société.</p><p>D’autres outils gratuits du même studio : <a href="/pawlings/mix/">simulateur de croisements chiens et chats (en anglais)</a> · <a href="/tidyhaven/fr/play/">nonogrammes en ligne</a></p></div></footer>
+
+</body>
+</html>

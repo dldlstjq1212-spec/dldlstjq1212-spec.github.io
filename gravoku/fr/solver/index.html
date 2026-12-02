@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solveur de puzzle de blocs : la solution pour les jeux 8x8 comme Block Blast</title>
+<meta name="description" content="Entre ton plateau et tes trois blocs, ou lis une capture d’écran, et vois le meilleur ordre et les meilleurs emplacements. Tout se passe dans ton navigateur. Gratuit, sans application ni inscription.">
+<link rel="canonical" href="https://dldlstjq1212-spec.github.io/gravoku/fr/solver/">
+<link rel="alternate" hreflang="en" href="https://dldlstjq1212-spec.github.io/gravoku/solver/">
+<link rel="alternate" hreflang="ko" href="https://dldlstjq1212-spec.github.io/gravoku/ko/solver/">
+<link rel="alternate" hreflang="ja" href="https://dldlstjq1212-spec.github.io/gravoku/ja/solver/">
+<link rel="alternate" hreflang="de" href="https://dldlstjq1212-spec.github.io/gravoku/de/solver/">
+<link rel="alternate" hreflang="fr" href="https://dldlstjq1212-spec.github.io/gravoku/fr/solver/">
+<link rel="alternate" hreflang="es" href="https://dldlstjq1212-spec.github.io/gravoku/es/solver/">
+<link rel="alternate" hreflang="pt" href="https://dldlstjq1212-spec.github.io/gravoku/pt/solver/">
+<link rel="alternate" hreflang="x-default" href="https://dldlstjq1212-spec.github.io/gravoku/solver/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gravoku">
+<meta property="og:title" content="Solveur de puzzle de blocs : la solution pour les jeux 8x8 comme Block Blast">
+<meta property="og:description" content="Entre ton plateau et tes trois blocs, ou lis une capture d’écran, et vois le meilleur ordre et les meilleurs emplacements. Tout se passe dans ton navigateur. Gratuit, sans application ni inscription.">
+<meta property="og:url" content="https://dldlstjq1212-spec.github.io/gravoku/fr/solver/">
+<meta property="og:image" content="https://dldlstjq1212-spec.github.io/gravoku/assets/og-fr.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#080d2a">
+<link rel="icon" href="../../assets/favicon.png" type="image/png">
+<link rel="preload" href="../../assets/wordmark.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=f95aba9f">
+<script type="application/ld+json">{"@type": "WebApplication", "name": "Solveur de puzzle de blocs 8x8", "url": "https://dldlstjq1212-spec.github.io/gravoku/fr/solver/", "description": "Entre ton plateau et tes trois blocs, ou lis une capture d’écran, et vois le meilleur ordre et les meilleurs emplacements. Tout se passe dans ton navigateur. Gratuit, sans application ni inscription.", "inLanguage": "fr", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "Gravoku", "url": "https://dldlstjq1212-spec.github.io/gravoku/"}, "@context": "https://schema.org"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="mark" href="../../fr/">Gravoku</a><nav><a href="../../fr/">Casse-tête du jour</a><a href="../../fr/solver/" aria-current="page">Solveur</a><a href="../../fr/always-solvable/">Toujours une solution ?</a></nav><div class="langs"><a href="../../solver/" hreflang="en" lang="en">English</a><a href="../../ko/solver/" hreflang="ko" lang="ko">한국어</a><a href="../../ja/solver/" hreflang="ja" lang="ja">日本語</a><a href="../../de/solver/" hreflang="de" lang="de">Deutsch</a><a href="../../es/solver/" hreflang="es" lang="es">Español</a><a href="../../pt/solver/" hreflang="pt" lang="pt">Português</a></div></div></header>
+<main class="wrap">
+<h1>Solveur de puzzle de blocs 8x8</h1>
+<p class="lead">Entre le plateau et tes trois blocs : tu vois où poser chacun et dans quel ordre. Il marche pour les jeux comme Block Blast, qui donnent trois blocs à la fois sur un plateau 8x8.</p>
+<section class="solver" id="solver" data-t="{&quot;cell&quot;:&quot;Rangée {r}, colonne {c}&quot;,&quot;filled&quot;:&quot;{n} cases remplies&quot;,&quot;shape&quot;:&quot;Bloc de {n} cases, largeur {w}, hauteur {h}&quot;,&quot;piece&quot;:&quot;Bloc {n}&quot;,&quot;where&quot;:&quot;Coin en haut à gauche : rangée {r}, colonne {c}&quot;,&quot;lines&quot;:&quot;Lignes effacées : {n}&quot;,&quot;found&quot;:&quot;Pose-les dans cet ordre&quot;,&quot;foundLines&quot;:&quot;Lignes effacées au total : {n}. {ways} possibilités comparées, la solution retenue laisse le meilleur espace.&quot;,&quot;foundNone&quot;:&quot;Aucune ligne ne s’efface cette fois. {ways} possibilités comparées, la solution retenue laisse le meilleur espace.&quot;,&quot;none&quot;:&quot;Aucune solution : les trois blocs ne rentrent pas&quot;,&quot;nonePartial&quot;:&quot;Tous les ordres et tous les emplacements ont été vérifiés. Nombre de blocs que tu peux encore poser : {n}.&quot;,&quot;noneAll&quot;:&quot;Aucun de ces blocs ne rentre.&quot;,&quot;apply&quot;:&quot;Jouer ces coups et entrer les blocs suivants&quot;,&quot;share&quot;:&quot;Partager ce plateau&quot;,&quot;copied&quot;:&quot;Lien copié&quot;,&quot;copy&quot;:&quot;Copie le lien ci-dessous&quot;,&quot;pick&quot;:&quot;Choisis d’abord au moins un bloc.&quot;,&quot;busy&quot;:&quot;Vérification de tous les ordres et emplacements…&quot;,&quot;error&quot;:&quot;Le calcul a échoué. Recharge la page et réessaie.&quot;,&quot;badImage&quot;:&quot;Impossible d’ouvrir cette image. Choisis une capture d’écran en PNG ou JPG.&quot;}" data-worker="../../assets/solver-worker.js?v=f95aba9f">
+<div>
+<h2>1. Remplis le plateau</h2><p class="hint">Touche les cases occupées ou fais glisser pour les peindre.</p>
+<div class="s-board" role="group" aria-label="Plateau 8x8"></div>
+<div class="s-tools"><label class="btn quiet" tabindex="0">Lire une capture d’écran<input type="file" class="s-file" accept="image/*" hidden></label><button type="button" class="btn quiet s-clear">Vider le plateau</button><button type="button" class="btn quiet s-sample">Voir un exemple</button><span class="s-count" aria-live="polite"></span></div>
+</div>
+<div>
+<h2>2. Choisis tes trois blocs</h2><p class="hint">Sélectionne un emplacement puis une forme ci-dessous. Touche encore l’emplacement sélectionné pour le vider.</p>
+<div class="slots"><button type="button" class="slot" aria-label="Emplacement du bloc 1"></button><button type="button" class="slot" aria-label="Emplacement du bloc 2"></button><button type="button" class="slot" aria-label="Emplacement du bloc 3"></button></div>
+<div class="palette"></div>
+<details class="draw"><summary>Dessiner une forme absente de la liste</summary><div class="draw-grid"></div><button type="button" class="btn quiet draw-use">Utiliser cette forme</button></details>
+<button type="button" class="btn s-solve">Trouver la solution</button>
+</div>
+<div class="shot" hidden><p class="hint">Aligne la grille jaune sur le plateau. Fais glisser l’intérieur pour la déplacer, le point en bas à droite pour changer sa taille. L’image ne quitte jamais ton appareil.</p><div class="pic"><canvas></canvas><div class="frame"><span class="knob"></span></div></div><div class="row"><button type="button" class="btn shot-read">Lire le plateau</button><button type="button" class="btn quiet shot-close">Annuler</button></div></div>
+<div class="s-out" aria-live="polite" hidden></div>
+</section><article>
+<h2>Comment la solution est choisie</h2>
+<p>Le solveur vérifie les six ordres possibles de tes trois blocs et tous les emplacements, sans en sauter un seul. Il préfère les coups qui effacent des lignes tout en laissant un bon espace pour la suite. Il regarde quatre choses :</p>
+<ul>
+<li>le nombre d’endroits où un bloc 3x3 rentre encore</li>
+<li>si une barre de cinq cases rentre en largeur et en hauteur</li>
+<li>si une case isolée se retrouve enfermée</li>
+<li>si les cases remplies restent bien groupées</li>
+</ul>
+<p>En jouant seul avec ces règles, l’ordinateur tient 140 tirages de trois blocs (médiane). S’il cherche seulement à effacer le plus de lignes possible, il en tient 13. La comparaison complète est dans <a href="../../fr/always-solvable/">l’article sur la simulation</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Et si la capture est mal lue ?</h3>
+<p>Aligne la grille sur le bord du plateau et recommence. Quand les blocs et les cases vides ont des couleurs proches, quelques cases peuvent être fausses : touche-les pour les corriger. Les trois blocs se choisissent à la main.</p>
+<h3>Les points de combo sont-ils comptés ?</h3>
+<p>Non. Le calcul des points change d’un jeu à l’autre, donc le solveur cherche à te faire tenir. En général, les points suivent.</p>
+<h3>Y a-t-il toujours une solution ?</h3>
+<p>Non. Si les blocs sont tirés au hasard, les tirages impossibles deviennent plus fréquents quand le plateau se remplit. J’ai <a href="../../fr/always-solvable/">compté combien de fois cela arrive</a>.</p>
+</article>
+<section class="promo"><img src="../../assets/icon.webp" width="92" height="92" alt="Gravoku" loading="lazy"><h2>Gravoku, le puzzle de blocs qui s’incline</h2><p>Le puzzle de blocs 8x8 que tu connais, avec la gravité en plus. Quand plus rien ne rentre, incline tout le plateau : les blocs glissent tous du même côté et les lignes disparaissent en chaîne. Sans vies, sans attente, et même hors ligne.</p>
+<div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.islee.gravoku&amp;hl=fr&amp;referrer=utm_source%3Dsite%26utm_medium%3Dsolver%26utm_campaign%3Dfr">Gratuit sur Google Play</a><small>Android. Avec publicités, achats intégrés facultatifs</small></div></section>
+</main>
+<footer><div class="wrap"><p>Le site du petit studio indépendant qui crée Gravoku. Aucun cookie, aucun pistage. <a href="https://dldlstjq1212-spec.github.io/">Contact et confidentialité</a></p><p>Block Blast! est un jeu de Hungry Studio. Ce site et Gravoku n’ont aucun lien avec cette société.</p><p>D’autres outils gratuits du même studio : <a href="/pawlings/mix/">simulateur de croisements chiens et chats (en anglais)</a> · <a href="/tidyhaven/fr/play/">nonogrammes en ligne</a></p></div></footer>
+<script src="../../assets/engine.js?v=f95aba9f" defer></script><script src="../../assets/solver.js?v=f95aba9f" defer></script>
+</body>
+</html>

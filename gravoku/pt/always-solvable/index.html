@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Block Blast e jogos de blocos 8x8 sempre têm solução? 210.750 rodadas simuladas</title>
+<meta name="description" content="Em jogos como Block Blast, com que frequência vêm três peças que não dá para colocar? Uma simulação de 210.750 rodadas num tabuleiro 8x8 e quatro jeitos de jogar comparados.">
+<link rel="canonical" href="https://dldlstjq1212-spec.github.io/gravoku/pt/always-solvable/">
+<link rel="alternate" hreflang="en" href="https://dldlstjq1212-spec.github.io/gravoku/always-solvable/">
+<link rel="alternate" hreflang="ko" href="https://dldlstjq1212-spec.github.io/gravoku/ko/always-solvable/">
+<link rel="alternate" hreflang="ja" href="https://dldlstjq1212-spec.github.io/gravoku/ja/always-solvable/">
+<link rel="alternate" hreflang="de" href="https://dldlstjq1212-spec.github.io/gravoku/de/always-solvable/">
+<link rel="alternate" hreflang="fr" href="https://dldlstjq1212-spec.github.io/gravoku/fr/always-solvable/">
+<link rel="alternate" hreflang="es" href="https://dldlstjq1212-spec.github.io/gravoku/es/always-solvable/">
+<link rel="alternate" hreflang="pt" href="https://dldlstjq1212-spec.github.io/gravoku/pt/always-solvable/">
+<link rel="alternate" hreflang="x-default" href="https://dldlstjq1212-spec.github.io/gravoku/always-solvable/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gravoku">
+<meta property="og:title" content="Block Blast e jogos de blocos 8x8 sempre têm solução? 210.750 rodadas simuladas">
+<meta property="og:description" content="Em jogos como Block Blast, com que frequência vêm três peças que não dá para colocar? Uma simulação de 210.750 rodadas num tabuleiro 8x8 e quatro jeitos de jogar comparados.">
+<meta property="og:url" content="https://dldlstjq1212-spec.github.io/gravoku/pt/always-solvable/">
+<meta property="og:image" content="https://dldlstjq1212-spec.github.io/gravoku/assets/og-pt.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#080d2a">
+<link rel="icon" href="../../assets/favicon.png" type="image/png">
+<link rel="preload" href="../../assets/wordmark.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=f95aba9f">
+<script type="application/ld+json">{"@type": "Article", "headline": "Um jogo de blocos 8x8 sempre tem solução?", "description": "Em jogos como Block Blast, com que frequência vêm três peças que não dá para colocar? Uma simulação de 210.750 rodadas num tabuleiro 8x8 e quatro jeitos de jogar comparados.", "url": "https://dldlstjq1212-spec.github.io/gravoku/pt/always-solvable/", "inLanguage": "pt", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "image": "https://dldlstjq1212-spec.github.io/gravoku/assets/og-pt.jpg", "author": {"@type": "Organization", "name": "Gravoku", "url": "https://dldlstjq1212-spec.github.io/gravoku/"}, "publisher": {"@type": "Organization", "name": "Gravoku", "url": "https://dldlstjq1212-spec.github.io/gravoku/"}, "@context": "https://schema.org"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="mark" href="../../pt/">Gravoku</a><nav><a href="../../pt/">Desafio do dia</a><a href="../../pt/solver/">Solucionador</a><a href="../../pt/always-solvable/" aria-current="page">Sempre tem solução?</a></nav><div class="langs"><a href="../../always-solvable/" hreflang="en" lang="en">English</a><a href="../../ko/always-solvable/" hreflang="ko" lang="ko">한국어</a><a href="../../ja/always-solvable/" hreflang="ja" lang="ja">日本語</a><a href="../../de/always-solvable/" hreflang="de" lang="de">Deutsch</a><a href="../../fr/always-solvable/" hreflang="fr" lang="fr">Français</a><a href="../../es/always-solvable/" hreflang="es" lang="es">Español</a></div></div></header>
+<main class="wrap">
+<h1>Um jogo de blocos 8x8 sempre tem solução?</h1>
+<p class="lead">Coloquei um computador para jogar um quebra-cabeça de blocos 8x8 e, a cada rodada de três peças, verifiquei se existia algum jeito de colocá-las.</p>
+<article>
+<p><strong>Resposta curta: não.</strong> Se as peças vêm ao acaso, existem rodadas que não dá para colocar de jeito nenhum. Mas, com o tabuleiro livre, isso quase nunca acontece. Com menos de 16 casas ocupadas, aconteceu 10 vezes em 86.016 rodadas. Com 40 ou mais, foram 38%.</p>
+<h2>Quanto mais cheio, mais você trava</h2>
+<p>A segunda coluna mostra quantas vezes as três peças não cabiam em nenhuma das seis ordens. A terceira, quantas vezes havia solução, mas <em>a ordem errada</em> deixava você sem saída.</p>
+<div class="scroll"><table><thead><tr><th>Casas ocupadas</th><th>Sem solução</th><th>A ordem errada perde</th><th>Rodadas verificadas</th></tr></thead><tbody><tr><td>0–7</td><td>0%</td><td>0%</td><td>5.856</td></tr><tr><td>8–15</td><td>0,012%</td><td>0,0025%</td><td>80.160</td></tr><tr><td>16–23</td><td>0,1%</td><td>0,068%</td><td>99.308</td></tr><tr><td>24–31</td><td>1,8%</td><td>2,1%</td><td>21.866</td></tr><tr><td>32–39</td><td>12,8%</td><td>20,3%</td><td>3.254</td></tr><tr><td>40–47</td><td>37,6%</td><td>44,6%</td><td>303</td></tr></tbody></table></div>
+<p class="note">Um programa cuidadoso raramente deixa o tabuleiro encher, por isso há menos dados de tabuleiros cheios. Faixas com menos de 100 rodadas não aparecem.</p>
+<p>Com o tabuleiro quase pela metade, perde-se mais por causa da ordem do que por falta de solução. Por isso vale olhar as três peças antes de colocar a primeira. A ordem só importa por um motivo: uma peça precisa limpar uma linha para a próxima caber. Se nada some, todas as ordens terminam no mesmo tabuleiro.</p>
+<h2>Qual jeito de jogar dura mais</h2>
+<p>As mesmas regras e quatro jeitos de jogar. Contei quantas rodadas de três peças cada um recebeu até travar. As barras mostram a mediana.</p>
+<ul class="bars"><li style="display:contents"><span class="name">Colocar em qualquer lugar</span><span class="bar"><i style="--v:0.0214"></i>3</span></li><li style="display:contents"><span class="name">Na ordem recebida, onde mais linhas somem</span><span class="bar"><i style="--v:0.0286"></i>4</span></li><li style="display:contents"><span class="name">Planejar a ordem das três, limpar mais linhas</span><span class="bar"><i style="--v:0.0929"></i>13</span></li><li style="display:contents"><span class="name">Planejar as três e deixar o melhor espaço</span><span class="bar"><i style="--v:1.0000"></i>140</span></li></ul>
+<p class="note">Partidas jogadas, de cima para baixo: 4.000, 4.000, 1.200, 1.200. Cada partida parava em 400 rodadas; com o último jeito, 159 chegaram lá.</p>
+<p>Caçar linhas peça por peça quase não ganha de colocar em qualquer lugar. Olhar as três e escolher a ordem multiplicou a duração por 3,2. Cuidar também do <strong>formato do espaço livre</strong> multiplicou de novo por 11.</p>
+<h2>Quatro hábitos para copiar</h2>
+<ol>
+<li><strong>Olhe as três antes de colocar uma.</strong> Decida onde vai a maior e use as outras para abrir esse espaço.</li>
+<li><strong>Deixe sempre um espaço 3x3 livre.</strong> Nenhuma outra peça pede tanto espaço de uma vez.</li>
+<li><strong>Não cerque casas soltas.</strong> Elas ficam ali até vir uma peça de uma casa ou a linha inteira sumir.</li>
+<li><strong>Não divida o tabuleiro por causa de uma linha.</strong> As duas últimas barras acima mostram a diferença entre olhar só as linhas e olhar também o espaço.</li>
+</ol>
+<p>Está travado agora mesmo? Coloque seu tabuleiro no <a href="../../pt/solver/">solucionador</a>. Ele usa as mesmas regras do último jeito de jogar.</p>
+<h2>Como eu contei</h2>
+<p>O tabuleiro é 8x8, e linhas e colunas cheias somem ao mesmo tempo. Cada rodada dá três peças, sorteadas com a mesma chance entre 37 formas, contando cada orientação, sem poder girar. São a casa única, barras de 2 a 5, 2x2, 2x3, 3x3, o canto pequeno e o grande, e as formas L, J, T, S e Z. Para saber se uma rodada tinha solução, verifiquei as seis ordens e todos os lugares até o fim.</p>
+<p>Os jogos de verdade podem ser diferentes. Block Blast e muitos outros não publicam em detalhes como escolhem as peças, e talvez olhem seu tabuleiro para dar algo que caiba. Nesse caso, as rodadas impossíveis seriam mais raras do que nesta tabela. Os tabuleiros das pessoas também são mais bagunçados que os do programa, então, com as mesmas casas ocupadas, você pode travar mais vezes.</p>
+<p>O <a href="../../assets/engine.js">código</a> por trás desses números é o mesmo arquivo que roda o solucionador deste site.</p>
+</article>
+<section class="promo"><img src="../../assets/icon.webp" width="92" height="92" alt="Gravoku" loading="lazy"><h2>Gravoku, o jogo de blocos que inclina</h2><p>O quebra-cabeça de blocos 8x8 que você já conhece, agora com gravidade. Quando nada mais couber, incline o tabuleiro inteiro: todos os blocos escorregam para aquele lado e as linhas somem em cadeia. Sem vidas, sem espera e também sem internet.</p>
+<div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.islee.gravoku&amp;hl=pt&amp;referrer=utm_source%3Dsite%26utm_medium%3Darticle%26utm_campaign%3Dpt">Grátis no Google Play</a><small>Android. Com anúncios, compras no app são opcionais</small></div></section>
+</main>
+<footer><div class="wrap"><p>O site do pequeno estúdio independente que faz o Gravoku. Sem cookies e sem rastreamento. <a href="https://dldlstjq1212-spec.github.io/">Contato e privacidade</a></p><p>Block Blast! é um jogo da Hungry Studio. Este site e o Gravoku não têm ligação com essa empresa.</p><p>Mais ferramentas grátis do mesmo estúdio: <a href="/pawlings/mix/">simulador de cruzamentos de cães e gatos (em inglês)</a> · <a href="/tidyhaven/pt-br/play/">nonogramas online</a></p></div></footer>
+
+</body>
+</html>

@@ -15,7 +15,7 @@ header.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;pad
 nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}
 nav a{color:var(--muted);text-decoration:none;padding:6px 0}
 nav a[aria-current]{color:#fff;box-shadow:0 2px 0 var(--gem)}
-.langs{margin-left:auto;font-size:14px;display:flex;gap:12px}
+.langs{margin-left:auto;font-size:14px;display:flex;flex-wrap:wrap;gap:4px 12px}
 .langs a{color:var(--muted)}
 h1{font-size:clamp(27px,4.4vw,40px);line-height:1.25;margin:34px 0 10px;text-wrap:balance;word-break:keep-all}
 h2{font-size:24px;line-height:1.35;margin:46px 0 10px;text-wrap:balance;word-break:keep-all}
@@ -56,7 +56,9 @@ small,.note{color:var(--muted);font-size:14.5px}
 .q-tab.ok{background:#1f6b46}
 .q-msg{font-size:21px;font-weight:700;line-height:1.45;min-height:3em;margin:10px 0}
 .q-done{border-top:1px solid var(--line);margin-top:18px;padding-top:16px}
-.q-done p{margin:0 0 14px}
+.q-done p{margin:0 0 8px}
+.q-score{font-weight:700;color:var(--gem)}
+.q-done .row{margin-top:14px}
 
 /* 솔버 */
 .solver{display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:26px 44px;align-items:start}

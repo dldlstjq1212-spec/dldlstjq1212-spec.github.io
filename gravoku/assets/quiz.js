@@ -15,6 +15,19 @@
     var old = JSON.parse(localStorage.getItem('gravoku-quiz') || 'null');
     if (old && old.day === day) save = old;
   } catch (e) { /* 저장을 막아 둔 브라우저에서도 그대로 논다 */ }
+  // 세 문제를 다 푼 날이 이어진 일수: { last: 마지막으로 다 푼 날, n: 일수 }
+  var streak = { last: -9, n: 0 };
+  try { streak = JSON.parse(localStorage.getItem('gravoku-streak') || 'null') || streak; } catch (e) { /* 같음 */ }
+  function bumpStreak() {
+    if (!save.solved.every(Boolean) || streak.last === day) return;
+    streak = { last: day, n: streak.last === day - 1 ? streak.n + 1 : 1 };
+    try { localStorage.setItem('gravoku-streak', JSON.stringify(streak)); } catch (e) { /* 같음 */ }
+  }
+  function score() {
+    var n = save.tries.reduce(function (a, t) { return a + t.length; }, 0);
+    return fmt(T.total, { n: n }) + (streak.last === day && streak.n > 1 ? ' · ' + fmt(T.streak, { n: streak.n }) : '');
+  }
+  function showDone() { done.hidden = !save.solved.every(Boolean); if (!done.hidden) $('.q-score').textContent = score(); }
   function store() { try { localStorage.setItem('gravoku-quiz', JSON.stringify(save)); } catch (e) { /* 같음 */ } }
   function fmt(s, o) { return s.replace(/\{(\w+)\}/g, function (_, k) { return o[k]; }); }
   function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
@@ -46,7 +59,7 @@
       t.setAttribute('aria-current', i === k ? 'true' : 'false');
       t.classList.toggle('ok', save.solved[i]);
     });
-    done.hidden = !save.solved.every(Boolean);
+    showDone();
   }
 
   async function play(dir) {
@@ -79,11 +92,12 @@
     if (r.gems === 4) {
       if (first) save.solved[cur] = true;
       store();
+      bumpStreak();
       box.classList.add('win');
       msg.textContent = fmt(T.win, { n: chain });
       tabs[cur].classList.add('ok');
       var k = save.solved.indexOf(false);
-      if (k >= 0) { nextBtn.hidden = false; nextBtn.focus({ preventScroll: true }); } else done.hidden = false;
+      if (k >= 0) { nextBtn.hidden = false; nextBtn.focus({ preventScroll: true }); } else showDone();
       nextBtn.onclick = function () { load(k); };
     } else {
       store();
@@ -115,7 +129,7 @@
 
   shareBtn.addEventListener('click', async function () {
     var rows = save.tries.map(function (t) { return t.map(function (_, i) { return i === t.length - 1 ? '🟩' : '🟥'; }).join(''); });
-    var text = fmt(T.share, { n: day + 1 }) + '\n' + rows.join('\n') + '\n' + location.origin + location.pathname;
+    var text = fmt(T.share, { n: day + 1 }) + '\n' + rows.join('\n') + '\n' + score() + '\n' + location.origin + location.pathname;
     try {
       if (navigator.share && /Mobi|Android/i.test(navigator.userAgent)) await navigator.share({ text: text });
       else { await navigator.clipboard.writeText(text); shareBtn.textContent = T.copied; }

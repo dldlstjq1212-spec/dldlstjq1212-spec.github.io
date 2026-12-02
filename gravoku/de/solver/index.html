@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blockpuzzle-Löser: die Lösung für 8x8-Spiele wie Block Blast (kostenlos)</title>
+<meta name="description" content="Brett und drei Blöcke eingeben oder einen Screenshot einlesen, und du siehst die beste Reihenfolge und Position. Alles läuft in deinem Browser. Ohne App, ohne Anmeldung, auf Deutsch.">
+<link rel="canonical" href="https://dldlstjq1212-spec.github.io/gravoku/de/solver/">
+<link rel="alternate" hreflang="en" href="https://dldlstjq1212-spec.github.io/gravoku/solver/">
+<link rel="alternate" hreflang="ko" href="https://dldlstjq1212-spec.github.io/gravoku/ko/solver/">
+<link rel="alternate" hreflang="ja" href="https://dldlstjq1212-spec.github.io/gravoku/ja/solver/">
+<link rel="alternate" hreflang="de" href="https://dldlstjq1212-spec.github.io/gravoku/de/solver/">
+<link rel="alternate" hreflang="fr" href="https://dldlstjq1212-spec.github.io/gravoku/fr/solver/">
+<link rel="alternate" hreflang="es" href="https://dldlstjq1212-spec.github.io/gravoku/es/solver/">
+<link rel="alternate" hreflang="pt" href="https://dldlstjq1212-spec.github.io/gravoku/pt/solver/">
+<link rel="alternate" hreflang="x-default" href="https://dldlstjq1212-spec.github.io/gravoku/solver/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gravoku">
+<meta property="og:title" content="Blockpuzzle-Löser: die Lösung für 8x8-Spiele wie Block Blast (kostenlos)">
+<meta property="og:description" content="Brett und drei Blöcke eingeben oder einen Screenshot einlesen, und du siehst die beste Reihenfolge und Position. Alles läuft in deinem Browser. Ohne App, ohne Anmeldung, auf Deutsch.">
+<meta property="og:url" content="https://dldlstjq1212-spec.github.io/gravoku/de/solver/">
+<meta property="og:image" content="https://dldlstjq1212-spec.github.io/gravoku/assets/og-de.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#080d2a">
+<link rel="icon" href="../../assets/favicon.png" type="image/png">
+<link rel="preload" href="../../assets/wordmark.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=f95aba9f">
+<script type="application/ld+json">{"@type": "WebApplication", "name": "Löser für 8x8-Blockpuzzles", "url": "https://dldlstjq1212-spec.github.io/gravoku/de/solver/", "description": "Brett und drei Blöcke eingeben oder einen Screenshot einlesen, und du siehst die beste Reihenfolge und Position. Alles läuft in deinem Browser. Ohne App, ohne Anmeldung, auf Deutsch.", "inLanguage": "de", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "Gravoku", "url": "https://dldlstjq1212-spec.github.io/gravoku/"}, "@context": "https://schema.org"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="mark" href="../../de/">Gravoku</a><nav><a href="../../de/">Tagesrätsel</a><a href="../../de/solver/" aria-current="page">Löser</a><a href="../../de/always-solvable/">Immer lösbar?</a></nav><div class="langs"><a href="../../solver/" hreflang="en" lang="en">English</a><a href="../../ko/solver/" hreflang="ko" lang="ko">한국어</a><a href="../../ja/solver/" hreflang="ja" lang="ja">日本語</a><a href="../../fr/solver/" hreflang="fr" lang="fr">Français</a><a href="../../es/solver/" hreflang="es" lang="es">Español</a><a href="../../pt/solver/" hreflang="pt" lang="pt">Português</a></div></div></header>
+<main class="wrap">
+<h1>Löser für 8x8-Blockpuzzles</h1>
+<p class="lead">Gib das Brett und deine drei Blöcke ein. Du siehst, wohin jeder gehört und in welcher Reihenfolge. Das klappt bei Spielen wie Block Blast, die immer drei Blöcke für ein 8x8-Brett geben.</p>
+<section class="solver" id="solver" data-t="{&quot;cell&quot;:&quot;Zeile {r}, Spalte {c}&quot;,&quot;filled&quot;:&quot;{n} Felder belegt&quot;,&quot;shape&quot;:&quot;Block mit {n} Feldern, {w} breit, {h} hoch&quot;,&quot;piece&quot;:&quot;Block {n}&quot;,&quot;where&quot;:&quot;Obere linke Ecke: Zeile {r}, Spalte {c}&quot;,&quot;lines&quot;:&quot;Abgeräumte Reihen: {n}&quot;,&quot;found&quot;:&quot;Leg sie in dieser Reihenfolge&quot;,&quot;foundLines&quot;:&quot;Abgeräumte Reihen insgesamt: {n}. Verglichen wurden {ways} Möglichkeiten, gewählt ist die mit dem besten Platz danach.&quot;,&quot;foundNone&quot;:&quot;Diesmal verschwindet keine Reihe. Verglichen wurden {ways} Möglichkeiten, gewählt ist die mit dem besten Platz danach.&quot;,&quot;none&quot;:&quot;Keine Lösung: Alle drei Blöcke passen nicht&quot;,&quot;nonePartial&quot;:&quot;Alle Reihenfolgen und Positionen sind geprüft. So viele Blöcke kannst du noch legen: {n}.&quot;,&quot;noneAll&quot;:&quot;Keiner dieser Blöcke passt noch irgendwo hin.&quot;,&quot;apply&quot;:&quot;So legen und die nächsten Blöcke eingeben&quot;,&quot;share&quot;:&quot;Dieses Brett teilen&quot;,&quot;copied&quot;:&quot;Link kopiert&quot;,&quot;copy&quot;:&quot;Kopier den Link unten&quot;,&quot;pick&quot;:&quot;Wähl zuerst mindestens einen Block.&quot;,&quot;busy&quot;:&quot;Alle Reihenfolgen und Positionen werden geprüft …&quot;,&quot;error&quot;:&quot;Die Berechnung ist fehlgeschlagen. Lade die Seite neu und versuch es noch einmal.&quot;,&quot;badImage&quot;:&quot;Das Bild ließ sich nicht öffnen. Nimm bitte einen Screenshot als PNG oder JPG.&quot;}" data-worker="../../assets/solver-worker.js?v=f95aba9f">
+<div>
+<h2>1. Brett ausfüllen</h2><p class="hint">Tipp die belegten Felder an oder zieh darüber.</p>
+<div class="s-board" role="group" aria-label="8x8-Brett"></div>
+<div class="s-tools"><label class="btn quiet" tabindex="0">Screenshot einlesen<input type="file" class="s-file" accept="image/*" hidden></label><button type="button" class="btn quiet s-clear">Brett leeren</button><button type="button" class="btn quiet s-sample">Beispiel zeigen</button><span class="s-count" aria-live="polite"></span></div>
+</div>
+<div>
+<h2>2. Drei Blöcke wählen</h2><p class="hint">Wähl ein Feld und tipp unten auf eine Form. Noch ein Tipp auf das gewählte Feld leert es.</p>
+<div class="slots"><button type="button" class="slot" aria-label="Platz für Block 1"></button><button type="button" class="slot" aria-label="Platz für Block 2"></button><button type="button" class="slot" aria-label="Platz für Block 3"></button></div>
+<div class="palette"></div>
+<details class="draw"><summary>Form fehlt? Selbst zeichnen</summary><div class="draw-grid"></div><button type="button" class="btn quiet draw-use">Diese Form nehmen</button></details>
+<button type="button" class="btn s-solve">Lösung finden</button>
+</div>
+<div class="shot" hidden><p class="hint">Leg das gelbe Raster genau auf das Brett. Innen ziehen verschiebt es, der Punkt unten rechts ändert die Größe. Das Bild verlässt dein Gerät nicht.</p><div class="pic"><canvas></canvas><div class="frame"><span class="knob"></span></div></div><div class="row"><button type="button" class="btn shot-read">Brett einlesen</button><button type="button" class="btn quiet shot-close">Abbrechen</button></div></div>
+<div class="s-out" aria-live="polite" hidden></div>
+</section><article>
+<h2>Wie die Lösung ausgewählt wird</h2>
+<p>Geprüft werden alle sechs Reihenfolgen deiner drei Blöcke und jede Position, ohne etwas auszulassen. Bevorzugt wird, was Reihen abräumt und trotzdem guten Platz für die nächsten Blöcke lässt. Dabei zählen vier Dinge:</p>
+<ul>
+<li>an wie vielen Stellen noch ein 3x3-Block passt</li>
+<li>ob ein Fünferbalken quer und längs passt</li>
+<li>ob ein einzelnes Feld rundum eingeschlossen wird</li>
+<li>wie gut die belegten Felder zusammenhängen</li>
+</ul>
+<p>Spielt der Computer allein nach diesen Regeln, hält er im Mittel (Median) 140 Runden mit je drei Blöcken durch. Räumt er nur möglichst viele Reihen ab, sind es 13. Der ganze Vergleich steht im <a href="../../de/always-solvable/">Artikel zur Simulation</a>.</p>
+<h2>Häufige Fragen</h2>
+<h3>Der Screenshot wird falsch gelesen. Was nun?</h3>
+<p>Leg das Raster genau an den Rand des Bretts und lies noch einmal ein. Sehen Blöcke und leere Felder sich sehr ähnlich, können ein paar Felder falsch sein. Tipp sie an, um sie zu ändern. Die drei Blöcke wählst du selbst aus.</p>
+<h3>Werden Kombo-Punkte berechnet?</h3>
+<p>Nein. Die Punkteregeln sind je nach Spiel anders, deshalb geht es hier ums Durchhalten. Wer länger durchhält, sammelt meist auch mehr Punkte.</p>
+<h3>Gibt es immer eine Lösung?</h3>
+<p>Nein. Werden die Blöcke zufällig verteilt, kommen unlösbare Hände öfter vor, je voller das Brett ist. Wie oft, habe ich <a href="../../de/always-solvable/">nachgezählt</a>.</p>
+</article>
+<section class="promo"><img src="../../assets/icon.webp" width="92" height="92" alt="Gravoku" loading="lazy"><h2>Gravoku, das Blockpuzzle zum Kippen</h2><p>Das bekannte 8x8-Blockpuzzle, dazu kommt Schwerkraft. Wenn kein Block mehr passt, kippst du das ganze Brett: Alle Blöcke rutschen in eine Richtung und Reihen verschwinden in Ketten. Ohne Herzen, ohne Wartezeit und auch offline.</p>
+<div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.islee.gravoku&amp;hl=de&amp;referrer=utm_source%3Dsite%26utm_medium%3Dsolver%26utm_campaign%3Dde">Kostenlos bei Google Play</a><small>Android. Enthält Werbung, In-App-Käufe sind freiwillig</small></div></section>
+</main>
+<footer><div class="wrap"><p>Die Seite des kleinen Indie-Studios hinter Gravoku. Keine Cookies, kein Tracking. <a href="https://dldlstjq1212-spec.github.io/">Kontakt und Datenschutz</a></p><p>Block Blast! ist ein Spiel von Hungry Studio. Diese Seite und Gravoku stehen in keiner Verbindung zu dem Unternehmen.</p><p>Weitere kostenlose Tools vom selben Studio: <a href="/pawlings/mix/">Mischlings-Simulator für Hunde und Katzen (Englisch)</a> · <a href="/tidyhaven/de/play/">Nonogramme online</a></p></div></footer>
+<script src="../../assets/engine.js?v=f95aba9f" defer></script><script src="../../assets/solver.js?v=f95aba9f" defer></script>
+</body>
+</html>
