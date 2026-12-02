@@ -23,6 +23,9 @@ p{margin:0 0 1em}a{color:#a5480a}img{max-width:100%;height:auto}
 .top{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;padding:14px 0}
 .top img{width:132px;display:block}.nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:17px}
 .nav a{color:var(--ink);text-decoration:none;padding:6px 0;border-bottom:3px solid transparent}.nav a[aria-current]{border-color:var(--orange)}
+.top .get{font-size:16px;padding:7px 18px;border-width:2px;box-shadow:0 3px 0 var(--line);margin-left:auto}
+@media(min-width:760px){.top .get{order:3;margin-left:0}}
+@media(max-width:759px){.top .nav,.top .langs{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;width:100%;margin:0;scrollbar-width:none}}
 .langs{margin-left:auto;font-size:14px;display:flex;gap:12px;flex-wrap:wrap}.langs a{color:var(--soft)}
 .btn{display:inline-block;background:var(--green);color:#fff;border:3px solid var(--line);border-radius:999px;padding:13px 30px;font-size:20px;text-decoration:none;cursor:pointer;box-shadow:0 4px 0 var(--line);text-shadow:0 1px 0 var(--green-d)}
 .btn:hover{background:#89b253}.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--line)}
@@ -89,7 +92,7 @@ td img{height:34px;width:46px;object-fit:contain;vertical-align:middle;margin-ri
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "강아지·고양이 이름 짓기: 털색별 이름 추천 160개", "description": "하얀 강아지, 갈색 강아지, 검은 고양이… 털색을 고르고 버튼을 누르면 어울리는 이름을 뽑아 드려요. 털색별, 음식, 자연, 정겨운 이름 목록도 한눈에 볼 수 있어요.", "url": "https://dldlstjq1212-spec.github.io/pawlings/ko/names/", "applicationCategory": "LifestyleApplication", "operatingSystem": "Any", "inLanguage": "ko", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 </head>
 <body>
-<div class="wrap"><header class="top"><a href="/pawlings/ko/"><img src="/pawlings/img/logo.webp" alt="포링스: 강아지 고양이 가족" width="640" height="213"></a>
+<div class="wrap"><header class="top"><a href="/pawlings/ko/"><img src="/pawlings/img/logo.webp" alt="포링스: 강아지 고양이 가족" width="640" height="213"></a><a class="btn get" href="https://play.google.com/store/apps/details?id=com.isleestudio.pawlings&amp;hl=ko&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dnames-top%26utm_campaign%3Dsite-ko">Google Play</a>
 <nav class="nav"><a href="/pawlings/ko/">게임 소개</a><a href="/pawlings/ko/play/">웹에서 하기</a><a href="/pawlings/ko/mix/">믹스 시뮬레이터</a><a href="/pawlings/ko/cat-colors/">고양이 털색 계산기</a><a href="/pawlings/ko/dog-colors/">강아지 털색 계산기</a><a href="/pawlings/ko/guide/">교배 공략</a><a href="/pawlings/ko/wallpaper/">배경화면</a><a href="/pawlings/ko/names/" aria-current=page>이름 짓기</a></nav><div class="langs"><a href="/pawlings/names/" hreflang="en" lang="en">English</a><a href="/pawlings/ja/names/" hreflang="ja" lang="ja">日本語</a><a href="/pawlings/zh-TW/names/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></div></header></div>
 <main><div class="wrap"><h1>강아지·고양이 이름 짓기</h1><p class="text">털색과 마음에 드는 분위기를 고르고 버튼을 눌러 보세요. 이름을 누르면 아래에 모아 둬요.</p>
 <section class="nm"><div><div class="tabs"><button type="button" class="tab" data-k="kind" data-v="dog">강아지</button><button type="button" class="tab" data-k="kind" data-v="cat">고양이</button></div>

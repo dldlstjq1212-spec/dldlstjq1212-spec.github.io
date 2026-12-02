@@ -23,6 +23,9 @@ p{margin:0 0 1em}a{color:#a5480a}img{max-width:100%;height:auto}
 .top{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;padding:14px 0}
 .top img{width:132px;display:block}.nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:17px}
 .nav a{color:var(--ink);text-decoration:none;padding:6px 0;border-bottom:3px solid transparent}.nav a[aria-current]{border-color:var(--orange)}
+.top .get{font-size:16px;padding:7px 18px;border-width:2px;box-shadow:0 3px 0 var(--line);margin-left:auto}
+@media(min-width:760px){.top .get{order:3;margin-left:0}}
+@media(max-width:759px){.top .nav,.top .langs{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;width:100%;margin:0;scrollbar-width:none}}
 .langs{margin-left:auto;font-size:14px;display:flex;gap:12px;flex-wrap:wrap}.langs a{color:var(--soft)}
 .btn{display:inline-block;background:var(--green);color:#fff;border:3px solid var(--line);border-radius:999px;padding:13px 30px;font-size:20px;text-decoration:none;cursor:pointer;box-shadow:0 4px 0 var(--line);text-shadow:0 1px 0 var(--green-d)}
 .btn:hover{background:#89b253}.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--line)}
@@ -89,7 +92,7 @@ td img{height:34px;width:46px;object-fit:contain;vertical-align:middle;margin-ri
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "믹스견·믹스묘 시뮬레이터: 시바견 + 달마시안 = ? 품종 둘을 골라 보세요", "description": "시바견 믹스, 푸들 믹스, 먼치킨 믹스… 강아지나 고양이 품종 둘을 고르면 어떤 새끼가 태어날지 그림으로 보여 주는 무료 시뮬레이터. 희귀 털색과 쌍둥이도 나와요.", "url": "https://dldlstjq1212-spec.github.io/pawlings/ko/mix/", "applicationCategory": "EntertainmentApplication", "operatingSystem": "Any", "inLanguage": "ko", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 </head>
 <body>
-<div class="wrap"><header class="top"><a href="/pawlings/ko/"><img src="/pawlings/img/logo.webp" alt="포링스: 강아지 고양이 가족" width="640" height="213"></a>
+<div class="wrap"><header class="top"><a href="/pawlings/ko/"><img src="/pawlings/img/logo.webp" alt="포링스: 강아지 고양이 가족" width="640" height="213"></a><a class="btn get" href="https://play.google.com/store/apps/details?id=com.isleestudio.pawlings&amp;hl=ko&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dmix-top%26utm_campaign%3Dsite-ko">Google Play</a>
 <nav class="nav"><a href="/pawlings/ko/">게임 소개</a><a href="/pawlings/ko/play/">웹에서 하기</a><a href="/pawlings/ko/mix/" aria-current=page>믹스 시뮬레이터</a><a href="/pawlings/ko/cat-colors/">고양이 털색 계산기</a><a href="/pawlings/ko/dog-colors/">강아지 털색 계산기</a><a href="/pawlings/ko/guide/">교배 공략</a><a href="/pawlings/ko/wallpaper/">배경화면</a><a href="/pawlings/ko/names/">이름 짓기</a></nav><div class="langs"><a href="/pawlings/mix/" hreflang="en" lang="en">English</a><a href="/pawlings/ja/mix/" hreflang="ja" lang="ja">日本語</a><a href="/pawlings/zh-TW/mix/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></div></header></div>
 <main><div class="wrap"><h1>품종 둘을 고르면, 누구를 닮은 새끼가 나올까요?</h1><p class="text">엄마와 아빠를 고르고 버튼을 눌러 보세요. 그림, 규칙, 확률 모두 게임 포링스와 같아요.</p>
 <section id="tool"><div class="tabs"><button type="button" class="tab" data-kind="dog">강아지</button><button type="button" class="tab" data-kind="cat">고양이</button></div>

@@ -23,6 +23,9 @@ p{margin:0 0 1em}a{color:#a5480a}img{max-width:100%;height:auto}
 .top{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;padding:14px 0}
 .top img{width:132px;display:block}.nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:17px}
 .nav a{color:var(--ink);text-decoration:none;padding:6px 0;border-bottom:3px solid transparent}.nav a[aria-current]{border-color:var(--orange)}
+.top .get{font-size:16px;padding:7px 18px;border-width:2px;box-shadow:0 3px 0 var(--line);margin-left:auto}
+@media(min-width:760px){.top .get{order:3;margin-left:0}}
+@media(max-width:759px){.top .nav,.top .langs{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;width:100%;margin:0;scrollbar-width:none}}
 .langs{margin-left:auto;font-size:14px;display:flex;gap:12px;flex-wrap:wrap}.langs a{color:var(--soft)}
 .btn{display:inline-block;background:var(--green);color:#fff;border:3px solid var(--line);border-radius:999px;padding:13px 30px;font-size:20px;text-decoration:none;cursor:pointer;box-shadow:0 4px 0 var(--line);text-shadow:0 1px 0 var(--green-d)}
 .btn:hover{background:#89b253}.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--line)}
@@ -89,7 +92,7 @@ td img{height:34px;width:46px;object-fit:contain;vertical-align:middle;margin-ri
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": ["VideoGame", "WebApplication"], "name": "今日の赤ちゃん - Pawlings", "description": "ダウンロードも登録もいらない無料の配合ゲーム。犬や猫をペアにして「今日の赤ちゃん」を何回で作れるか挑戦しよう。見た目と毛色200通りを集める図鑑モードも。", "url": "https://dldlstjq1212-spec.github.io/pawlings/ja/play/", "applicationCategory": "GameApplication", "operatingSystem": "Any", "gamePlatform": "Web browser", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 </head>
 <body>
-<div class="wrap"><header class="top"><a href="/pawlings/ja/"><img src="/pawlings/img/logo.webp" alt="Pawlings：わんにゃんファミリー" width="640" height="213"></a>
+<div class="wrap"><header class="top"><a href="/pawlings/ja/"><img src="/pawlings/img/logo.webp" alt="Pawlings：わんにゃんファミリー" width="640" height="213"></a><a class="btn get" href="https://play.google.com/store/apps/details?id=com.isleestudio.pawlings&amp;hl=ja&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dplay-top%26utm_campaign%3Dsite-ja">Google Play</a>
 <nav class="nav"><a href="/pawlings/ja/">ゲーム紹介</a><a href="/pawlings/ja/play/" aria-current=page>ブラウザで遊ぶ</a><a href="/pawlings/ja/mix/">ミックス診断</a><a href="/pawlings/ja/cat-colors/">猫の毛色計算</a><a href="/pawlings/ja/dog-colors/">犬の毛色計算</a><a href="/pawlings/ja/guide/">配合ガイド</a><a href="/pawlings/ja/wallpaper/">壁紙</a><a href="/pawlings/ja/names/">名前メーカー</a></nav><div class="langs"><a href="/pawlings/play/" hreflang="en" lang="en">English</a><a href="/pawlings/ko/play/" hreflang="ko" lang="ko">한국어</a><a href="/pawlings/zh-TW/play/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></div></header></div>
 <main><div class="wrap"><h1>今日の赤ちゃん、何回で作れる？</h1><p class="text">ママとパパを選んでペアにしてください。赤ちゃんは片方の親の見た目と、もう片方の親の毛色を、半々の確率で受け継ぎます。目標と同じ赤ちゃんを、できるだけ少ない出産で作りましょう。問題は全員同じで、毎日0時に新しくなります。</p>
 <div class="tabs" style="flex-wrap:wrap"><button type="button" class="tab" data-mode="daily">今日の赤ちゃん</button><button type="button" class="tab" data-mode="dog">犬の図鑑</button><button type="button" class="tab" data-mode="cat">猫の図鑑</button></div><p id="count" style="font-weight:700;margin:0 0 10px"></p>

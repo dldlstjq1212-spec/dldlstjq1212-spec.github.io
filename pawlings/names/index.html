@@ -23,6 +23,9 @@ p{margin:0 0 1em}a{color:#a5480a}img{max-width:100%;height:auto}
 .top{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;padding:14px 0}
 .top img{width:132px;display:block}.nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:17px}
 .nav a{color:var(--ink);text-decoration:none;padding:6px 0;border-bottom:3px solid transparent}.nav a[aria-current]{border-color:var(--orange)}
+.top .get{font-size:16px;padding:7px 18px;border-width:2px;box-shadow:0 3px 0 var(--line);margin-left:auto}
+@media(min-width:760px){.top .get{order:3;margin-left:0}}
+@media(max-width:759px){.top .nav,.top .langs{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;width:100%;margin:0;scrollbar-width:none}}
 .langs{margin-left:auto;font-size:14px;display:flex;gap:12px;flex-wrap:wrap}.langs a{color:var(--soft)}
 .btn{display:inline-block;background:var(--green);color:#fff;border:3px solid var(--line);border-radius:999px;padding:13px 30px;font-size:20px;text-decoration:none;cursor:pointer;box-shadow:0 4px 0 var(--line);text-shadow:0 1px 0 var(--green-d)}
 .btn:hover{background:#89b253}.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--line)}
@@ -89,7 +92,7 @@ td img{height:34px;width:46px;object-fit:contain;vertical-align:middle;margin-ri
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Dog & cat name generator by coat color (160 names)", "description": "Pick a dog or cat and its coat color, and get name ideas in one tap. Plus the full list: names for white, golden, brown, black, gray and spotted puppies and kittens.", "url": "https://dldlstjq1212-spec.github.io/pawlings/names/", "applicationCategory": "LifestyleApplication", "operatingSystem": "Any", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 </head>
 <body>
-<div class="wrap"><header class="top"><a href="/pawlings/"><img src="/pawlings/img/logo.webp" alt="Pawlings: Dog &amp; Cat Family" width="640" height="213"></a>
+<div class="wrap"><header class="top"><a href="/pawlings/"><img src="/pawlings/img/logo.webp" alt="Pawlings: Dog &amp; Cat Family" width="640" height="213"></a><a class="btn get" href="https://play.google.com/store/apps/details?id=com.isleestudio.pawlings&amp;hl=en&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dnames-top%26utm_campaign%3Dsite-en">Google Play</a>
 <nav class="nav"><a href="/pawlings/">About</a><a href="/pawlings/play/">Play Online</a><a href="/pawlings/mix/">Breed Mixer</a><a href="/pawlings/cat-colors/">Cat Colors</a><a href="/pawlings/dog-colors/">Dog Colors</a><a href="/pawlings/guide/">Breeding Guide</a><a href="/pawlings/wallpaper/">Wallpapers</a><a href="/pawlings/names/" aria-current=page>Pet Names</a></nav><div class="langs"><a href="/pawlings/ko/names/" hreflang="ko" lang="ko">한국어</a><a href="/pawlings/ja/names/" hreflang="ja" lang="ja">日本語</a><a href="/pawlings/zh-TW/names/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></div></header></div>
 <main><div class="wrap"><h1>Name your puppy or kitten</h1><p class="text">Choose a coat color and the kind of name you like, then press the button. Tap a name to keep it.</p>
 <section class="nm"><div><div class="tabs"><button type="button" class="tab" data-k="kind" data-v="dog">Dogs</button><button type="button" class="tab" data-k="kind" data-v="cat">Cats</button></div>
