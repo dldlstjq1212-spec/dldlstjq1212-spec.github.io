@@ -176,6 +176,10 @@ thead th{color:var(--muted);font-weight:600;font-size:14.5px;vertical-align:bott
 .promo .row{grid-column:1/-1;margin-top:14px}
 .shots{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(190px,1fr);gap:14px;overflow-x:auto;padding:4px 0 12px}
 .shots img{width:100%;height:auto;border-radius:14px;display:block}
+.shots.press{grid-auto-columns:200px}
+.facts{min-width:0}
+.facts th{color:var(--muted);font-weight:600;white-space:nowrap;padding-right:28px}
+.facts td{text-align:left;overflow-wrap:anywhere}
 footer{margin-top:70px;border-top:1px solid var(--line);background:var(--deep);padding:24px 0 34px;font-size:14.5px;color:var(--muted)}
 footer p{margin:0 0 8px;max-width:60em}
 @media(max-width:820px){
