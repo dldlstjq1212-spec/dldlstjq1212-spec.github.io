@@ -64,7 +64,7 @@ small,.note{color:var(--muted);font-size:14.5px}
 /* 무한 모드 */
 .p-endless h1{margin:22px 0 4px;font-size:clamp(23px,3.4vw,34px)}
 .p-endless .lead{margin:0 0 16px;font-size:16.5px}
-.play{display:grid;grid-template:"s t" auto "s y" auto "s d" 1fr/minmax(0,480px) minmax(0,1fr);gap:18px 40px;outline:0}
+.play{display:grid;grid-template:"s t" auto "s y" auto "s d" 1fr/minmax(0,480px) minmax(0,1fr);gap:18px 40px;outline:0;-webkit-user-select:none;user-select:none}
 .play .stage{grid-area:s}
 .g-top{grid-area:t;display:grid;grid-template-columns:auto auto;justify-content:space-between;gap:8px 20px;align-items:baseline;max-width:420px}
 .g-top p{margin:0;color:var(--muted);font-size:15px}

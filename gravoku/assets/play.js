@@ -468,9 +468,23 @@
       else { await navigator.clipboard.writeText(text); shareBtn.textContent = T.copied; }
     } catch (e) {
       if (e && e.name === 'AbortError') return;
-      window.prompt(T.copy, text);
+      if (copyOld(text)) shareBtn.textContent = T.copied;
+      else window.prompt(T.copy, text);
     }
   });
+  // itch.io처럼 다른 사이트 안에 들어간 창에서는 클립보드 API와 prompt가 모두 막힌다
+  function copyOld(text) {
+    var ta = document.createElement('textarea'), ok = false;
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.cssText = 'position:fixed;left:0;top:0;opacity:0;font-size:16px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { ok = document.execCommand('copy'); } catch (e) { }
+    ta.remove();
+    shareBtn.focus();
+    return ok;
+  }
 
   drawSound();
   var old = read('', null);
