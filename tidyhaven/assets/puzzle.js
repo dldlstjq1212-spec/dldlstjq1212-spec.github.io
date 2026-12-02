@@ -126,7 +126,7 @@
     hint() {
       const open = this.s.map((v, k) => k).filter(k => this.s[k] !== 'f' && this.sol[(k / this.w) | 0][k % this.w]);
       if (!open.length || this.finished) return;
-      const k = open[(Math.random() * open.length) | 0]; this.s[k] = '.'; this.act(k, 'f');
+      const k = open[(Math.random() * open.length) | 0]; this.s[k] = '.'; store.set('h.' + this.id, +(store.get('h.' + this.id) || 0) + 1); this.act(k, 'f');
       if (!calm && this.i[k].animate) this.i[k].animate([{ transform: 'scale(1.5)', background: '#F4B73C' }, { transform: 'none' }], 500);
     }
     restart() { this.miss = 0; store.set('g.' + this.id, null); store.set('m.' + this.id, null); this.open(this.id, this.label); }
@@ -145,7 +145,7 @@
         if (this.opt.more) { const a = el('a', 'btn', T.all); a.href = this.opt.more; row.append(a); }
         (this.opt.extra || []).forEach(([t, fn]) => row.append(this.button(t, fn, 'btn')));
         const g = el('a', 'btn alt', cfg.cta); g.href = this.opt.store || cfg.store; row.append(g);
-        if (this.opt.tomorrow) this.won.append(el('p', '', T.tomorrow));
+        if (this.opt.result) this.won.append(...this.opt.result(this));
         this.won.append(el('p', 'note', T.more), row); this.won.hidden = false;
         if (this.opt.onSolved) this.opt.onSolved(this.id);
       }, wait);
@@ -156,14 +156,43 @@
     }
   }
 
+  /* one puzzle a day: the same list of puzzles in the same order for everyone, by local date */
+  const lang = document.documentElement.lang, dayNo = d => Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5);
+  const dateOf = n => new Date(n * 864e5).toLocaleDateString(lang, { month: 'long', day: 'numeric', timeZone: 'UTC' }), clock = s => `${(s / 60) | 0}:${String(s % 60).padStart(2, '0')}`;
+  const log = () => { try { return JSON.parse(store.get('days')) || {}; } catch { return {}; } }; /* day → [seconds, mistakes, solved on its own day, hints] */
+  const streak = n => { const L = log(); let c = 0; while (L[n] && L[n][2]) { c++; n--; } return c; };
+  function daily(root, data, list) {
+    const today = dayNo(new Date()), D = T.daily, btn = {}; let secs = 0, live = false;
+    const id = n => { const s = cfg.daily[n % cfg.daily.length]; data['D' + n] = data[s]; N['D' + n] = N[s]; return 'D' + n; };
+    const result = g => {
+      const n = +g.id.slice(1), L = log(); live = false;
+      if (!L[n]) { L[n] = [secs, g.miss, n === dayNo(new Date()) ? 1 : 0, +(store.get('h.' + g.id) || 0)]; store.set('days', JSON.stringify(L)); card(n); }
+      const [s, m, on, h] = L[n], run = on ? streak(n) : 0, bits = [s ? '⏱ ' + clock(s) : '', m ? f(T.mistakes, m) : D.clean, h ? '💡 ' + h : '', run > 1 ? '🔥 ' + f(D.streak, run) : ''].filter(Boolean);
+      const b = el('button', 'btn', D.share); b.type = 'button';
+      b.addEventListener('click', async () => {
+        const text = `${D.name}, ${dateOf(n)}\n${bits.join(' · ')}\n${location.origin + cfg.dailyurl}`;
+        if (navigator.share && matchMedia('(pointer:coarse)').matches) { navigator.share({ text }).catch(() => { }); return; }
+        try { await navigator.clipboard.writeText(text); b.textContent = D.copied; } catch { prompt('', text); } setTimeout(() => { b.textContent = D.share; }, 1800);
+      });
+      const row = el('div', 'btns'); row.append(b); return [el('p', 'res', bits.join(' · ')), row, ...(n === today ? [el('p', '', T.tomorrow)] : [])];
+    };
+    const game = new Nono(root, data, { more: cfg.play, result });
+    const open = n => { secs = 0; live = false; game.open(id(n), dateOf(n)); secs = +(store.get('t.D' + n) || 0); Object.entries(btn).forEach(([k, b]) => b.setAttribute('aria-current', +k === n)); };
+    const card = n => { const b = btn[n]; if (!b) return; const r = log()[n]; b.replaceChildren(r ? thumb(data[id(n)]) : el('span', 'q', '?'), el('span', '', dateOf(n)), el('small', '', r && r[0] ? clock(r[0]) : '12×12')); };
+    if (list) for (let n = today; n >= today - 14; n--) { const li = el('li'), b = btn[n] = el('button'); b.type = 'button'; b.addEventListener('click', () => { open(n); root.scrollIntoView({ block: 'start', behavior: calm ? 'auto' : 'smooth' }); }); li.append(b); list.append(li); card(n); }
+    for (const e of ['pointerdown', 'keydown']) game.area.addEventListener(e, () => { live = !game.finished; });
+    setInterval(() => { if (live && !document.hidden && !game.finished) { secs++; store.set('t.' + game.id, secs); } }, 1000);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden && dayNo(new Date()) !== today && !live) location.reload(); });
+    open(today);
+  }
+
   const here = document.querySelector('.nav [aria-current]'); if (here) here.parentNode.scrollLeft = here.offsetLeft - 60; /* phones: one scrolling row */
   window.TH = { Nono, el, f, store, runs, T, N, cfg }; /* maker.js */
-  if (document.querySelector('[data-one],[data-stage]')) fetch(cfg.data).then(r => r.json()).then(data => {
+  if (document.querySelector('[data-one],[data-stage],[data-daily]')) fetch(cfg.data).then(r => r.json()).then(data => {
     document.querySelectorAll('[data-one]').forEach(root => {
-      const daily = root.dataset.one === 'daily', id = daily ? cfg.daily[(new Date().getDate() - 1) % cfg.daily.length] : root.dataset.one;
-      const d = new Date().toLocaleDateString(document.documentElement.lang, { month: 'long', day: 'numeric' });
-      new Nono(root, data, { more: cfg.play, tomorrow: daily }).open(id, daily ? d : '');
+      if (root.dataset.one === 'daily') daily(root, data); else new Nono(root, data, { more: cfg.play }).open(root.dataset.one, '');
     });
+    const dr = document.querySelector('[data-daily]'); if (dr) daily(dr, data, document.querySelector('[data-days]'));
     const stage = document.querySelector('[data-stage]'); if (!stage) return;
     const ids = cfg.list, btn = {};
     const card = id => { const b = btn[id], ok = solvedIds().has(id), k = ids.indexOf(id) + 1; b.replaceChildren(ok ? thumb(data[id]) : el('span', 'q', '?'), el('span', '', ok ? N[id] : f(T.pz, k)), el('small', '', `${data[id].p[0].length}×${data[id].p.length}`)); };

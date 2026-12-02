@@ -173,6 +173,17 @@ ul.plain li{margin:.45em 0}
 @media (max-width:900px){.lang{margin-left:auto}.nav{order:3;width:calc(100% + 36px);margin:0 -18px;padding:3px 14px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;white-space:nowrap}.nav::-webkit-scrollbar{display:none}.nav a{font-size:.95rem;padding:8px 10px}.nav a:focus-visible{outline-offset:-3px}}
 @media (max-width:560px){.rooms{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 8px;font-size:.85rem;line-height:1.35}.plist{grid-template-columns:repeat(3,minmax(0,1fr))}.btns .btn{width:100%}.won .btns .btn{width:auto}}
 
+.won .res{font-weight:600;font-variant-numeric:tabular-nums}
+.gp{border-collapse:collapse;font-variant-numeric:tabular-nums;width:100%;max-width:440px}
+.gp th,.gp td{text-align:left;padding:7px 12px 7px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.gp thead th{font-size:.92rem;color:var(--soft);font-weight:600}
+.fx{border-collapse:collapse;width:100%;max-width:760px;margin-top:20px}
+.fx th,.fx td{text-align:left;padding:10px 16px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.fx th{white-space:nowrap;font-weight:600;color:var(--soft);width:1%}.fx td{overflow-wrap:anywhere}
+.pshots{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin-top:22px}
+.pshots img{border-radius:14px;border:3px solid #fff;box-shadow:0 5px 14px rgba(92,64,51,.16)}
+.keyart{border-radius:18px;margin-top:22px;width:100%;max-width:820px}
+
 /* 만들기 */
 .mk-sizes{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center}
 .mk-step{display:inline-flex;align-items:center;gap:8px;font-weight:600}
