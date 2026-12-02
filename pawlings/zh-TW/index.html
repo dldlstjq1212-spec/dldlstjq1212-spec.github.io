@@ -60,7 +60,12 @@ th,td{padding:9px 14px;text-align:left;border-bottom:1px solid #eedfc6}th{backgr
 td img{height:34px;width:46px;object-fit:contain;vertical-align:middle;margin-right:8px}
 .wp{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:26px 20px}.wp figure{margin:0}.wp img{display:block;width:100%;border:3px solid var(--line);border-radius:18px;background:var(--panel)}
 .wp h3{margin:10px 0 6px;font-size:18px}.wp .dl{display:flex;flex-wrap:wrap;gap:8px}.wp .dl a{font-size:15px;border:2px solid var(--line);border-radius:999px;padding:5px 14px;color:var(--ink);text-decoration:none;background:var(--panel)}.wp .dl a:hover{background:#ffe9c4}
-.wp.wide{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}.text{max-width:44em}section.text{padding-bottom:26px}section.text+section:not(.text){padding-top:18px}.outs figure:only-child{grid-column:1/-1}
+.wp.wide{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}.nm{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px;align-items:start}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px}
+.chip{font:inherit;font-size:15px;border:2px solid #d9bd92;background:var(--panel);color:var(--ink);border-radius:999px;padding:6px 15px;cursor:pointer}.chip[aria-pressed=true]{border-color:var(--orange);background:#ffe4c8;font-weight:700}
+.picksn{display:flex;flex-wrap:wrap;gap:10px;min-height:112px;margin:18px 0 4px;align-content:flex-start}.nmb{font-family:Head,system-ui;font-size:24px;border:3px solid var(--line);background:var(--panel);color:var(--ink);border-radius:16px;padding:8px 20px;cursor:pointer}.nmb:hover,.nmb[aria-pressed=true]{background:#ffd9e4}
+.who{height:170px;display:flex;align-items:flex-end;justify-content:center}.who img{max-height:160px;width:auto}.lists{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:26px 34px}.lists p{margin:0}
+@media (max-width:760px){.nm{grid-template-columns:minmax(0,1fr)}}
+.text{max-width:44em}section.text{padding-bottom:26px}section.text+section:not(.text){padding-top:18px}.outs figure:only-child{grid-column:1/-1}
 @keyframes pop{0%{transform:scale(.2)}100%{transform:scale(1)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 @media (max-width:760px){.hero,.stage,.row{grid-template-columns:minmax(0,1fr)}.hero{padding-top:8px}.langs{margin-left:0}body{font-size:16px}}
@@ -69,7 +74,7 @@ td img{height:34px;width:46px;object-fit:contain;vertical-align:middle;margin-ri
 </head>
 <body>
 <div class="wrap"><header class="top"><a href="/pawlings/zh-TW/"><img src="/pawlings/img/logo.webp" alt="Pawlings：毛孩貓狗家族" width="640" height="213"></a>
-<nav class="nav"><a href="/pawlings/zh-TW/" aria-current=page>遊戲介紹</a><a href="/pawlings/zh-TW/mix/">混種模擬器</a><a href="/pawlings/zh-TW/guide/">繁殖攻略</a><a href="/pawlings/zh-TW/wallpaper/">桌布</a></nav><div class="langs"><a href="/pawlings/" hreflang="en" lang="en">English</a><a href="/pawlings/ko/" hreflang="ko" lang="ko">한국어</a><a href="/pawlings/ja/" hreflang="ja" lang="ja">日本語</a></div></header></div>
+<nav class="nav"><a href="/pawlings/zh-TW/" aria-current=page>遊戲介紹</a><a href="/pawlings/zh-TW/mix/">混種模擬器</a><a href="/pawlings/zh-TW/guide/">繁殖攻略</a><a href="/pawlings/zh-TW/wallpaper/">桌布</a><a href="/pawlings/zh-TW/names/">取名產生器</a></nav><div class="langs"><a href="/pawlings/" hreflang="en" lang="en">English</a><a href="/pawlings/ko/" hreflang="ko" lang="ko">한국어</a><a href="/pawlings/ja/" hreflang="ja" lang="ja">日本語</a></div></header></div>
 <main><div class="wrap"><div class="hero"><div><h1>從一隻小狗開始，養出一個大家庭</h1><p class="lead">Pawlings 是一款飼養真實品種貓狗的療癒放置遊戲。幫公母配對，就會生下像爸爸也像媽媽的寶寶。</p><p><a class="btn" href="https://play.google.com/store/apps/details?id=com.isleestudio.pawlings&amp;hl=zh-TW&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhome%26utm_campaign%3Dsite-zh-TW">前往 Google Play 下載</a></p><p class="small">Android 免費遊玩，含廣告與應用程式內購。</p>
 <p><a href="https://www.youtube.com/watch?v=v5cxo6SZ2o4">觀看遊戲影片（23 秒）</a></p></div>
 <div class="family"><img src="/pawlings/img/pets/dalmatian.webp" alt="" width="300" height="260"><img class="baby" src="/pawlings/img/mix-dalmatian-shiba.webp" alt="" width="300" height="260"><img src="/pawlings/img/pets/shiba.webp" alt="" width="300" height="260"></div></div>
