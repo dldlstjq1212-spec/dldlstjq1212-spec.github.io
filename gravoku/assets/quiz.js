@@ -129,7 +129,7 @@
 
   shareBtn.addEventListener('click', async function () {
     var rows = save.tries.map(function (t) { return t.map(function (_, i) { return i === t.length - 1 ? '🟩' : '🟥'; }).join(''); });
-    var text = fmt(T.share, { n: day + 1 }) + '\n' + rows.join('\n') + '\n' + score() + '\n' + location.origin + location.pathname;
+    var text = fmt(T.share, { n: day + 1 }) + '\n' + rows.join('\n') + '\n' + score() + '\n' + (box.getAttribute('data-share') || location.origin + location.pathname);
     try {
       if (navigator.share && /Mobi|Android/i.test(navigator.userAgent)) await navigator.share({ text: text });
       else { await navigator.clipboard.writeText(text); shareBtn.textContent = T.copied; }
