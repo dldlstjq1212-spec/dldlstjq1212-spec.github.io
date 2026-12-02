@@ -142,9 +142,11 @@
     if (best) {
       h += '<div class="steps">';
       best.steps.forEach(function (s, i) { h += stepBoard(s, picked[s.piece], i + 1); });
-      h += '</div><button type="button" class="btn s-apply">' + T.apply + '</button>';
+      h += '</div><button type="button" class="btn s-apply">' + T.apply + '</button> <button type="button" class="btn quiet s-share">' + T.share + '</button>';
     }
     out.innerHTML = h;
+    var sh = out.querySelector('.s-share');
+    if (sh) sh.addEventListener('click', function () { share(sh); });
     var a = out.querySelector('.s-apply');
     if (a) a.addEventListener('click', function () {
       var l = best.steps[best.steps.length - 1];
@@ -170,6 +172,34 @@
     worker.onerror = function () { out.innerHTML = '<p>' + T.error + '</p>'; };
     worker.postMessage({ id: id, lo: m.lo, hi: m.hi, shapes: picked.map(function (s) { return s.cells; }) });
   });
+
+  // ───────── 주소로 판 나누기: #b=판 16자리(줄마다 16진수 둘)&p=블록들(칸 번호 5x5, 점으로 구분)
+  function encode() {
+    var b = '', y, x, v;
+    for (y = 0; y < 8; y++) { v = 0; for (x = 0; x < 8; x++) if (board[y * 8 + x]) v |= 1 << x; b += (v < 16 ? '0' : '') + v.toString(16); }
+    return '#b=' + b + '&p=' + hand.filter(Boolean).map(function (s) { return s.cells.map(function (c) { return (c[1] * 5 + c[0]).toString(36); }).join(''); }).join('.');
+  }
+  function decode(h) {
+    var m = /^#b=([0-9a-f]{16})&p=([0-9a-o.]*)$/.exec(h);
+    if (!m) return false;
+    for (var i = 0; i < 64; i++) board[i] = (parseInt(m[1].substr(Math.floor(i / 8) * 2, 2), 16) >> (i % 8)) & 1;
+    hand = [null, null, null];
+    m[2].split('.').slice(0, 3).forEach(function (p, i) {
+      if (p) hand[i] = G.makeShape(p.split('').map(function (c) { var k = parseInt(c, 36); return [k % 5, Math.floor(k / 5)]; }));
+    });
+    slot = Math.max(0, hand.indexOf(null));
+    return true;
+  }
+  async function share(btn) {
+    var u = location.origin + location.pathname + encode();
+    try {
+      if (navigator.share && /Mobi|Android/i.test(navigator.userAgent)) await navigator.share({ url: u });
+      else { await navigator.clipboard.writeText(u); btn.textContent = T.copied; }
+    } catch (e) {
+      if (e && e.name === 'AbortError') return;
+      window.prompt(T.copy, u);
+    }
+  }
 
   // ───────── 스크린샷 읽기
   var shot = $('.shot'), cv = $('.shot canvas'), frame = $('.shot .frame'), img = null, rect = null, file = $('.s-file');
@@ -295,5 +325,7 @@
     slot = 0;
     paintBoard(); paintSlots(); clearOut();
   });
+  var shared = decode(location.hash);
   paintBoard(); paintSlots();
+  if (shared && hand.some(Boolean)) $('.s-solve').click();
 })();

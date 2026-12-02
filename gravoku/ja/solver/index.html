@@ -20,7 +20,7 @@
 <meta name="theme-color" content="#080d2a">
 <link rel="icon" href="../../assets/favicon.png" type="image/png">
 <link rel="preload" href="../../assets/wordmark.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/site.css?v=2db4bc00">
+<link rel="stylesheet" href="../../assets/site.css?v=576ceb1f">
 <script type="application/ld+json">{"@type": "WebApplication", "name": "8x8ブロックパズル ソルバー", "url": "https://dldlstjq1212-spec.github.io/gravoku/ja/solver/", "description": "今の盤面と3つのブロックを入れると、一番いい置き方と順番を計算する無料ソルバー。スクショから盤面を読み取り、計算はすべてブラウザの中で完結。インストールも登録も不要です。", "inLanguage": "ja", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "Gravoku", "url": "https://dldlstjq1212-spec.github.io/gravoku/"}, "@context": "https://schema.org"}</script>
 </head>
 <body>
@@ -28,7 +28,7 @@
 <main class="wrap">
 <h1>8x8ブロックパズル ソルバー</h1>
 <p class="lead">盤面と3つのブロックを入れると、置く順番と場所を計算します。ブロックブラストのように、8x8の盤面に3つずつ置くゲームで使えます。</p>
-<section class="solver" id="solver" data-t="{&quot;cell&quot;:&quot;{r}行{c}列&quot;,&quot;filled&quot;:&quot;埋まっているマス {n}&quot;,&quot;shape&quot;:&quot;{n}マスのブロック、横{w} 縦{h}&quot;,&quot;piece&quot;:&quot;ブロック{n}&quot;,&quot;where&quot;:&quot;左上が{r}行{c}列&quot;,&quot;lines&quot;:&quot;{n}列消える&quot;,&quot;found&quot;:&quot;この順番で置いてください&quot;,&quot;foundLines&quot;:&quot;合わせて{n}列消えます。{ways}通りの置き方を比べて、スペースが一番よく残るものを選びました。&quot;,&quot;foundNone&quot;:&quot;今回は消える列がありません。{ways}通りの置き方を比べて、スペースが一番よく残るものを選びました。&quot;,&quot;none&quot;:&quot;3つとも置ける方法はありません(詰み)&quot;,&quot;nonePartial&quot;:&quot;すべての順番と場所を確認しました。{n}個まではこう置けます。&quot;,&quot;noneAll&quot;:&quot;どのブロックも入る場所がありません。&quot;,&quot;apply&quot;:&quot;このとおり置いて次のブロックへ&quot;,&quot;pick&quot;:&quot;先にブロックを1つ以上選んでください。&quot;,&quot;busy&quot;:&quot;すべての順番と場所を確認しています…&quot;,&quot;error&quot;:&quot;計算できませんでした。再読み込みしてからもう一度お試しください。&quot;,&quot;badImage&quot;:&quot;画像を開けませんでした。PNGかJPGのスクショを選んでください。&quot;}" data-worker="../../assets/solver-worker.js?v=2db4bc00">
+<section class="solver" id="solver" data-t="{&quot;cell&quot;:&quot;{r}行{c}列&quot;,&quot;filled&quot;:&quot;埋まっているマス {n}&quot;,&quot;shape&quot;:&quot;{n}マスのブロック、横{w} 縦{h}&quot;,&quot;piece&quot;:&quot;ブロック{n}&quot;,&quot;where&quot;:&quot;左上が{r}行{c}列&quot;,&quot;lines&quot;:&quot;{n}列消える&quot;,&quot;found&quot;:&quot;この順番で置いてください&quot;,&quot;foundLines&quot;:&quot;合わせて{n}列消えます。{ways}通りの置き方を比べて、スペースが一番よく残るものを選びました。&quot;,&quot;foundNone&quot;:&quot;今回は消える列がありません。{ways}通りの置き方を比べて、スペースが一番よく残るものを選びました。&quot;,&quot;none&quot;:&quot;3つとも置ける方法はありません(詰み)&quot;,&quot;nonePartial&quot;:&quot;すべての順番と場所を確認しました。{n}個まではこう置けます。&quot;,&quot;noneAll&quot;:&quot;どのブロックも入る場所がありません。&quot;,&quot;apply&quot;:&quot;このとおり置いて次のブロックへ&quot;,&quot;share&quot;:&quot;この盤面をシェア&quot;,&quot;copied&quot;:&quot;URLをコピーしました&quot;,&quot;copy&quot;:&quot;下のURLをコピーしてください&quot;,&quot;pick&quot;:&quot;先にブロックを1つ以上選んでください。&quot;,&quot;busy&quot;:&quot;すべての順番と場所を確認しています…&quot;,&quot;error&quot;:&quot;計算できませんでした。再読み込みしてからもう一度お試しください。&quot;,&quot;badImage&quot;:&quot;画像を開けませんでした。PNGかJPGのスクショを選んでください。&quot;}" data-worker="../../assets/solver-worker.js?v=576ceb1f">
 <div>
 <h2>1. 盤面を入力</h2><p class="hint">埋まっているマスをタップするか、なぞって塗ってください。</p>
 <div class="s-board" role="group" aria-label="8x8の盤面"></div>
@@ -64,7 +64,7 @@
 <section class="promo"><img src="../../assets/icon.webp" width="92" height="92" alt="Gravoku" loading="lazy"><h2>盤面を傾けるブロックパズル、Gravoku</h2><p>おなじみの8x8ブロックパズルに重力を加えました。置く場所がなくなったら盤面を丸ごと傾けて、全部のブロックを落とせます。列が連鎖で消えていきます。ハートも待ち時間もなく、オフラインでも遊べます。</p>
 <div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.islee.gravoku&amp;hl=ja&amp;referrer=utm_source%3Dsite%26utm_medium%3Dsolver%26utm_campaign%3Dja">Google Playで無料ダウンロード</a><small>Android・広告あり、アプリ内課金は任意</small></div></section>
 </main>
-<footer><div class="wrap"><p>Gravokuを作っている個人開発スタジオのサイトです。Cookieやトラッキングは使っていません。 <a href="https://dldlstjq1212-spec.github.io/">お問い合わせ・プライバシーポリシー</a></p><p>Block Blast!(ブロックブラスト)はHungry Studioのゲームです。このサイトとGravokuは同社とは関係ありません。</p></div></footer>
-<script src="../../assets/engine.js?v=2db4bc00" defer></script><script src="../../assets/solver.js?v=2db4bc00" defer></script>
+<footer><div class="wrap"><p>Gravokuを作っている個人開発スタジオのサイトです。Cookieやトラッキングは使っていません。 <a href="https://dldlstjq1212-spec.github.io/">お問い合わせ・プライバシーポリシー</a></p><p>Block Blast!(ブロックブラスト)はHungry Studioのゲームです。このサイトとGravokuは同社とは関係ありません。</p><p>同じスタジオの無料ツール:<a href="/pawlings/ja/mix/">ミックス犬・ミックス猫シミュレーター</a> · <a href="/tidyhaven/ja/play/">オンラインノノグラム</a></p></div></footer>
+<script src="../../assets/engine.js?v=576ceb1f" defer></script><script src="../../assets/solver.js?v=576ceb1f" defer></script>
 </body>
 </html>
