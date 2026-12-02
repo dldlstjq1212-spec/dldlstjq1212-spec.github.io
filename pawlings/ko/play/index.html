@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>강아지·고양이 교배 게임: 설치 없이 브라우저에서 무료로, 매일 새 문제</title>
+<meta name="description" content="설치도 가입도 없이 바로 하는 무료 교배 게임. 강아지와 고양이를 짝지어 &#x27;오늘의 아기&#x27;를 몇 번 만에 만들 수 있을까요? 생김새와 털색 200가지를 모으는 도감 모드도 있어요.">
+<link rel="canonical" href="https://dldlstjq1212-spec.github.io/pawlings/ko/play/">
+<link rel="alternate" hreflang="en" href="https://dldlstjq1212-spec.github.io/pawlings/play/"><link rel="alternate" hreflang="ko" href="https://dldlstjq1212-spec.github.io/pawlings/ko/play/"><link rel="alternate" hreflang="ja" href="https://dldlstjq1212-spec.github.io/pawlings/ja/play/"><link rel="alternate" hreflang="zh-TW" href="https://dldlstjq1212-spec.github.io/pawlings/zh-TW/play/"><link rel="alternate" hreflang="x-default" href="https://dldlstjq1212-spec.github.io/pawlings/play/">
+<meta property="og:type" content="website"><meta property="og:title" content="강아지·고양이 교배 게임: 설치 없이 브라우저에서 무료로, 매일 새 문제"><meta property="og:description" content="설치도 가입도 없이 바로 하는 무료 교배 게임. 강아지와 고양이를 짝지어 &#x27;오늘의 아기&#x27;를 몇 번 만에 만들 수 있을까요? 생김새와 털색 200가지를 모으는 도감 모드도 있어요.">
+<meta property="og:url" content="https://dldlstjq1212-spec.github.io/pawlings/ko/play/"><meta property="og:image" content="https://dldlstjq1212-spec.github.io/pawlings/img/og-ko.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/pawlings/img/icon.png"><meta name="theme-color" content="#fff4df">
+<style>
+:root{--bg:#fff4df;--panel:#fffdf6;--line:#5c341c;--ink:#4a2c17;--soft:#8a6a50;--orange:#f07f2d;--green:#7ea64a;--green-d:#5f8534;--pink:#ffe1ea;--blue:#dff0fb}
+@font-face{font-family:Head;src:url(/pawlings/font/ko.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 system-ui,-apple-system,"Segoe UI","Malgun Gothic","Hiragino Sans","Yu Gothic","PingFang TC","Microsoft JhengHei",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+:lang(ja) body,:lang(zh-TW) body{word-break:normal}
+h1,h2,h3,.btn,.nav,.tab,.role{font-family:Head,system-ui,sans-serif;font-weight:400;line-height:1.3;text-wrap:balance}
+h1{font-size:clamp(30px,6vw,50px);margin:.2em 0 .4em}h2{font-size:clamp(24px,4vw,32px);margin:0 0 .5em}h3{font-size:21px;margin:0 0 .3em}
+p{margin:0 0 1em}a{color:#a5480a}img{max-width:100%;height:auto}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.top{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;padding:14px 0}
+.top img{width:132px;display:block}.nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:17px}
+.nav a{color:var(--ink);text-decoration:none;padding:6px 0;border-bottom:3px solid transparent}.nav a[aria-current]{border-color:var(--orange)}
+.langs{margin-left:auto;font-size:14px;display:flex;gap:12px;flex-wrap:wrap}.langs a{color:var(--soft)}
+.btn{display:inline-block;background:var(--green);color:#fff;border:3px solid var(--line);border-radius:999px;padding:13px 30px;font-size:20px;text-decoration:none;cursor:pointer;box-shadow:0 4px 0 var(--line);text-shadow:0 1px 0 var(--green-d)}
+.btn:hover{background:#89b253}.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--line)}
+.btn.alt{background:var(--panel);color:var(--ink);text-shadow:none;font-size:17px;padding:10px 22px}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.small{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:center;padding:26px 0 54px}
+.hero p.lead{font-size:19px;max-width:34em}
+.family{display:flex;align-items:flex-end;justify-content:center;background:var(--panel);border:3px solid var(--line);border-radius:28px;padding:34px 14px 18px}
+.family img{width:36%;min-width:0}.family img.baby{width:22%;margin:0 -2%}
+section{padding:0 0 58px}
+.rows{display:grid;gap:26px}.row{display:grid;grid-template-columns:minmax(200px,1fr) 2fr;gap:8px 34px;padding-top:24px;border-top:2px dashed #dcbf98}
+.row p{max-width:38em;margin:0}
+.shots{display:flex;gap:14px;overflow-x:auto;width:max-content;max-width:100%;margin:0 auto;scrollbar-width:thin;scrollbar-color:#dcbf98 transparent;padding:4px 20px 16px;scroll-snap-type:x proximity}.shots img{width:210px;flex:none;border-radius:16px;scroll-snap-align:start}
+.band{background:#ffe9c4;border-block:3px solid var(--line);padding:40px 0;margin-bottom:58px}
+.band .wrap{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;justify-content:space-between}.band p{margin:0;max-width:34em}
+details{border-top:2px dashed #dcbf98;padding:14px 0}details:last-of-type{border-bottom:2px dashed #dcbf98}summary{cursor:pointer;font-weight:700}details p{margin:.5em 0 0;max-width:42em}
+footer{border-top:3px solid var(--line);padding:26px 0 40px;font-size:14px;color:var(--soft)}footer a{color:var(--soft);margin-right:18px}
+.tabs{display:flex;gap:10px;margin-bottom:14px}.tab{font-size:18px;border:3px solid var(--line);background:var(--panel);color:var(--ink);border-radius:14px;padding:8px 24px;cursor:pointer}.tab[aria-pressed=true]{background:var(--orange);color:#fff}
+.role{font-size:18px;margin:10px 0 6px}
+.picks{display:flex;gap:8px;overflow-x:auto;padding:4px 4px 12px;scrollbar-width:thin;scrollbar-color:#dcbf98 transparent}
+.pick{flex:1 0 91px;max-width:120px;border:3px solid #e4cda9;background:var(--panel);border-radius:16px;padding:8px 6px;cursor:pointer;font:inherit;font-size:13px;line-height:1.3;color:var(--ink)}
+.pick img{height:62px;width:76px;object-fit:contain;display:block;margin:0 auto 4px}.pick[aria-pressed=true]{border-color:var(--orange);background:#fff0da}
+.stage{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:18px}
+.box{background:var(--panel);border:3px solid var(--line);border-radius:24px;padding:20px;text-align:center;min-width:0}
+.box h2{font-size:21px}.outs{display:grid;grid-template-columns:1fr 1fr;gap:12px}.outs figure,.born figure{margin:0;min-width:0}.outs canvas,.born canvas{max-width:100%;height:130px;object-fit:contain}
+figcaption{font-size:14px;line-height:1.45}.pct{color:var(--orange);font-weight:800;font-size:18px}
+.born{min-height:188px;display:flex;align-items:center;justify-content:center;gap:10px}.born canvas{height:150px}.born figure{animation:pop .45s cubic-bezier(.3,1.6,.6,1)}.born>img{width:36%;max-height:150px;object-fit:contain}.born>b{font-size:34px;color:#e8607f}
+.say{font-family:Head,system-ui;font-size:21px;min-height:1.5em;margin:6px 0 12px;color:#a5480a}
+.acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.combos{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}.combos a{display:block;text-align:center;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.4}
+.combos img{height:120px;object-fit:contain;display:block;margin:0 auto 8px}.combos a:hover{text-decoration:underline}
+.tbl{overflow-x:auto;border:3px solid var(--line);border-radius:18px;background:var(--panel)}table{border-collapse:collapse;width:100%;min-width:560px;font-variant-numeric:tabular-nums}
+th,td{padding:9px 14px;text-align:left;border-bottom:1px solid #eedfc6}th{background:#ffe9c4;font-size:15px}td:nth-child(2),td:nth-child(3),th:nth-child(2),th:nth-child(3){text-align:right}tr:last-child td{border:0}
+td img{height:34px;width:46px;object-fit:contain;vertical-align:middle;margin-right:8px}
+.wp{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:26px 20px}.wp figure{margin:0}.wp img{display:block;width:100%;border:3px solid var(--line);border-radius:18px;background:var(--panel)}
+.wp h3{margin:10px 0 6px;font-size:18px}.wp .dl{display:flex;flex-wrap:wrap;gap:8px}.wp .dl a{font-size:15px;border:2px solid var(--line);border-radius:999px;padding:5px 14px;color:var(--ink);text-decoration:none;background:var(--panel)}.wp .dl a:hover{background:#ffe9c4}
+.wp.wide{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}.nm{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px;align-items:start}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px}
+.chip{font:inherit;font-size:15px;border:2px solid #d9bd92;background:var(--panel);color:var(--ink);border-radius:999px;padding:6px 15px;cursor:pointer}.chip[aria-pressed=true]{border-color:var(--orange);background:#ffe4c8;font-weight:700}
+.picksn{display:flex;flex-wrap:wrap;gap:10px;min-height:112px;margin:18px 0 4px;align-content:flex-start}.nmb{font-family:Head,system-ui;font-size:24px;border:3px solid var(--line);background:var(--panel);color:var(--ink);border-radius:16px;padding:8px 20px;cursor:pointer}.nmb:hover,.nmb[aria-pressed=true]{background:#ffd9e4}
+.who{height:170px;display:flex;align-items:flex-end;justify-content:center}.who img{max-height:160px;width:auto}.lists{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:26px 34px}.lists p{margin:0}
+@media (max-width:760px){.nm{grid-template-columns:minmax(0,1fr)}}
+.gm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:20px;align-items:stretch}.gm.one{grid-template-columns:minmax(0,1fr)}.gm .box{display:flex;flex-direction:column;align-items:center;justify-content:center}
+#goal img{height:130px}.couple{display:flex;align-items:center;justify-content:center;gap:12px;width:100%}.couple>div{flex:1 1 0;min-width:0;height:128px;border:2px dashed #dcbf98;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:13px;line-height:1.3;padding:6px}
+.couple img{height:78px;max-width:100%;object-fit:contain}.couple b{color:#e8607f;font-size:30px}.hint2{color:var(--soft);font-size:16px}#born{display:flex;justify-content:center;gap:12px;min-height:0}#born figure{margin:10px 0 0;animation:pop .45s cubic-bezier(.3,1.6,.6,1)}#born img{height:110px}
+.btn:disabled{background:#cfc3ac;box-shadow:none;text-shadow:none;cursor:default}.petsg{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:10px}
+.pt{position:relative;border:3px solid #e4cda9;background:var(--panel);border-radius:16px;padding:10px 6px 8px;font:inherit;font-size:12.5px;line-height:1.3;color:var(--ink);cursor:pointer}.pt img{height:72px;max-width:100%;object-fit:contain;display:block;margin:0 auto 4px}.pt[aria-pressed=true]{border-color:var(--orange);background:#ffecd2}.pt:disabled{cursor:default}.pt.off img{opacity:.45}
+.sx{position:absolute;left:8px;top:4px;font-size:18px;font-weight:800}.sx.f{color:#e0567a}.sx.m{color:#3f86c9}.nm2,.lf{display:block}.lf{color:var(--soft);font-size:11.5px}
+#grid{min-width:640px;table-layout:fixed}#grid th,#grid td{padding:2px;text-align:center;border:1px solid #eedfc6;height:46px}#grid th.rw{width:96px;font-size:11.5px;line-height:1.2;padding:2px 4px}#grid tr>th:first-child{width:96px}#grid td.ok{background:#fff}#grid td:not(.ok){background:#f3e6cf}#grid td img{height:38px;width:auto;margin:0;max-width:100%;object-fit:contain}.dot{display:inline-block;width:20px;height:20px;border-radius:50%;border:2px solid var(--line)}
+[hidden]{display:none!important}@media (max-width:760px){.gm{grid-template-columns:minmax(0,1fr)}}
+.text{max-width:44em}section.text{padding-bottom:26px}section.text+section:not(.text){padding-top:18px}.outs figure:only-child{grid-column:1/-1}
+@keyframes pop{0%{transform:scale(.2)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+@media (max-width:760px){.hero,.stage,.row{grid-template-columns:minmax(0,1fr)}.hero{padding-top:8px}.langs{margin-left:0}body{font-size:16px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["VideoGame", "WebApplication"], "name": "오늘의 아기 - Pawlings", "description": "설치도 가입도 없이 바로 하는 무료 교배 게임. 강아지와 고양이를 짝지어 '오늘의 아기'를 몇 번 만에 만들 수 있을까요? 생김새와 털색 200가지를 모으는 도감 모드도 있어요.", "url": "https://dldlstjq1212-spec.github.io/pawlings/ko/play/", "applicationCategory": "GameApplication", "operatingSystem": "Any", "gamePlatform": "Web browser", "inLanguage": "ko", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+</head>
+<body>
+<div class="wrap"><header class="top"><a href="/pawlings/ko/"><img src="/pawlings/img/logo.webp" alt="포링스: 강아지 고양이 가족" width="640" height="213"></a>
+<nav class="nav"><a href="/pawlings/ko/">게임 소개</a><a href="/pawlings/ko/play/" aria-current=page>웹에서 하기</a><a href="/pawlings/ko/mix/">믹스 시뮬레이터</a><a href="/pawlings/ko/guide/">교배 공략</a><a href="/pawlings/ko/wallpaper/">배경화면</a><a href="/pawlings/ko/names/">이름 짓기</a></nav><div class="langs"><a href="/pawlings/play/" hreflang="en" lang="en">English</a><a href="/pawlings/ja/play/" hreflang="ja" lang="ja">日本語</a><a href="/pawlings/zh-TW/play/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></div></header></div>
+<main><div class="wrap"><h1>오늘의 아기, 몇 번 만에 만들 수 있을까요?</h1><p class="text">엄마와 아빠를 골라 짝지어 주세요. 새끼는 한쪽 부모의 생김새와 다른 쪽 부모의 털색을 반반 확률로 물려받아요. 목표와 똑같은 아기를 되도록 적은 출산으로 만들어 보세요. 모두 같은 문제를 풀고, 자정마다 새 문제가 나와요.</p>
+<div class="tabs" style="flex-wrap:wrap"><button type="button" class="tab" data-mode="daily">오늘의 아기</button><button type="button" class="tab" data-mode="dog">강아지 도감</button><button type="button" class="tab" data-mode="cat">고양이 도감</button></div><p id="count" style="font-weight:700;margin:0 0 10px"></p>
+<div class="gm" id="stage"><div class="box" id="goalbox"><h2>오늘의 목표</h2><div id="goal"></div><p id="goaltext" style="margin:8px 0 0"></p></div>
+<div class="box"><div class="couple"><div id="mom"></div><b>♥</b><div id="dad"></div></div><div id="born"></div><div class="say" id="say" aria-live="polite"></div>
+<button type="button" class="btn" id="go">짝지어 주기</button><div id="win" hidden><p class="say" id="wintext"></p><div class="acts"><button type="button" class="btn alt" id="share">결과 공유하기</button><a class="btn" href="https://play.google.com/store/apps/details?id=com.isleestudio.pawlings&amp;hl=ko&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dplay%26utm_campaign%3Dsite-ko">Google Play에서 받기</a></div></div></div></div>
+<section style="padding-top:22px"><div id="offer" hidden><h2>문 앞에 누가 왔어요. 누구를 데려올까요?</h2><div class="petsg" id="offers" style="max-width:420px;margin-bottom:22px"></div></div>
+<h2>우리 집 펫</h2><div class="petsg" id="pets"></div><p style="margin-top:14px"><button type="button" class="btn alt" id="send" hidden></button></p></section>
+<section id="dex" hidden><h2>도감: 생김새 × 털색</h2><div class="tbl"><table id="grid"></table></div></section>
+<section class="text"><h2>알아 두면 좋은 것</h2><ul><li>암컷끼리, 수컷끼리, 가족끼리는 짝지을 수 없어요. 필요한 생김새와 털색이 같은 성별에 있으면, 다른 성별의 새끼를 거쳐 옮겨 주세요.</li><li>생김새가 틀려도 털색이 맞는 새끼는 쓸모가 있어요. 생김새가 맞는, 가족이 아닌 펫과 짝지어 보세요.</li><li>도감 모드에서는 한 마리가 세 번까지 부모가 되고, 출산 세 번마다 새 손님이 찾아와요. 희귀 털색은 5% 확률이고, 부모가 희귀면 한 마리마다 15%가 더해져요.</li></ul><p class="small">기록은 이 브라우저에만 저장돼요.</p></section></div>
+<div class="band"><div class="wrap"><div><h2>직접 키워 보고 싶다면</h2><p>안드로이드 게임 포링스에서는 밥을 주고, 목욕시키고, 산책하고, 집을 꾸미면서 가족이 늘어나는 것을 볼 수 있어요.</p></div><div><p><a class="btn" href="https://play.google.com/store/apps/details?id=com.isleestudio.pawlings&amp;hl=ko&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dplay%26utm_campaign%3Dsite-ko">Google Play에서 받기</a></p><p class="small">안드로이드 무료. 광고와 인앱 구매가 있어요.</p></div></div></div></main>
+<footer><div class="wrap"><p>© islee studio · 포링스: 강아지 고양이 가족</p><a href="mailto:islee.studio@gmail.com">문의</a><a href="/privacy.html">개인정보처리방침</a><p><a href="/tidyhaven/ko/play/">네모로직 무료로 풀기</a><a href="/gravoku/ko/solver/">8x8 블록 퍼즐 솔버</a></p></div></footer>
+<script type="application/json" id="data">{"breeds": [{"id": "shiba", "kind": "dog", "coat": "#D9822B", "name": "시바견"}, {"id": "golden", "kind": "dog", "coat": "#E6B864", "name": "골든 리트리버"}, {"id": "poodle", "kind": "dog", "coat": "#F1E1CC", "name": "푸들"}, {"id": "beagle", "kind": "dog", "coat": "#C98A4B", "name": "비글"}, {"id": "dachshund", "kind": "dog", "coat": "#3A2E2B", "name": "닥스훈트"}, {"id": "dalmatian", "kind": "dog", "coat": "#F5EBDD", "name": "달마시안"}, {"id": "bulldog", "kind": "dog", "coat": "#5A5250", "name": "불독"}, {"id": "german_shepherd", "kind": "dog", "coat": "#B5793A", "name": "저먼 셰퍼드"}, {"id": "italian_greyhound", "kind": "dog", "coat": "#A89F9E", "name": "이탈리안 그레이하운드"}, {"id": "sheepdog", "kind": "dog", "coat": "#9EA3AE", "name": "올드 잉글리시 쉽독"}, {"id": "siamese", "kind": "cat", "coat": "#F2DEC0", "name": "샴고양이"}, {"id": "russian_blue", "kind": "cat", "coat": "#7D7F8C", "name": "러시안블루"}, {"id": "british_shorthair", "kind": "cat", "coat": "#E08A3A", "name": "브리티시 숏헤어"}, {"id": "munchkin", "kind": "cat", "coat": "#9A979B", "name": "먼치킨"}, {"id": "turkish_angora", "kind": "cat", "coat": "#F4F1EC", "name": "터키시 앙고라"}, {"id": "bengal", "kind": "cat", "coat": "#D49A4A", "name": "벵갈"}, {"id": "bombay", "kind": "cat", "coat": "#2E2A2A", "name": "봄베이"}, {"id": "maine_coon", "kind": "cat", "coat": "#A0704A", "name": "메인쿤"}, {"id": "sphynx", "kind": "cat", "coat": "#D9B3AA", "name": "스핑크스"}, {"id": "japanese_bobtail", "kind": "cat", "coat": "#C48A55", "name": "재패니즈 밥테일"}], "rare": {"gold": "#FFCB3D", "silver": "#AFC6EE", "rose": "#FF8FB8"}, "t": {"nav": "웹에서 하기", "h1": "오늘의 아기, 몇 번 만에 만들 수 있을까요?", "daily": "오늘의 아기", "dog": "강아지 도감", "cat": "고양이 도감", "goal_h": "오늘의 목표", "goal": "{a} 생김새에 {b} 털색", "day": "{n}번째 문제", "births": "출산 {n}번", "pick_mom": "♀ 고르기", "pick_dad": "♂ 고르기", "go": "짝지어 주기", "home": "우리 집 펫", "born": "새끼가 태어났어요!", "twins": "쌍둥이예요!", "fresh": "도감에 새로 올랐어요!", "same": "바로 이 아기예요!", "only_art": "생김새는 맞는데 털색이 달라요. 조금만 더!", "only_coat": "털색은 맞는데 생김새가 달라요. 조금만 더!", "none": "아직이에요. 그래도 나중에 도움이 될지 몰라요.", "win": "{n}번 만에 성공!", "least": "가장 적게는 {n}번에 풀 수 있었어요.", "streak": "{n}일 연속 성공 중이에요.", "share": "결과 공유하기", "copied": "복사했어요", "share_text": "포링스 오늘의 아기 {d}번, {n}번 만에 성공!", "family": "가족끼리는 짝지을 수 없어요. 다른 펫을 골라 주세요.", "left": "번식 {n}번 남음", "retired": "번식을 마쳤어요", "dex": "도감 {n}/100 · 희귀 털색 {r}/30", "full": "집이 꽉 찼어요. 한 마리를 새 가족에게 보내 주세요.", "send": "{a} 새 가족에게 보내기", "offer_h": "문 앞에 누가 왔어요. 누구를 데려올까요?", "dex_h": "도감: 생김새 × 털색", "rules_h": "알아 두면 좋은 것", "save": "기록은 이 브라우저에만 저장돼요.", "game_h": "직접 키워 보고 싶다면", "game_p": "안드로이드 게임 포링스에서는 밥을 주고, 목욕시키고, 산책하고, 집을 꾸미면서 가족이 늘어나는 것을 볼 수 있어요.", "looks": "{a} 생김새에 {b} 털색", "rare": "희귀! {c} {a}", "rare_names": {"gold": "금빛", "silver": "은빛", "rose": "장밋빛"}}}</script>
+<script>/* 브라우저 교배 게임 (/pawlings/play/, 2026-12-02). make-site.py가 쪽 안에 넣는다.
+   오늘의 아기: 날짜마다 같은 네 마리로 시작해 목표 아기를 적은 출산으로 만든다 (모두 같은 문제, 같은 난수).
+   도감 채우기: 생김새 10 × 털색 10을 모은다. 규칙은 게임과 같다: 한쪽의 생김새, 다른 쪽의 털색, 반반. */
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent), T = D.t, KEY = 'pawlings-play-1';
+  function $(s) { return document.querySelector(s) }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e }
+  function fmt(s, o) { return s.replace(/\{(\w+)\}/g, function (_, k) { return o[k] }) }
+  var by = {}; D.breeds.forEach(function (b) { by[b.id] = b });
+  function list(kind) { return D.breeds.filter(function (b) { return b.kind === kind }) }
+  function rng(seed) { var a = seed >>> 0; return function () { a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296 } }
+  function rgb(h) { return [1, 3, 5].map(function (i) { return parseInt(h.substr(i, 2), 16) }) }
+  /* 털색이 그림에 얼마나 묻는지 (paint와 같은 계산). 흰 털색은 거의 1이라 눈에 띄지 않는다 */
+  function tone(id) { var c = rgb(by[id].coat).map(function (v) { return v / 255 }), v = Math.max(c[0], c[1], c[2]); if (v < .6) c = c.map(function (x) { return x * .6 / v }); return c.map(function (x) { return (1 + (x - 1) * .35) * 255 }) }
+  function far(a, b) { var x = tone(a), y = tone(b); return Math.sqrt([0, 1, 2].reduce(function (s, i) { return s + (x[i] - y[i]) * (x[i] - y[i]) }, 0)) }
+  function shows(art, coat) { return Math.max.apply(0, rgb(by[art].coat)) > 130 && Math.min.apply(0, tone(coat)) < 219 }
+
+  /* 그림: 털색을 입힌 그림을 한 번만 만들어 둔다 */
+  var imgs = {}, art = {};
+  function load(src) { return imgs[src] || (imgs[src] = new Promise(function (ok, no) { var i = new Image(); i.onload = function () { ok(i) }; i.onerror = no; i.src = src })) }
+  function smooth(a, b, x) { x = Math.min(1, Math.max(0, (x - a) / (b - a))); return x * x * (3 - 2 * x) }
+  function paint(p, baby) {
+    var k = [p.art, p.coat, p.rare || '', baby ? 1 : 0].join('/');
+    return art[k] || (art[k] = load('/pawlings/img/pets/' + p.art + (baby ? '_baby' : '') + '.webp').then(function (im) {
+      if (!p.rare && by[p.coat].coat === by[p.art].coat) return im.src;
+      var c = document.createElement('canvas'), g = c.getContext('2d'), i, n; c.width = im.width; c.height = im.height; g.drawImage(im, 0, 0);
+      var d = g.getImageData(0, 0, c.width, c.height), q = d.data;
+      if (p.rare) {
+        var r = rgb(D.rare[p.rare]).map(function (v) { return 1 + (v / 255 - 1) * .62 });
+        for (i = 0; i < q.length; i += 4) { if (!q[i + 3]) continue; var l = (.299 * q[i] + .587 * q[i + 1] + .114 * q[i + 2]) / 255, w = smooth(.78, 1, l) * .55; for (n = 0; n < 3; n++) { var m = Math.min(1, r[n] * l * 1.5); m += (1 - m) * w; q[i + n] = 255 * (q[i + n] / 255 * .2 + m * .8) } }
+      } else {
+        var t = rgb(by[p.coat].coat).map(function (v) { return v / 255 }), v = Math.max(t[0], t[1], t[2]); if (v < .6) t = t.map(function (x) { return x * .6 / Math.max(v, .00001) });
+        t = t.map(function (x) { return 1 + (x - 1) * .35 });
+        for (i = 0; i < q.length; i += 4) for (n = 0; n < 3; n++) q[i + n] *= t[n];
+      }
+      g.putImageData(d, 0, 0); return c.toDataURL();
+    }));
+  }
+  function label(p) { return (p.rare ? fmt(T.rare, { c: T.rare_names[p.rare], a: by[p.art].name }) : p.art === p.coat ? by[p.art].name : fmt(T.looks, { a: by[p.art].name, b: by[p.coat].name })) }
+  function pic(p, baby, cls) { var i = el('img', cls); i.alt = label(p); paint(p, baby).then(function (u) { i.src = u }); return i }
+
+  /* 저장 */
+  var S; try { S = JSON.parse(localStorage.getItem(KEY)) || {} } catch (e) { S = {} }
+  S.best = S.best || {}; S.home = S.home || {};
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)) } catch (e) { } }
+
+  /* 부모와 새끼, 부모가 하나라도 같은 형제는 짝지을 수 없다 */
+  function family(a, b) { var x = a.pa || [], y = b.pa || []; return x.indexOf(b.id) >= 0 || y.indexOf(a.id) >= 0 || x.some(function (i) { return y.indexOf(i) >= 0 }) }
+  function cross(mom, dad, r) { return r() < .5 ? { art: mom.art, coat: dad.coat } : { art: dad.art, coat: mom.coat } }
+
+  /* ── 오늘의 아기 ── */
+  function dayNo() { var n = new Date(); return Math.floor((Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()) - Date.UTC(2026, 11, 1)) / 864e5) }
+  function nth(P, n, mom, dad) { var r = rng(P.seed * 104729 + n * 31 + 5), b; r(); b = cross(mom, dad, r); b.s = r() < .5 ? 'f' : 'm'; b.id = n + 5; b.pa = [mom.id, dad.id]; return b }
+  function hit(P, b) { return b.art === P.goal.art && b.coat === P.goal.coat }
+  /* 가장 적은 출산 횟수 (5번까지만 찾고, 없으면 0) */
+  function least(P) {
+    var steps;
+    function go(ps, n, lim) {
+      if (++steps > 40000) return false;
+      for (var a = 0; a < ps.length; a++) for (var b = 0; b < ps.length; b++) {
+        if (ps[a].s !== 'f' || ps[b].s !== 'm' || family(ps[a], ps[b])) continue;
+        var c = nth(P, n, ps[a], ps[b]); if (hit(P, c)) return true;
+        if (n + 1 < lim && go(ps.concat([c]), n + 1, lim)) return true;
+      }
+      return false;
+    }
+    for (var lim = 2; lim <= 5; lim++) { steps = 0; if (go(P.pets, 0, lim)) return lim }
+    return 0;
+  }
+  function puzzle(no) {
+    var kind = no % 2 ? 'dog' : 'cat', v, r, all, a, i, j, t, P;
+    for (v = 0; ; v++) {
+      r = rng(no * 7919 + 13 + v * 611953); all = list(kind).map(function (b) { return b.id });
+      for (i = all.length - 1; i > 0; i--) { j = Math.floor(r() * (i + 1)); t = all[i]; all[i] = all[j]; all[j] = t }
+      a = all.slice(0, 4);               // 0·1 암컷, 2·3 수컷
+      t = r() < .5 ? [0, 1] : [2, 3]; if (r() < .5) t.reverse();
+      // 목표의 털색이 그림에서 보이고, 다른 셋의 털색과도 구별되어야 한다
+      if (!shows(a[t[0]], a[t[1]]) || !a.every(function (x, n) { return n === t[1] || far(x, a[t[1]]) > 20 })) continue;
+      P = { no: no, seed: no * 1000 + v, kind: kind, pets: a.map(function (x, n) { return { art: x, coat: x, s: n < 2 ? 'f' : 'm', id: n + 1 } }), goal: { art: a[t[0]], coat: a[t[1]] } };
+      P.least = least(P); if (P.least) return P;
+    }
+  }
+  var P, G;
+  function startDaily() {
+    P = puzzle(dayNo());
+    if (!S.day || S.day.seed !== P.seed) S.day = { no: P.no, seed: P.seed, pets: P.pets, births: [], won: false };
+    G = { mode: 'daily', pets: S.day.pets, pick: {} };
+  }
+  function birthDaily(mom, dad) {
+    var b = nth(P, S.day.births.length, mom, dad);
+    S.day.pets.push(b); S.day.births.push([b.art === P.goal.art ? 1 : 0, b.coat === P.goal.coat ? 1 : 0]);
+    if (hit(P, b)) {
+      S.day.won = true; var c = S.day.births.length; S.best.n = (S.best.n || 0) + 1; S.best.min = Math.min(S.best.min || 99, c);
+      S.best.streak = S.best.last === P.no - 1 ? (S.best.streak || 0) + 1 : 1; S.best.last = P.no;
+    }
+    save(); return [b];
+  }
+
+  /* ── 도감 채우기 ── */
+  var CAP = 14, MAX = 3;
+  function startHome(kind) {
+    var h = S.home[kind];
+    if (!h) {
+      var ids = kind === 'dog' ? ['shiba', 'golden'] : ['siamese', 'munchkin'];
+      h = S.home[kind] = { pets: [{ art: ids[0], coat: ids[0], s: 'f', left: MAX, id: 1 }, { art: ids[1], coat: ids[1], s: 'm', left: MAX, id: 2 }], next: 3, births: 0, seen: {}, rare: {}, offer: null };
+      h.pets.forEach(function (p) { h.seen[p.art + '/' + p.coat] = 1 });
+    }
+    G = { mode: 'home', kind: kind, pets: h.pets, pick: {} }; S.kind = kind; save();
+  }
+  function birthHome(mom, dad) {
+    var h = S.home[G.kind], out = [], n = h.pets.length <= CAP - 2 && Math.random() < .1 ? 2 : 1, chance = 5 + (mom.rare ? 15 : 0) + (dad.rare ? 15 : 0);
+    while (n--) {
+      var b = cross(mom, dad, Math.random); b.s = Math.random() < .5 ? 'f' : 'm'; b.left = MAX; b.id = h.next++; b.pa = [mom.id, dad.id];
+      if (Math.random() * 100 < chance) { var k = Object.keys(D.rare); b.rare = k[Math.floor(Math.random() * k.length)] }
+      b.fresh = !h.seen[b.art + '/' + b.coat] || (b.rare && !h.rare[b.art + '/' + b.rare]);
+      h.seen[b.art + '/' + b.coat] = 1; if (b.rare) h.rare[b.art + '/' + b.rare] = 1;
+      h.pets.push(b); out.push(b);
+    }
+    mom.left--; dad.left--; h.births++;
+    if (h.births % 3 === 0 || !canPair(h.pets)) offer(h);
+    save(); return out;
+  }
+  function canPair(ps) { return ps.some(function (a) { return a.s === 'f' && a.left && ps.some(function (b) { return b.s === 'm' && b.left && !family(a, b) }) }) }
+  function offer(h) {
+    var ids = list(G.kind).map(function (b) { return b.id }), nw = ids.filter(function (i) { return !h.seen[i + '/' + i] }), pool = nw.concat(ids.filter(function (i) { return nw.indexOf(i) < 0 }).sort(function () { return Math.random() - .5 }));
+    var top = nw.length ? nw.sort(function () { return Math.random() - .5 }) : pool; var pickd = top.concat(pool).filter(function (x, i, a) { return a.indexOf(x) === i }).slice(0, 3);
+    var f = h.pets.filter(function (p) { return p.s === 'f' && p.left }).length, m = h.pets.filter(function (p) { return p.s === 'm' && p.left }).length;
+    h.offer = pickd.map(function (i) { return { art: i, coat: i, s: f < m ? 'f' : m < f ? 'm' : Math.random() < .5 ? 'f' : 'm' } });
+  }
+
+  /* ── 그리기 ── */
+  function card(p, i) {
+    var used = G.mode === 'home' && !p.left, b = el('button', 'pt' + (used ? ' off' : '')); b.type = 'button';
+    b.setAttribute('aria-pressed', G.pick[p.s] === i); b.appendChild(pic(p, false));
+    b.appendChild(el('span', 'sx ' + p.s, p.s === 'f' ? '♀' : '♂')); b.appendChild(el('span', 'nm2', label(p)));
+    if (G.mode === 'home') b.appendChild(el('span', 'lf', used ? T.retired : fmt(T.left, { n: p.left })));
+    b.disabled = G.mode === 'daily' && S.day.won;
+    b.onclick = function () { if (used) { G.sel = i; G.pick = {} } else { G.pick[p.s] = G.pick[p.s] === i ? null : i; G.sel = i } draw() };
+    return b;
+  }
+  function slot(box, s) {
+    box.innerHTML = ''; var i = G.pick[s]; if (i == null) { box.appendChild(el('span', 'hint2', s === 'f' ? T.pick_mom : T.pick_dad)); return }
+    box.appendChild(pic(G.pets[i], false)); box.appendChild(el('span', null, label(G.pets[i])));
+  }
+  function draw() {
+    var daily = G.mode === 'daily', won = daily && S.day.won, w = $('#pets'); w.innerHTML = '';
+    document.querySelectorAll('[data-mode]').forEach(function (e) { e.setAttribute('aria-pressed', e.dataset.mode === (daily ? 'daily' : G.kind)) });
+    G.pets.forEach(function (p, i) { w.appendChild(card(p, i)) });
+    slot($('#mom'), 'f'); slot($('#dad'), 'm');
+    var kin = G.pick.f != null && G.pick.m != null && family(G.pets[G.pick.f], G.pets[G.pick.m]);
+    if (kin) { $('#born').innerHTML = ''; $('#say').textContent = T.family }
+    $('#go').disabled = G.pick.f == null || G.pick.m == null || kin || won || (!daily && G.pets.length >= CAP);
+    $('#goalbox').hidden = !daily; $('#go').hidden = won; $('#stage').classList.toggle('one', !daily); $('#dex').hidden = daily; $('#offer').hidden = true; $('#send').hidden = true;
+    if (daily) {
+      $('#goal').innerHTML = ''; $('#goal').appendChild(pic(P.goal, true)); $('#goaltext').textContent = fmt(T.goal, { a: by[P.goal.art].name, b: by[P.goal.coat].name });
+      $('#count').textContent = fmt(T.day, { n: P.no }) + ' · ' + fmt(T.births, { n: S.day.births.length });
+      $('#win').hidden = !won; if (won) $('#wintext').textContent = fmt(T.win, { n: S.day.births.length }) + ' ' + fmt(T.least, { n: P.least }) + (S.best.streak > 1 ? ' ' + fmt(T.streak, { n: S.best.streak }) : '');
+    } else {
+      var h = S.home[G.kind], n = Object.keys(h.seen).length; $('#win').hidden = true;
+      $('#count').textContent = fmt(T.dex, { n: n, r: Object.keys(h.rare).length }) + (G.pets.length >= CAP ? ' · ' + T.full : '');
+      if (h.offer) { $('#offer').hidden = false; var o = $('#offers'); o.innerHTML = ''; h.offer.forEach(function (p) { var b = el('button', 'pt'); b.type = 'button'; b.appendChild(pic(p, false)); b.appendChild(el('span', 'sx ' + p.s, p.s === 'f' ? '♀' : '♂')); b.appendChild(el('span', 'nm2', label(p))); b.onclick = function () { p.left = MAX; p.id = h.next++; h.seen[p.art + '/' + p.coat] = 1; h.pets.push(p); h.offer = null; save(); draw() }; o.appendChild(b) }) }
+      if (G.sel != null && G.pets[G.sel] && G.pets.length > 2) { $('#send').hidden = false; $('#send').textContent = fmt(T.send, { a: label(G.pets[G.sel]) }) }
+      grid(h);
+    }
+  }
+  function grid(h) {
+    var t = $('#grid'), ids = list(G.kind).map(function (b) { return b.id }); t.innerHTML = '';
+    var tr = el('tr'); tr.appendChild(el('th')); ids.forEach(function (c) { var th = el('th'), i = el('i', 'dot'); i.style.background = by[c].coat; th.title = by[c].name; th.appendChild(i); tr.appendChild(th) }); t.appendChild(tr);
+    ids.forEach(function (a) {
+      tr = el('tr'); tr.appendChild(el('th', 'rw', by[a].name));
+      ids.forEach(function (c) { var td = el('td'); if (h.seen[a + '/' + c]) { td.className = 'ok'; td.appendChild(pic({ art: a, coat: c }, true)) } tr.appendChild(td) }); t.appendChild(tr);
+    });
+  }
+  function born(bs) {
+    var w = $('#born'); w.innerHTML = ''; bs.forEach(function (b) { var f = el('figure'); f.appendChild(pic(b, true)); f.appendChild(el('figcaption', null, (b.s === 'f' ? '♀ ' : '♂ ') + label(b))); w.appendChild(f) });
+    var s = bs.length > 1 ? T.twins : T.born; if (G.mode === 'daily') { var l = S.day.births[S.day.births.length - 1]; s = S.day.won ? T.same : l[0] ? T.only_art : l[1] ? T.only_coat : T.none } else if (bs.some(function (b) { return b.fresh })) s += ' ' + T.fresh;
+    $('#say').textContent = s;
+  }
+  $('#go').onclick = function () {
+    var f = G.pets[G.pick.f], m = G.pets[G.pick.m]; if (!f || !m) return;
+    var bs = G.mode === 'daily' ? birthDaily(f, m) : birthHome(f, m); G.pick = {}; G.sel = null; born(bs); draw(); $('#stage').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  };
+  $('#send').onclick = function () { G.pets.splice(G.sel, 1); G.sel = null; G.pick = {}; var h = S.home[G.kind]; if (!canPair(h.pets) && !h.offer) offer(h); save(); draw() };
+  function clear() { $('#born').innerHTML = ''; $('#say').textContent = '' }
+  document.querySelectorAll('[data-mode]').forEach(function (e) { e.onclick = function () { clear(); if (e.dataset.mode === 'daily') startDaily(); else startHome(e.dataset.mode); draw() } });
+  $('#share').onclick = function () {
+    var u = location.origin + location.pathname, t = fmt(T.share_text, { d: P.no, n: S.day.births.length }) + '\n' + S.day.births.map(function (b) { return b[0] && b[1] ? '🐾' : b[0] || b[1] ? '🟨' : '⬜' }).join('');
+    if (navigator.share) navigator.share({ text: t, url: u }).catch(function () { });
+    else navigator.clipboard.writeText(t + '\n' + u).then(function () { var b = $('#share'), o = b.textContent; b.textContent = T.copied; setTimeout(function () { b.textContent = o }, 1800) });
+  };
+  window.__pawlings = { puzzle: puzzle, nth: nth, hit: hit, family: family };
+  startDaily(); draw();
+})();
+</script>
+</body>
+</html>
