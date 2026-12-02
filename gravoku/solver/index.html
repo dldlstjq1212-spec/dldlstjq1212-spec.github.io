@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>8x8 Block Puzzle Solver: best moves for games like Block Blast (free, no install)</title>
-<meta name="description" content="Enter your board and three pieces to get the best order and placement. Reads the board from a screenshot, and everything runs inside your browser. No sign-up, no install, no upload.">
+<meta name="description" content="Enter your board and three pieces to get the best order and placement. Reads the board and pieces from a screenshot, and everything runs inside your browser. No sign-up, no install, no upload.">
 <link rel="canonical" href="https://dldlstjq1212-spec.github.io/gravoku/solver/">
 <link rel="alternate" hreflang="en" href="https://dldlstjq1212-spec.github.io/gravoku/solver/">
 <link rel="alternate" hreflang="ko" href="https://dldlstjq1212-spec.github.io/gravoku/ko/solver/">
@@ -17,22 +17,22 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Gravoku">
 <meta property="og:title" content="8x8 Block Puzzle Solver: best moves for games like Block Blast (free, no install)">
-<meta property="og:description" content="Enter your board and three pieces to get the best order and placement. Reads the board from a screenshot, and everything runs inside your browser. No sign-up, no install, no upload.">
+<meta property="og:description" content="Enter your board and three pieces to get the best order and placement. Reads the board and pieces from a screenshot, and everything runs inside your browser. No sign-up, no install, no upload.">
 <meta property="og:url" content="https://dldlstjq1212-spec.github.io/gravoku/solver/">
 <meta property="og:image" content="https://dldlstjq1212-spec.github.io/gravoku/assets/og-en.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#080d2a">
 <link rel="icon" href="../assets/favicon.png" type="image/png">
 <link rel="preload" href="../assets/wordmark.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=52aa0809">
-<script type="application/ld+json">{"@type": "WebApplication", "name": "8x8 block puzzle solver", "url": "https://dldlstjq1212-spec.github.io/gravoku/solver/", "description": "Enter your board and three pieces to get the best order and placement. Reads the board from a screenshot, and everything runs inside your browser. No sign-up, no install, no upload.", "inLanguage": "en", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "Gravoku", "url": "https://dldlstjq1212-spec.github.io/gravoku/"}, "@context": "https://schema.org"}</script>
+<link rel="stylesheet" href="../assets/site.css?v=2c172356">
+<script type="application/ld+json">{"@type": "WebApplication", "name": "8x8 block puzzle solver", "url": "https://dldlstjq1212-spec.github.io/gravoku/solver/", "description": "Enter your board and three pieces to get the best order and placement. Reads the board and pieces from a screenshot, and everything runs inside your browser. No sign-up, no install, no upload.", "inLanguage": "en", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "Gravoku", "url": "https://dldlstjq1212-spec.github.io/gravoku/"}, "@context": "https://schema.org"}</script>
 </head>
 <body class="p-solver">
 <header class="top"><div class="wrap"><a class="mark" href="../">Gravoku</a><nav><a href="../">Daily puzzle</a><a href="../play/">Play online</a><a href="../solver/" aria-current="page">Block puzzle solver</a><a href="../always-solvable/">Is it always solvable?</a></nav><div class="langs"><a href="../ko/solver/" hreflang="ko" lang="ko">한국어</a><a href="../ja/solver/" hreflang="ja" lang="ja">日本語</a><a href="../de/solver/" hreflang="de" lang="de">Deutsch</a><a href="../fr/solver/" hreflang="fr" lang="fr">Français</a><a href="../es/solver/" hreflang="es" lang="es">Español</a><a href="../pt/solver/" hreflang="pt" lang="pt">Português</a></div><a class="get" href="https://play.google.com/store/apps/details?id=com.islee.gravoku&amp;hl=en&amp;referrer=utm_source%3Dsite%26utm_medium%3Dtop-solver%26utm_campaign%3Den">Google Play</a></div></header>
 <main class="wrap">
 <h1>8x8 block puzzle solver</h1>
 <p class="lead">Enter the board and your three pieces, and it shows where to put each one and in what order. It works for games like Block Blast that deal three pieces onto an 8x8 board.</p>
-<section class="solver" id="solver" data-t="{&quot;cell&quot;:&quot;Row {r}, column {c}&quot;,&quot;filled&quot;:&quot;{n} cells filled&quot;,&quot;shape&quot;:&quot;{n}-cell piece, {w} wide, {h} tall&quot;,&quot;piece&quot;:&quot;Piece {n}&quot;,&quot;where&quot;:&quot;Top-left corner at row {r}, column {c}&quot;,&quot;lines&quot;:&quot;Lines cleared: {n}&quot;,&quot;found&quot;:&quot;Place them in this order&quot;,&quot;foundLines&quot;:&quot;Lines cleared in total: {n}. It compared {ways} placements and kept the one that leaves the best space.&quot;,&quot;foundNone&quot;:&quot;No line clears this time. It compared {ways} placements and kept the one that leaves the best space.&quot;,&quot;none&quot;:&quot;There is no way to place all three&quot;,&quot;nonePartial&quot;:&quot;Every order and position was checked. The most you can place is {n}, like this.&quot;,&quot;noneAll&quot;:&quot;None of these pieces fits anywhere.&quot;,&quot;apply&quot;:&quot;Play this and enter the next pieces&quot;,&quot;share&quot;:&quot;Share this board&quot;,&quot;copied&quot;:&quot;Link copied&quot;,&quot;copy&quot;:&quot;Copy the link below&quot;,&quot;pick&quot;:&quot;Pick at least one piece first.&quot;,&quot;busy&quot;:&quot;Checking every order and position…&quot;,&quot;error&quot;:&quot;The calculation failed. Please refresh and try again.&quot;,&quot;badImage&quot;:&quot;That image could not be opened. Please choose a PNG or JPG screenshot.&quot;,&quot;app&quot;:&quot;I make a block puzzle where you can tilt the whole board when you get stuck.&quot;,&quot;appName&quot;:&quot;Gravoku (Google Play)&quot;,&quot;appUrl&quot;:&quot;https://play.google.com/store/apps/details?id=com.islee.gravoku&amp;hl=en&amp;referrer=utm_source%3Dsite%26utm_medium%3Dsolver-result%26utm_campaign%3Den&quot;}" data-worker="../assets/solver-worker.js?v=52aa0809">
+<section class="solver" id="solver" data-t="{&quot;cell&quot;:&quot;Row {r}, column {c}&quot;,&quot;filled&quot;:&quot;{n} cells filled&quot;,&quot;shape&quot;:&quot;{n}-cell piece, {w} wide, {h} tall&quot;,&quot;piece&quot;:&quot;Piece {n}&quot;,&quot;where&quot;:&quot;Top-left corner at row {r}, column {c}&quot;,&quot;lines&quot;:&quot;Lines cleared: {n}&quot;,&quot;found&quot;:&quot;Place them in this order&quot;,&quot;foundLines&quot;:&quot;Lines cleared in total: {n}. It compared {ways} placements and kept the one that leaves the best space.&quot;,&quot;foundNone&quot;:&quot;No line clears this time. It compared {ways} placements and kept the one that leaves the best space.&quot;,&quot;none&quot;:&quot;There is no way to place all three&quot;,&quot;nonePartial&quot;:&quot;Every order and position was checked. The most you can place is {n}, like this.&quot;,&quot;noneAll&quot;:&quot;None of these pieces fits anywhere.&quot;,&quot;apply&quot;:&quot;Play this and enter the next pieces&quot;,&quot;share&quot;:&quot;Share this board&quot;,&quot;copied&quot;:&quot;Link copied&quot;,&quot;copy&quot;:&quot;Copy the link below&quot;,&quot;pick&quot;:&quot;Pick at least one piece first.&quot;,&quot;busy&quot;:&quot;Checking every order and position…&quot;,&quot;error&quot;:&quot;The calculation failed. Please refresh and try again.&quot;,&quot;badImage&quot;:&quot;That image could not be opened. Please choose a PNG or JPG screenshot.&quot;,&quot;app&quot;:&quot;I make a block puzzle where you can tilt the whole board when you get stuck.&quot;,&quot;appName&quot;:&quot;Gravoku (Google Play)&quot;,&quot;appUrl&quot;:&quot;https://play.google.com/store/apps/details?id=com.islee.gravoku&amp;hl=en&amp;referrer=utm_source%3Dsite%26utm_medium%3Dsolver-result%26utm_campaign%3Den&quot;}" data-worker="../assets/solver-worker.js?v=2c172356">
 <div>
 <h2>1. Fill in the board</h2><p class="hint">Tap the filled cells, or drag to paint them.</p>
 <div class="s-board" role="group" aria-label="8x8 board"></div>
@@ -45,9 +45,16 @@
 <details class="draw"><summary>Draw a shape that is not listed</summary><div class="draw-grid"></div><button type="button" class="btn quiet draw-use">Use this shape</button></details>
 <button type="button" class="btn s-solve">Find the best moves</button>
 </div>
-<div class="shot" hidden><p class="hint">Line the yellow grid up with the board. Drag inside it to move it, drag the corner dot to resize. The image never leaves your device.</p><div class="pic"><canvas></canvas><div class="frame"><span class="knob"></span></div></div><div class="row"><button type="button" class="btn shot-read">Read the board</button><button type="button" class="btn quiet shot-close">Cancel</button></div></div>
+<div class="shot" hidden><p class="hint">Line the yellow grid up with the board. Drag inside it to move it, drag the corner dot to resize. The image never leaves your device.</p><div class="pic"><canvas></canvas><div class="frame"><span class="knob"></span></div></div><div class="row"><button type="button" class="btn shot-read">Read board and pieces</button><button type="button" class="btn quiet shot-close">Cancel</button></div></div>
 <div class="s-out" aria-live="polite" hidden></div>
 </section><article>
+<h2>How to solve from a screenshot</h2>
+<ol>
+<li>Take a screenshot of the board you are stuck on.</li>
+<li>Press <strong>Read a screenshot</strong> above and choose the picture. On a computer you can also paste it or drop it on the page.</li>
+<li>Check that the yellow grid sits on the board, then press <strong>Read board and pieces</strong>. It fills in the board and the three pieces below it.</li>
+<li>Fix any wrong cell or empty slot, then press <strong>Find the best moves</strong>.</li>
+</ol>
 <h2>How it chooses</h2>
 <p>It checks all six orders of your three pieces and every position, without skipping any. Among those it prefers placements that clear lines and still leave good space for whatever comes next. It looks at four things:</p>
 <ul>
@@ -59,7 +66,7 @@
 <p>Left to play by itself with these rules, the computer lasts 140 deals of three pieces (median). When it only tries to clear as many lines as possible, it lasts 13. The full comparison is in <a href="../always-solvable/">the simulation write-up</a>.</p>
 <h2>Questions</h2>
 <h3>What if the screenshot is read wrong?</h3>
-<p>Line the grid up with the edge of the board and read it again. In themes where blocks and empty cells look alike, a few cells can come out wrong. Tap them to fix them. You pick the three pieces by hand.</p>
+<p>Line the grid up with the edge of the board and read it again. In themes where blocks and empty cells look alike, a few cells can come out wrong. Tap them to fix them. If the background behind the pieces is busy, their slots may stay empty. Pick those from the list.</p>
 <h3>Does it count combo points?</h3>
 <p>No. Scoring differs from game to game, so it aims for survival. Points tend to follow when you last longer.</p>
 <h3>Is there always a solution?</h3>
@@ -69,6 +76,6 @@
 <div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.islee.gravoku&amp;hl=en&amp;referrer=utm_source%3Dsite%26utm_medium%3Dsolver%26utm_campaign%3Den">Get it free on Google Play</a><small>Android. Contains ads, in-app purchases are optional</small></div></section>
 </main>
 <footer><div class="wrap"><p>Made by the small indie studio behind Gravoku. This site uses no cookies and no tracking. <a href="https://dldlstjq1212-spec.github.io/">Contact and privacy policy</a> · <a href="../press/">Press kit</a></p><p>Block Blast! is a game by Hungry Studio. This site and Gravoku are not affiliated with them.</p><p>More free tools from the same studio: <a href="/pawlings/mix/">Mixed breed dog and cat simulator</a> · <a href="/tidyhaven/play/">Free nonograms online</a></p></div></footer>
-<script src="../assets/engine.js?v=52aa0809" defer></script><script src="../assets/solver.js?v=52aa0809" defer></script>
+<script src="../assets/engine.js?v=2c172356" defer></script><script src="../assets/solver.js?v=2c172356" defer></script>
 </body>
 </html>

@@ -308,14 +308,190 @@
     var empty = big[0].mean;
     return col.map(function (c) { return far(empty, c) < 36 ? 0 : 1; });
   }
+  /** 판 아래에 놓인 블록 세 개를 읽는다. 줄마다 가운데 색을 배경으로 보고 배경과 다른 덩어리를 찾은 다음,
+      덩어리들에 함께 맞는 한 칸 크기를 고른다. 목록에 있는 모양과 또렷하게 맞지 않으면 비워 둔다 (잘못 넣는 것보다 낫다). */
+  function readPieces(im, r) {
+    var N = 36, q = r.s / 8 / N, w = Math.round(8.8 * N), x0 = r.x - 0.4 * N * q, y0 = r.y + r.s + 0.35 * N * q;
+    var h = Math.min(Math.round(6 * N), Math.floor((im.height - 1 - y0) / q)), x, y, i, k;
+    if (h < N) return [null, null, null];
+    var P = new Float32Array(w * h * 3), mask = new Uint8Array(w * h), gray = new Float32Array(w * h);
+    for (y = 0; y < h; y++) for (x = 0; x < w; x++) for (k = 0; k < 3; k++) {
+      var v = 0;
+      for (i = 0; i < 4; i++) {
+        var sx = Math.max(0, Math.min(im.width - 1, Math.round(x0 + (x + (i & 1) / 2) * q))), sy = Math.min(im.height - 1, Math.round(y0 + (y + (i >> 1) / 2) * q));
+        v += im.data[(sy * im.width + sx) * 4 + k] / 4;
+      }
+      P[(y * w + x) * 3 + k] = v;
+      gray[y * w + x] += v / 3;
+    }
+    // 배경색: 줄마다 전체의 가운데 값, 또는 블록 세 자리 사이사이의 가운데 값. 둘 다 해 보고 더 잘 맞는 쪽을 쓴다
+    var all = [], gaps = [];
+    for (x = 0; x < w; x++) {
+      all.push(x);
+      var t = (x / N - 0.4) / 8 * 3;
+      if (t > 0.02 && t < 2.98 && Math.abs(t - Math.round(t)) < 0.07) gaps.push(x);
+    }
+    var best = [look(all), look(gaps), look(null)].filter(Boolean).sort(function (a, b) { return b.sc - a.sc; })[0];
+    /** 배경이 부드럽게 변하는 화면: 2차 곡면을 맞추고, 크게 벗어난 점(블록)을 빼며 되풀이한다 */
+    function surface() {
+      var use = new Uint8Array(w * h).fill(1), out3 = new Float32Array(w * h * 3), a, b, n, it;
+      function base(x, y) { x = x / w * 2 - 1; y = y / h * 2 - 1; return [1, x, y, x * x, x * y, y * y]; }
+      for (it = 0; it < 6; it++) {
+        var A = [];
+        for (a = 0; a < 6; a++) A.push(new Float64Array(9));
+        for (y = 0; y < h; y += 2) for (x = 0; x < w; x += 2) if (use[y * w + x]) {
+          var f = base(x, y), o = (y * w + x) * 3;
+          for (a = 0; a < 6; a++) { for (b = 0; b < 6; b++) A[a][b] += f[a] * f[b]; for (b = 0; b < 3; b++) A[a][6 + b] += f[a] * P[o + b]; }
+        }
+        for (a = 0; a < 6; a++) {
+          var d = A[a][a] || 1e-9;
+          for (b = a; b < 9; b++) A[a][b] /= d;
+          for (n = 0; n < 6; n++) if (n !== a) { var m = A[n][a]; for (b = a; b < 9; b++) A[n][b] -= m * A[a][b]; }
+        }
+        for (y = 0; y < h; y++) for (x = 0; x < w; x++) {
+          var g = base(x, y), e = 0, q3 = (y * w + x) * 3;
+          for (b = 0; b < 3; b++) {
+            var v2 = 0;
+            for (a = 0; a < 6; a++) v2 += A[a][6 + b] * g[a];
+            out3[q3 + b] = v2; e += (v2 - P[q3 + b]) * (v2 - P[q3 + b]);
+          }
+          use[y * w + x] = Math.sqrt(e) < [90, 70, 50, 40, 30, 30][it] ? 1 : 0;
+        }
+      }
+      return out3;
+    }
+    function look(xs) {
+      var row = new Float32Array(xs ? xs.length : 1), S = xs ? null : surface();
+      for (y = 0; y < h; y++) {
+        var bg = [0, 0, 0];
+        if (xs) for (k = 0; k < 3; k++) {
+          for (x = 0; x < xs.length; x++) row[x] = P[(y * w + xs[x]) * 3 + k];
+          row.sort();
+          bg[k] = row[xs.length >> 1];
+        }
+        for (x = 0; x < w; x++) {
+          var o = (y * w + x) * 3;
+          if (S) bg = [S[o], S[o + 1], S[o + 2]];
+          mask[y * w + x] = Math.hypot(P[o] - bg[0], P[o + 1] - bg[1], P[o + 2] - bg[2]) > 42 ? 1 : 0;
+        }
+      }
+      // 칸 사이 틈을 메워(넓혔다가 좁힘) 덩어리로 묶는다
+      function grow(a, on) {
+        var b = new Uint8Array(w * h);
+        for (var y = 0; y < h; y++) for (var x = 0; x < w; x++) {
+          var hit = 0;
+          for (var dy = -1; dy <= 1 && !hit; dy++) for (var dx = -1; dx <= 1; dx++) {
+            var xx = x + dx, yy = y + dy;
+            if (xx >= 0 && yy >= 0 && xx < w && yy < h && a[yy * w + xx] === on) { hit = 1; break; }
+          }
+          b[y * w + x] = hit ? on : 1 - on;
+        }
+        return b;
+      }
+      var wide = grow(grow(mask, 1), 1), full = grow(grow(wide, 0), 0);
+      function flood(a, want, from, id, lab) {
+        var st = [from], c = { x0: w, y0: h, x1: 0, y1: 0, n: 0 };
+        lab[from] = id;
+        while (st.length) {
+          var p = st.pop(), px = p % w, py = (p - px) / w;
+          c.n++; c.x0 = Math.min(c.x0, px); c.x1 = Math.max(c.x1, px); c.y0 = Math.min(c.y0, py); c.y1 = Math.max(c.y1, py);
+          [[1, 0], [-1, 0], [0, 1], [0, -1]].forEach(function (d) {
+            var nx = px + d[0], ny = py + d[1], t = ny * w + nx;
+            if (nx >= 0 && ny >= 0 && nx < w && ny < h && !lab[t] && a[t] === want) { lab[t] = id; st.push(t); }
+          });
+        }
+        return c;
+      }
+      // 속이 빈 블록: 바깥과 이어지지 않은 구멍을 채운다
+      var lab = new Int32Array(w * h);
+      for (i = 0; i < w * h; i++) if (!full[i] && !lab[i]) {
+        var hole = flood(full, 0, i, i + 1, lab);
+        if (hole.x0 > 0 && hole.y0 > 0 && hole.x1 < w - 1 && hole.y1 < h - 1 && hole.n < N * N) for (k = 0; k < w * h; k++) if (lab[k] === i + 1) full[k] = wide[k] = 1;
+      }
+      lab = new Int32Array(w * h);
+      var blobs = [];
+      for (i = 0; i < w * h; i++) if (wide[i] && !lab[i]) {
+        var c = flood(wide, 1, i, i + 1, lab), a = { x0: w, y0: h, x1: 0, y1: 0, id: i + 1 };
+        for (y = c.y0; y <= c.y1; y++) for (x = c.x0; x <= c.x1; x++) if (lab[y * w + x] === a.id && full[y * w + x]) {
+          a.x0 = Math.min(a.x0, x); a.x1 = Math.max(a.x1, x); a.y0 = Math.min(a.y0, y); a.y1 = Math.max(a.y1, y);
+        }
+        a.w = a.x1 - a.x0 + 1; a.h = a.y1 - a.y0 + 1;
+        if (a.w >= 0.25 * N && a.h >= 0.25 * N && a.w < 4.6 * N && a.h < 4.6 * N && a.x0 > 0 && a.x1 < w - 1 && a.y1 < h - 1 && (a.y0 + a.y1) / 2 < 3.6 * N) blobs.push(a);
+      }
+      function edge(b, vertical, at) {   // 덩어리 안을 가르는 선의 세기 (선에서 1점 안의 가장 큰 밝기 변화)
+        var t = 0, n = 0, len = vertical ? b.h : b.w;
+        for (var j = 2; j < len - 2; j++) {
+          var m = 0;
+          for (var d = -1; d <= 1; d++) {
+            var p = vertical ? (b.y0 + j) * w + Math.round(at) + d : (Math.round(at) + d) * w + b.x0 + j, s1 = vertical ? 1 : w;
+            m = Math.max(m, Math.abs(gray[p + s1] - gray[p - s1]));
+          }
+          t += Math.min(60, m); n++;
+        }
+        return n ? t / n : 0;
+      }
+      /** 덩어리를 한 칸 크기 p로 나눠 본다: 맞는 모양과 점수, 안 맞으면 null */
+      function fit(b, p) {
+        var cols = Math.round(b.w / p), rows = Math.round(b.h / p);
+        if (!cols || !rows || cols > 5 || rows > 5) return null;
+        var off = Math.max(Math.abs(b.w / p - cols), Math.abs(b.h / p - rows));
+        if (off > 0.2) return null;
+        var cells = [], cw = b.w / cols, ch = b.h / rows, clear = 1;
+        for (var r2 = 0; r2 < rows; r2++) for (var c2 = 0; c2 < cols; c2++) {
+          var n = 0, t = 0;
+          for (var y = Math.ceil(b.y0 + r2 * ch + ch * 0.08); y < b.y0 + (r2 + 0.92) * ch; y++) for (var x = Math.ceil(b.x0 + c2 * cw + cw * 0.08); x < b.x0 + (c2 + 0.92) * cw; x++) { t++; n += full[y * w + x] && lab[y * w + x] === b.id ? 1 : 0; }
+          n /= t || 1;
+          if (n > 0.5) cells.push([c2, r2]);
+          clear = Math.min(clear, n > 0.5 ? n : 1 - n);
+        }
+        if (clear < 0.82) return null;
+        var key = cells.join('|'), hit = G.SHAPES.filter(function (s) { return s.cells.length === cells.length && s.cells.map(function (c) { return c.join(); }).sort().join('|') === key.split('|').sort().join('|'); })[0];
+        if (!hit) return null;
+        // 칸 경계에는 선이 있고 칸 가운데에는 없어야 한다
+        var on = 0, mid2 = 0, nOn = 0, nMid = 0;
+        for (var j = 1; j < cols; j++) { on += edge(b, true, b.x0 + j * cw); nOn++; }
+        for (j = 1; j < rows; j++) { on += edge(b, false, b.y0 + j * ch); nOn++; }
+        for (j = 0; j < cols; j++) { mid2 += edge(b, true, b.x0 + (j + 0.5) * cw); nMid++; }
+        for (j = 0; j < rows; j++) { mid2 += edge(b, false, b.y0 + (j + 0.5) * ch); nMid++; }
+        return { shape: hit, off: off, line: (nOn ? on / nOn : 0) - mid2 / nMid, x: b.x0 + b.w / 2, y: b.y0 + b.h / 2, n: cells.length };
+      }
+      var best = null;
+      for (var p = 0.3 * N; p <= 1.02 * N; p += 0.01 * N) {
+        var got = blobs.map(function (b) { return fit(b, p); }).filter(Boolean);
+        if (!got.length) continue;
+        // 세 블록은 한 줄에 놓인다: 가장 큰 무리만 쓴다
+        var line = got.map(function (a) { return got.filter(function (b) { return Math.abs(a.y - b.y) < 1.3 * N; }); }).sort(function (a, b) { return b.length - a.length; })[0];
+        line.sort(function (a, b) { return a.x - b.x; });
+        line = line.slice(0, 3);
+        var sc = 0;
+        line.forEach(function (g) { sc += 1 - g.off * 2 + Math.max(-0.6, Math.min(0.6, g.line / 25)) + (g.n > 1 ? 0.15 : 0); });
+        sc -= Math.abs(Math.log(p / (0.52 * N))) * 0.5;
+        if (!best || sc > best.sc) best = { sc: sc, line: line, p: p };
+      }
+      // 셋을 다 찾지 못했는데 같은 줄에 알 수 없는 덩어리가 있으면 믿지 않는다
+      if (best && best.line.length < 3 && blobs.filter(function (b) { return Math.max(b.w, b.h) > 0.5 * N && Math.abs((b.y0 + b.y1) / 2 - best.line[0].y) < 1.6 * N; }).length > best.line.length) return null;
+    return best;
+    }
+    var o2 = [null, null, null];
+    if (best) best.line.forEach(function (g, i) {
+      // 하나둘만 찾았으면 놓인 자리(왼쪽·가운데·오른쪽)에 맞춰 넣는다
+      var k = best.line.length === 3 ? i : Math.max(0, Math.min(2, Math.floor(g.x / w * 3)));
+      while (k < 2 && o2[k]) k++;
+      if (!o2[k]) o2[k] = g.shape;
+    });
+    return o2;
+  }
   $('.shot-read').addEventListener('click', function () {
     board = readCells(img, rect);
+    hand = readPieces(img, rect);
+    slot = Math.max(0, hand.indexOf(null));
+    paintSlots();
     shot.hidden = true;
     paintBoard(); clearOut();
     boardEl.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   });
   $('.shot-close').addEventListener('click', function () { shot.hidden = true; });
-  app._test = { findBoard: findBoard, readCells: readCells };
+  app._test = { findBoard: findBoard, readCells: readCells, readPieces: readPieces };
 
   // 처음 보는 사람을 위한 예시
   $('.s-sample').addEventListener('click', function () {
