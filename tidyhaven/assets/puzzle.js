@@ -143,7 +143,8 @@
         this.won.replaceChildren(); const row = el('div', 'btns');
         if (this.opt.next) { const n = this.opt.next(this.id); if (n) row.append(this.button(T.next, () => this.opt.go(n), 'btn')); }
         if (this.opt.more) { const a = el('a', 'btn', T.all); a.href = this.opt.more; row.append(a); }
-        const g = el('a', 'btn alt', cfg.cta); g.href = cfg.store; row.append(g);
+        (this.opt.extra || []).forEach(([t, fn]) => row.append(this.button(t, fn, 'btn')));
+        const g = el('a', 'btn alt', cfg.cta); g.href = this.opt.store || cfg.store; row.append(g);
         if (this.opt.tomorrow) this.won.append(el('p', '', T.tomorrow));
         this.won.append(el('p', 'note', T.more), row); this.won.hidden = false;
         if (this.opt.onSolved) this.opt.onSolved(this.id);
@@ -155,7 +156,8 @@
     }
   }
 
-  fetch(cfg.data).then(r => r.json()).then(data => {
+  window.TH = { Nono, el, f, store, runs, T, N, cfg }; /* maker.js */
+  if (document.querySelector('[data-one],[data-stage]')) fetch(cfg.data).then(r => r.json()).then(data => {
     document.querySelectorAll('[data-one]').forEach(root => {
       const daily = root.dataset.one === 'daily', id = daily ? cfg.daily[(new Date().getDate() - 1) % cfg.daily.length] : root.dataset.one;
       const d = new Date().toLocaleDateString(document.documentElement.lang, { month: 'long', day: 'numeric' });
