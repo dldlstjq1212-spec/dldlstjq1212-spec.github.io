@@ -187,22 +187,22 @@
   }
 
   const here = document.querySelector('.nav [aria-current]'); if (here) here.parentNode.scrollLeft = here.offsetLeft - 60; /* phones: one scrolling row */
-  window.TH = { Nono, el, f, store, runs, T, N, cfg }; /* maker.js */
+  window.TH = { Nono, el, f, store, runs, T, N, cfg, thumb, calm, solved: solvedIds }; /* maker.js, advent.js */
   if (document.querySelector('[data-one],[data-stage],[data-daily]')) fetch(cfg.data).then(r => r.json()).then(data => {
     document.querySelectorAll('[data-one]').forEach(root => {
       if (root.dataset.one === 'daily') daily(root, data); else new Nono(root, data, { more: cfg.play }).open(root.dataset.one, '');
     });
     const dr = document.querySelector('[data-daily]'); if (dr) daily(dr, data, document.querySelector('[data-days]'));
     const stage = document.querySelector('[data-stage]'); if (!stage) return;
-    const ids = cfg.list, btn = {};
-    const card = id => { const b = btn[id], ok = solvedIds().has(id), k = ids.indexOf(id) + 1; b.replaceChildren(ok ? thumb(data[id]) : el('span', 'q', '?'), el('span', '', ok ? N[id] : f(T.pz, k)), el('small', '', `${data[id].p[0].length}×${data[id].p.length}`)); };
+    const ids = cfg.list, btn = {}, no = id => (cfg.num || {})[id] || ids.indexOf(id) + 1;
+    const card = id => { const b = btn[id], ok = solvedIds().has(id), k = no(id); b.replaceChildren(ok ? thumb(data[id]) : el('span', 'q', '?'), el('span', '', ok ? N[id] : f(T.pz, k)), el('small', '', `${data[id].p[0].length}×${data[id].p.length}`)); };
     document.querySelectorAll('[data-id]').forEach(b => { btn[b.dataset.id] = b; card(b.dataset.id); b.addEventListener('click', () => { go(b.dataset.id); stage.scrollIntoView({ block: 'start', behavior: calm ? 'auto' : 'smooth' }); }); });
     const next = id => { const s = solvedIds(), k = ids.indexOf(id); return [...ids.slice(k + 1), ...ids.slice(0, k)].find(i => !s.has(i)); };
     const game = new Nono(stage, data, { next, go: id => go(id), onSolved: card });
-    function go(id) { Object.values(btn).forEach(b => b.setAttribute('aria-current', b.dataset.id === id)); game.open(id, f(T.pz, ids.indexOf(id) + 1)); history.replaceState(null, '', '#' + id); }
+    function go(id) { Object.values(btn).forEach(b => b.setAttribute('aria-current', b.dataset.id === id)); game.open(id, f(T.pz, no(id))); history.replaceState(null, '', '#' + id); }
     const want = location.hash.slice(1), s = solvedIds();
     const first = ids.includes(want) ? want : ids.find(i => !s.has(i)) || ids[0];
     Object.values(btn).forEach(b => b.setAttribute('aria-current', b.dataset.id === first));
-    game.open(first, f(T.pz, ids.indexOf(first) + 1));
+    game.open(first, f(T.pz, no(first)));
   });
 })();

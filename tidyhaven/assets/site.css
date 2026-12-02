@@ -184,6 +184,56 @@ ul.plain li{margin:.45em 0}
 .pshots img{border-radius:14px;border:3px solid #fff;box-shadow:0 5px 14px rgba(92,64,51,.16)}
 .keyart{border-radius:18px;margin-top:22px;width:100%;max-width:820px}
 
+/* 어드벤트 캘린더: 눈 오는 밤의 집, 창문 24개 */
+.adv{background:radial-gradient(circle,rgba(255,246,234,.6) 0 1.6px,transparent 2px) 0 0/74px 92px,radial-gradient(circle,rgba(255,246,234,.4) 0 1.2px,transparent 1.6px) 31px 44px/58px 66px,linear-gradient(#1B3843,#2C5358);color:#FFF6EA;padding:clamp(26px,4vw,48px) 0 clamp(30px,5vw,60px);animation:snow 14s linear infinite}
+@keyframes snow{to{background-position:22px 368px,17px 308px,0 0}}
+.adv-grid{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:clamp(22px,4vw,54px);align-items:start;margin-top:30px}
+.adv .nono{color:var(--cocoa);scroll-margin-top:10px}
+.house{max-width:400px;margin-inline:auto}
+.roof{position:relative;margin:0 -4% -1px}.roof svg{display:block;width:100%;height:auto}
+.attic{position:absolute;left:50%;top:51%;width:17%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:#FFD677;border:4px solid #FFF6EA;overflow:hidden;box-shadow:0 0 22px rgba(255,208,110,.6)}
+.attic img{position:absolute;width:104%;max-width:none;left:-2%;top:12%}
+.wall{background:repeating-linear-gradient(#C98E69 0 21px,#BF825D 21px 23px);padding:14px 14px 0;border-bottom:16px solid #FFFBF4}
+.wall ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px 11px;list-style:none;margin:0;padding:0}
+.win{position:relative;display:block;width:100%;aspect-ratio:1;padding:0;border:4px solid #FFF6EA;border-radius:8px;background:#22353F;cursor:pointer;font:600 1.15rem/1 var(--head);color:#FFF6EA}
+.win::after{content:"";position:absolute;left:-8px;right:-8px;bottom:-9px;height:8px;border-radius:5px;background:#FFFBF4}
+.pane{position:absolute;inset:0;display:grid;place-items:center;border-radius:4px;overflow:hidden}
+.win b{position:absolute;left:4px;top:4px;font-size:.78rem;z-index:1}
+.win.shut{background:linear-gradient(90deg,transparent calc(50% - 1px),#4E7565 0 calc(50% + 1px),transparent 0),repeating-linear-gradient(#8FB3A2 0 6px,#7FA592 6px 8px)}
+.win.shut b{inset:0;display:grid;place-items:center;font-size:1.2rem;color:#1F3A2F}
+.win.open .pane{background:linear-gradient(90deg,transparent calc(50% - 1px),#4A626E 0 calc(50% + 1px),transparent 0),linear-gradient(transparent calc(50% - 1px),#4A626E 0 calc(50% + 1px),transparent 0)}
+.win.open .pane span{font-size:1.7rem;color:#FFD677;text-shadow:0 0 5px #22353F,0 0 5px #22353F}
+.win.lit{background:#FFE39A;box-shadow:0 0 20px rgba(255,208,110,.75)}
+.win.lit b{color:#7A4E16}
+.win.lit canvas,.win.lit svg{width:80%;height:80%;object-fit:contain;image-rendering:pixelated}
+.win.now{outline:4px solid #FFD677;outline-offset:2px}
+.win[aria-current=true]{border-color:#F08A5D}
+.win:focus-visible{outline:4px solid #fff;outline-offset:2px}
+.porch{display:flex;justify-content:center;align-items:flex-end;gap:34px;margin-top:24px}
+.door{width:78px;height:96px;border-radius:40px 40px 0 0;background:#7A3E33;border:4px solid #FFF6EA;border-bottom:0;display:grid;place-items:center}.door img{width:46px;height:auto;image-rendering:pixelated}
+.porch i{width:44px;height:52px;background:#3F6B52;clip-path:polygon(50% 0,82% 38%,68% 38%,100% 100%,0 100%,32% 38%,18% 38%)}
+.adv-count{font:600 1.25rem/1.3 var(--head);text-align:center;margin:20px auto 0;text-wrap:balance}
+.adv-msg{text-align:center;margin:6px auto 0;min-height:1.65em;color:#FFD677;font-weight:600}
+.adv-side .btns{justify-content:center;margin-top:10px}
+.house.all .attic{animation:glow 2.4s ease-in-out infinite}@keyframes glow{50%{box-shadow:0 0 46px rgba(255,208,110,1)}}
+@media (max-width:899px){.adv-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:420px){.wall{padding:12px 11px 0}.wall ol{gap:14px 9px}}
+@media (prefers-reduced-motion:reduce){.adv,.house.all .attic{animation:none}}
+
+/* 인쇄용 묶음 · 달력 · 도안 */
+.packs{list-style:none;margin:34px 0 0;padding:0;display:grid;gap:clamp(26px,4vw,44px)}
+.packs li{display:grid;grid-template-columns:170px minmax(0,1fr);gap:clamp(18px,4vw,44px);align-items:center}
+.packs img{border:1px solid var(--line);box-shadow:0 8px 20px rgba(92,64,51,.16);background:#fff}
+@media (max-width:560px){.packs li{grid-template-columns:96px minmax(0,1fr);align-items:start}.packs .btns{margin-top:16px}.packs .btn{padding:12px 16px 14px;font-size:1rem}}
+.months{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;list-style:none;margin:26px 0 0;padding:0}
+.months img{border:1px solid var(--line);box-shadow:0 8px 20px rgba(92,64,51,.14);width:100%}
+@media (max-width:820px){.months{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}@media (max-width:560px){.months{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pats{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:34px 26px;list-style:none;margin:20px 0 0;padding:0}
+.pats>li{scroll-margin-top:16px}.pats img{height:230px;width:auto;object-fit:contain;object-position:left;border-radius:4px}
+.pats h3{margin-top:12px}.pats p{margin:2px 0 0;font-size:.95rem;color:var(--soft)}
+.dmc{display:flex;flex-wrap:wrap;gap:4px 14px;list-style:none;margin:8px 0 0;padding:0;font-size:.92rem;font-variant-numeric:tabular-nums}
+.dmc .k{font-weight:600;color:var(--soft)}.dmc li{display:flex;align-items:center;gap:6px}.dmc i{width:16px;height:16px;border-radius:4px;border:1px solid #8A6A52}.dmc span{color:var(--soft)}
+
 /* 만들기 */
 .mk-sizes{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center}
 .mk-step{display:inline-flex;align-items:center;gap:8px;font-weight:600}
