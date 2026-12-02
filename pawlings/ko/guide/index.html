@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>포링스 공략: 교배 확률, 희귀 털색, 쌍둥이, 품종 해금 조건표</title>
+<meta name="description" content="포링스 교배 공략. 새끼 생김새가 정해지는 규칙, 희귀 털색 확률을 올리는 법, 쌍둥이 조건, 임신 기간, 20품종 가격과 해금 조건을 정리했어요.">
+<link rel="canonical" href="https://dldlstjq1212-spec.github.io/pawlings/ko/guide/">
+<link rel="alternate" hreflang="en" href="https://dldlstjq1212-spec.github.io/pawlings/guide/"><link rel="alternate" hreflang="ko" href="https://dldlstjq1212-spec.github.io/pawlings/ko/guide/"><link rel="alternate" hreflang="ja" href="https://dldlstjq1212-spec.github.io/pawlings/ja/guide/"><link rel="alternate" hreflang="zh-TW" href="https://dldlstjq1212-spec.github.io/pawlings/zh-TW/guide/"><link rel="alternate" hreflang="x-default" href="https://dldlstjq1212-spec.github.io/pawlings/guide/">
+<meta property="og:type" content="website"><meta property="og:title" content="포링스 공략: 교배 확률, 희귀 털색, 쌍둥이, 품종 해금 조건표"><meta property="og:description" content="포링스 교배 공략. 새끼 생김새가 정해지는 규칙, 희귀 털색 확률을 올리는 법, 쌍둥이 조건, 임신 기간, 20품종 가격과 해금 조건을 정리했어요.">
+<meta property="og:url" content="https://dldlstjq1212-spec.github.io/pawlings/ko/guide/"><meta property="og:image" content="https://dldlstjq1212-spec.github.io/pawlings/img/og-ko.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/pawlings/img/icon.png"><meta name="theme-color" content="#fff4df">
+<style>
+:root{--bg:#fff4df;--panel:#fffdf6;--line:#5c341c;--ink:#4a2c17;--soft:#8a6a50;--orange:#f07f2d;--green:#7ea64a;--green-d:#5f8534;--pink:#ffe1ea;--blue:#dff0fb}
+@font-face{font-family:Head;src:url(/pawlings/font/ko.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 system-ui,-apple-system,"Segoe UI","Malgun Gothic","Hiragino Sans","Yu Gothic","PingFang TC","Microsoft JhengHei",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+:lang(ja) body,:lang(zh-TW) body{word-break:normal}
+h1,h2,h3,.btn,.nav,.tab,.role{font-family:Head,system-ui,sans-serif;font-weight:400;line-height:1.3;text-wrap:balance}
+h1{font-size:clamp(30px,6vw,50px);margin:.2em 0 .4em}h2{font-size:clamp(24px,4vw,32px);margin:0 0 .5em}h3{font-size:21px;margin:0 0 .3em}
+p{margin:0 0 1em}a{color:#a5480a}img{max-width:100%;height:auto}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.top{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;padding:14px 0}
+.top img{width:132px;display:block}.nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:17px}
+.nav a{color:var(--ink);text-decoration:none;padding:6px 0;border-bottom:3px solid transparent}.nav a[aria-current]{border-color:var(--orange)}
+.langs{margin-left:auto;font-size:14px;display:flex;gap:12px;flex-wrap:wrap}.langs a{color:var(--soft)}
+.btn{display:inline-block;background:var(--green);color:#fff;border:3px solid var(--line);border-radius:999px;padding:13px 30px;font-size:20px;text-decoration:none;cursor:pointer;box-shadow:0 4px 0 var(--line);text-shadow:0 1px 0 var(--green-d)}
+.btn:hover{background:#89b253}.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--line)}
+.btn.alt{background:var(--panel);color:var(--ink);text-shadow:none;font-size:17px;padding:10px 22px}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.small{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:center;padding:26px 0 54px}
+.hero p.lead{font-size:19px;max-width:34em}
+.family{display:flex;align-items:flex-end;justify-content:center;background:var(--panel);border:3px solid var(--line);border-radius:28px;padding:34px 14px 18px}
+.family img{width:36%;min-width:0}.family img.baby{width:22%;margin:0 -2%}
+section{padding:0 0 58px}
+.rows{display:grid;gap:26px}.row{display:grid;grid-template-columns:minmax(200px,1fr) 2fr;gap:8px 34px;padding-top:24px;border-top:2px dashed #dcbf98}
+.row p{max-width:38em;margin:0}
+.shots{display:flex;gap:14px;overflow-x:auto;width:max-content;max-width:100%;margin:0 auto;scrollbar-width:thin;scrollbar-color:#dcbf98 transparent;padding:4px 20px 16px;scroll-snap-type:x proximity}.shots img{width:210px;flex:none;border-radius:16px;scroll-snap-align:start}
+.band{background:#ffe9c4;border-block:3px solid var(--line);padding:40px 0;margin-bottom:58px}
+.band .wrap{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;justify-content:space-between}.band p{margin:0;max-width:34em}
+details{border-top:2px dashed #dcbf98;padding:14px 0}details:last-of-type{border-bottom:2px dashed #dcbf98}summary{cursor:pointer;font-weight:700}details p{margin:.5em 0 0;max-width:42em}
+footer{border-top:3px solid var(--line);padding:26px 0 40px;font-size:14px;color:var(--soft)}footer a{color:var(--soft);margin-right:18px}
+.tabs{display:flex;gap:10px;margin-bottom:14px}.tab{font-size:18px;border:3px solid var(--line);background:var(--panel);color:var(--ink);border-radius:14px;padding:8px 24px;cursor:pointer}.tab[aria-pressed=true]{background:var(--orange);color:#fff}
+.role{font-size:18px;margin:10px 0 6px}
+.picks{display:flex;gap:8px;overflow-x:auto;padding:4px 4px 12px;scrollbar-width:thin;scrollbar-color:#dcbf98 transparent}
+.pick{flex:1 0 91px;max-width:120px;border:3px solid #e4cda9;background:var(--panel);border-radius:16px;padding:8px 6px;cursor:pointer;font:inherit;font-size:13px;line-height:1.3;color:var(--ink)}
+.pick img{height:62px;width:76px;object-fit:contain;display:block;margin:0 auto 4px}.pick[aria-pressed=true]{border-color:var(--orange);background:#fff0da}
+.stage{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:18px}
+.box{background:var(--panel);border:3px solid var(--line);border-radius:24px;padding:20px;text-align:center;min-width:0}
+.box h2{font-size:21px}.outs{display:grid;grid-template-columns:1fr 1fr;gap:12px}.outs figure,.born figure{margin:0;min-width:0}.outs canvas,.born canvas{max-width:100%;height:130px;object-fit:contain}
+figcaption{font-size:14px;line-height:1.45}.pct{color:var(--orange);font-weight:800;font-size:18px}
+.born{min-height:188px;display:flex;align-items:center;justify-content:center;gap:10px}.born canvas{height:150px}.born figure{animation:pop .45s cubic-bezier(.3,1.6,.6,1)}.born>img{width:36%;max-height:150px;object-fit:contain}.born>b{font-size:34px;color:#e8607f}
+.say{font-family:Head,system-ui;font-size:21px;min-height:1.5em;margin:6px 0 12px;color:#a5480a}
+.acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.combos{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}.combos a{display:block;text-align:center;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.4}
+.combos img{height:120px;object-fit:contain;display:block;margin:0 auto 8px}.combos a:hover{text-decoration:underline}
+.tbl{overflow-x:auto;border:3px solid var(--line);border-radius:18px;background:var(--panel)}table{border-collapse:collapse;width:100%;min-width:560px;font-variant-numeric:tabular-nums}
+th,td{padding:9px 14px;text-align:left;border-bottom:1px solid #eedfc6}th{background:#ffe9c4;font-size:15px}td:nth-child(2),td:nth-child(3),th:nth-child(2),th:nth-child(3){text-align:right}tr:last-child td{border:0}
+td img{height:34px;width:46px;object-fit:contain;vertical-align:middle;margin-right:8px}
+.text{max-width:44em}section.text{padding-bottom:26px}section.text+section:not(.text){padding-top:18px}.outs figure:only-child{grid-column:1/-1}
+@keyframes pop{0%{transform:scale(.2)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+@media (max-width:760px){.hero,.stage,.row{grid-template-columns:minmax(0,1fr)}.hero{padding-top:8px}.langs{margin-left:0}body{font-size:16px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "포링스 공략: 교배 확률, 희귀 털색, 쌍둥이, 품종 해금 조건표", "description": "포링스 교배 공략. 새끼 생김새가 정해지는 규칙, 희귀 털색 확률을 올리는 법, 쌍둥이 조건, 임신 기간, 20품종 가격과 해금 조건을 정리했어요.", "url": "https://dldlstjq1212-spec.github.io/pawlings/ko/guide/", "inLanguage": "ko", "datePublished": "2026-12-02", "author": {"@type": "Organization", "name": "islee studio"}, "image": "https://dldlstjq1212-spec.github.io/pawlings/img/og-ko.jpg"}</script>
+</head>
+<body>
+<div class="wrap"><header class="top"><a href="/pawlings/ko/"><img src="/pawlings/img/logo.webp" alt="포링스: 강아지 고양이 가족" width="640" height="213"></a>
+<nav class="nav"><a href="/pawlings/ko/">게임 소개</a><a href="/pawlings/ko/mix/">믹스 시뮬레이터</a><a href="/pawlings/ko/guide/" aria-current=page>교배 공략</a></nav><div class="langs"><a href="/pawlings/guide/" hreflang="en" lang="en">English</a><a href="/pawlings/ja/guide/" hreflang="ja" lang="ja">日本語</a><a href="/pawlings/zh-TW/guide/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></div></header></div>
+<main><div class="wrap"><h1>교배 공략</h1><p class="small">1.0.1 버전 기준이에요. 업데이트로 바뀔 수 있어요.</p><section class=text><h2>새끼의 생김새는 이렇게 정해져요</h2><p>한쪽 부모의 생김새와 무늬, 다른 쪽 부모의 털색을 물려받아요. 어느 쪽에서 무엇을 받을지는 반반이에요. 같은 품종끼리는 항상 순종이 태어나요. 게임의 짝 미리보기에서 두 가지 결과를 먼저 보고 정할 수 있어요.</p></section><section class=text><h2>희귀 털색 확률 올리는 법</h2><p>어떤 출산이든 5% 확률로 금빛·은빛·장밋빛 희귀 털색이 나와요. 부모가 희귀 털색이면 한 마리마다 15%가 더해져서, 둘 다 희귀면 35%가 돼요. 희귀 펫은 코인도 30% 더 벌어요. 희귀 펫이 나오면 짝을 아껴 두세요.</p></section><section class=text><h2>쌍둥이가 나오는 조건</h2><p>새끼가 태어날 때 빈 칸이 둘 이상이면 10% 확률로 쌍둥이가 나와요. 칸이 하나뿐이라면 출산 전에 칸을 늘려 두세요.</p></section><section class=text><h2>임신과 성장에 걸리는 시간</h2><p>처음 안내를 마친 뒤 첫 두 번의 임신은 길어도 24시간이에요. 그다음부터 기본 품종은 4일 걸려요. 품종 능력치가 높을수록 빨라서, 200% 품종은 절반이면 돼요. 기본 품종 새끼는 10일이면 다 자라요.</p></section><section class=text><h2>번식은 평생 한 번이에요</h2><p>펫마다 부모가 되는 건 한 번뿐이라 누구와 짝지을지 잘 정해야 해요. 새끼는 절반 확률로 부모의 재능을 물려받아요. 재능은 코인, 선물, 애교 세 가지예요.</p></section>
+<section><h2>20품종 가격과 해금 조건</h2><div class="tbl"><table><thead><tr><th>품종</th><th>가격 (코인)</th><th>능력치</th><th>해금 조건</th></tr></thead><tbody><tr><td><img src="/pawlings/img/pets/shiba.webp" alt="" width="46" height="34" loading="lazy">시바견</td><td>1,150</td><td>100%</td><td>처음부터</td></tr><tr><td><img src="/pawlings/img/pets/golden.webp" alt="" width="46" height="34" loading="lazy">골든 리트리버</td><td>4,000</td><td>150%</td><td>처음부터</td></tr><tr><td><img src="/pawlings/img/pets/poodle.webp" alt="" width="46" height="34" loading="lazy">푸들</td><td>1,150</td><td>100%</td><td>처음부터</td></tr><tr><td><img src="/pawlings/img/pets/beagle.webp" alt="" width="46" height="34" loading="lazy">비글</td><td>4,000</td><td>150%</td><td>처음부터</td></tr><tr><td><img src="/pawlings/img/pets/dachshund.webp" alt="" width="46" height="34" loading="lazy">닥스훈트</td><td>8,000</td><td>200%</td><td>접속 2일째에 열려요</td></tr><tr><td><img src="/pawlings/img/pets/dalmatian.webp" alt="" width="46" height="34" loading="lazy">달마시안</td><td>8,000</td><td>200%</td><td>새끼가 1마리 태어나면 열려요</td></tr><tr><td><img src="/pawlings/img/pets/bulldog.webp" alt="" width="46" height="34" loading="lazy">불독</td><td>13,000</td><td>250%</td><td>접속 4일째에 열려요</td></tr><tr><td><img src="/pawlings/img/pets/german_shepherd.webp" alt="" width="46" height="34" loading="lazy">저먼 셰퍼드</td><td>20,000</td><td>300%</td><td>펫이 6마리가 되면 열려요</td></tr><tr><td><img src="/pawlings/img/pets/italian_greyhound.webp" alt="" width="46" height="34" loading="lazy">이탈리안 그레이하운드</td><td>13,000</td><td>250%</td><td>새끼가 3마리 태어나면 열려요</td></tr><tr><td><img src="/pawlings/img/pets/sheepdog.webp" alt="" width="46" height="34" loading="lazy">올드 잉글리시 쉽독</td><td>20,000</td><td>300%</td><td>접속 7일째에 열려요</td></tr><tr><td><img src="/pawlings/img/pets/siamese.webp" alt="" width="46" height="34" loading="lazy">샴고양이</td><td>1,150</td><td>100%</td><td>처음부터</td></tr><tr><td><img src="/pawlings/img/pets/russian_blue.webp" alt="" width="46" height="34" loading="lazy">러시안블루</td><td>1,150</td><td>100%</td><td>처음부터</td></tr><tr><td><img src="/pawlings/img/pets/british_shorthair.webp" alt="" width="46" height="34" loading="lazy">브리티시 숏헤어</td><td>4,000</td><td>150%</td><td>처음부터</td></tr><tr><td><img src="/pawlings/img/pets/munchkin.webp" alt="" width="46" height="34" loading="lazy">먼치킨</td><td>4,000</td><td>150%</td><td>처음부터</td></tr><tr><td><img src="/pawlings/img/pets/turkish_angora.webp" alt="" width="46" height="34" loading="lazy">터키시 앙고라</td><td>8,000</td><td>200%</td><td>접속 2일째에 열려요</td></tr><tr><td><img src="/pawlings/img/pets/bengal.webp" alt="" width="46" height="34" loading="lazy">벵갈</td><td>8,000</td><td>200%</td><td>새끼가 1마리 태어나면 열려요</td></tr><tr><td><img src="/pawlings/img/pets/bombay.webp" alt="" width="46" height="34" loading="lazy">봄베이</td><td>13,000</td><td>250%</td><td>접속 4일째에 열려요</td></tr><tr><td><img src="/pawlings/img/pets/maine_coon.webp" alt="" width="46" height="34" loading="lazy">메인쿤</td><td>20,000</td><td>300%</td><td>펫이 6마리가 되면 열려요</td></tr><tr><td><img src="/pawlings/img/pets/sphynx.webp" alt="" width="46" height="34" loading="lazy">스핑크스</td><td>13,000</td><td>250%</td><td>새끼가 3마리 태어나면 열려요</td></tr><tr><td><img src="/pawlings/img/pets/japanese_bobtail.webp" alt="" width="46" height="34" loading="lazy">재패니즈 밥테일</td><td>20,000</td><td>300%</td><td>접속 7일째에 열려요</td></tr></tbody></table></div></section></div>
+<div class="band"><div class="wrap"><div><h2>둘이 만나면 어떤 새끼가 나올까요?</h2><p>품종 둘을 고르면 태어날 수 있는 새끼를 게임과 같은 규칙으로 보여 드려요.</p></div><div class="acts"><a class="btn" href="/pawlings/ko/mix/">믹스 시뮬레이터 열기</a><a class="btn alt" href="https://play.google.com/store/apps/details?id=com.isleestudio.pawlings&amp;hl=ko&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dguide%26utm_campaign%3Dsite-ko">Google Play에서 받기</a></div></div></div></main>
+<footer><div class="wrap"><p>© islee studio · 포링스: 강아지 고양이 가족</p><a href="mailto:islee.studio@gmail.com">문의</a><a href="/privacy.html">개인정보처리방침</a></div></footer>
+</body>
+</html>

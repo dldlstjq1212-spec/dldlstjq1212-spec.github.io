@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dog &amp; cat mix simulator: pick two breeds, meet the baby</title>
+<meta name="description" content="Dalmatian + Shiba = ? Pick two dog breeds or two cat breeds and see what their mixed baby could look like, with rare coats and twins.">
+<link rel="canonical" href="https://dldlstjq1212-spec.github.io/pawlings/mix/">
+<link rel="alternate" hreflang="en" href="https://dldlstjq1212-spec.github.io/pawlings/mix/"><link rel="alternate" hreflang="ko" href="https://dldlstjq1212-spec.github.io/pawlings/ko/mix/"><link rel="alternate" hreflang="ja" href="https://dldlstjq1212-spec.github.io/pawlings/ja/mix/"><link rel="alternate" hreflang="zh-TW" href="https://dldlstjq1212-spec.github.io/pawlings/zh-TW/mix/"><link rel="alternate" hreflang="x-default" href="https://dldlstjq1212-spec.github.io/pawlings/mix/">
+<meta property="og:type" content="website"><meta property="og:title" content="Dog &amp; cat mix simulator: pick two breeds, meet the baby"><meta property="og:description" content="Dalmatian + Shiba = ? Pick two dog breeds or two cat breeds and see what their mixed baby could look like, with rare coats and twins.">
+<meta property="og:url" content="https://dldlstjq1212-spec.github.io/pawlings/mix/"><meta property="og:image" content="https://dldlstjq1212-spec.github.io/pawlings/img/og-en.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/pawlings/img/icon.png"><meta name="theme-color" content="#fff4df">
+<style>
+:root{--bg:#fff4df;--panel:#fffdf6;--line:#5c341c;--ink:#4a2c17;--soft:#8a6a50;--orange:#f07f2d;--green:#7ea64a;--green-d:#5f8534;--pink:#ffe1ea;--blue:#dff0fb}
+@font-face{font-family:Head;src:url(/pawlings/font/en.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 system-ui,-apple-system,"Segoe UI","Malgun Gothic","Hiragino Sans","Yu Gothic","PingFang TC","Microsoft JhengHei",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+:lang(ja) body,:lang(zh-TW) body{word-break:normal}
+h1,h2,h3,.btn,.nav,.tab,.role{font-family:Head,system-ui,sans-serif;font-weight:400;line-height:1.3;text-wrap:balance}
+h1{font-size:clamp(30px,6vw,50px);margin:.2em 0 .4em}h2{font-size:clamp(24px,4vw,32px);margin:0 0 .5em}h3{font-size:21px;margin:0 0 .3em}
+p{margin:0 0 1em}a{color:#a5480a}img{max-width:100%;height:auto}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.top{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;padding:14px 0}
+.top img{width:132px;display:block}.nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:17px}
+.nav a{color:var(--ink);text-decoration:none;padding:6px 0;border-bottom:3px solid transparent}.nav a[aria-current]{border-color:var(--orange)}
+.langs{margin-left:auto;font-size:14px;display:flex;gap:12px;flex-wrap:wrap}.langs a{color:var(--soft)}
+.btn{display:inline-block;background:var(--green);color:#fff;border:3px solid var(--line);border-radius:999px;padding:13px 30px;font-size:20px;text-decoration:none;cursor:pointer;box-shadow:0 4px 0 var(--line);text-shadow:0 1px 0 var(--green-d)}
+.btn:hover{background:#89b253}.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--line)}
+.btn.alt{background:var(--panel);color:var(--ink);text-shadow:none;font-size:17px;padding:10px 22px}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.small{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:center;padding:26px 0 54px}
+.hero p.lead{font-size:19px;max-width:34em}
+.family{display:flex;align-items:flex-end;justify-content:center;background:var(--panel);border:3px solid var(--line);border-radius:28px;padding:34px 14px 18px}
+.family img{width:36%;min-width:0}.family img.baby{width:22%;margin:0 -2%}
+section{padding:0 0 58px}
+.rows{display:grid;gap:26px}.row{display:grid;grid-template-columns:minmax(200px,1fr) 2fr;gap:8px 34px;padding-top:24px;border-top:2px dashed #dcbf98}
+.row p{max-width:38em;margin:0}
+.shots{display:flex;gap:14px;overflow-x:auto;width:max-content;max-width:100%;margin:0 auto;scrollbar-width:thin;scrollbar-color:#dcbf98 transparent;padding:4px 20px 16px;scroll-snap-type:x proximity}.shots img{width:210px;flex:none;border-radius:16px;scroll-snap-align:start}
+.band{background:#ffe9c4;border-block:3px solid var(--line);padding:40px 0;margin-bottom:58px}
+.band .wrap{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;justify-content:space-between}.band p{margin:0;max-width:34em}
+details{border-top:2px dashed #dcbf98;padding:14px 0}details:last-of-type{border-bottom:2px dashed #dcbf98}summary{cursor:pointer;font-weight:700}details p{margin:.5em 0 0;max-width:42em}
+footer{border-top:3px solid var(--line);padding:26px 0 40px;font-size:14px;color:var(--soft)}footer a{color:var(--soft);margin-right:18px}
+.tabs{display:flex;gap:10px;margin-bottom:14px}.tab{font-size:18px;border:3px solid var(--line);background:var(--panel);color:var(--ink);border-radius:14px;padding:8px 24px;cursor:pointer}.tab[aria-pressed=true]{background:var(--orange);color:#fff}
+.role{font-size:18px;margin:10px 0 6px}
+.picks{display:flex;gap:8px;overflow-x:auto;padding:4px 4px 12px;scrollbar-width:thin;scrollbar-color:#dcbf98 transparent}
+.pick{flex:1 0 91px;max-width:120px;border:3px solid #e4cda9;background:var(--panel);border-radius:16px;padding:8px 6px;cursor:pointer;font:inherit;font-size:13px;line-height:1.3;color:var(--ink)}
+.pick img{height:62px;width:76px;object-fit:contain;display:block;margin:0 auto 4px}.pick[aria-pressed=true]{border-color:var(--orange);background:#fff0da}
+.stage{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:18px}
+.box{background:var(--panel);border:3px solid var(--line);border-radius:24px;padding:20px;text-align:center;min-width:0}
+.box h2{font-size:21px}.outs{display:grid;grid-template-columns:1fr 1fr;gap:12px}.outs figure,.born figure{margin:0;min-width:0}.outs canvas,.born canvas{max-width:100%;height:130px;object-fit:contain}
+figcaption{font-size:14px;line-height:1.45}.pct{color:var(--orange);font-weight:800;font-size:18px}
+.born{min-height:188px;display:flex;align-items:center;justify-content:center;gap:10px}.born canvas{height:150px}.born figure{animation:pop .45s cubic-bezier(.3,1.6,.6,1)}.born>img{width:36%;max-height:150px;object-fit:contain}.born>b{font-size:34px;color:#e8607f}
+.say{font-family:Head,system-ui;font-size:21px;min-height:1.5em;margin:6px 0 12px;color:#a5480a}
+.acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.combos{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}.combos a{display:block;text-align:center;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.4}
+.combos img{height:120px;object-fit:contain;display:block;margin:0 auto 8px}.combos a:hover{text-decoration:underline}
+.tbl{overflow-x:auto;border:3px solid var(--line);border-radius:18px;background:var(--panel)}table{border-collapse:collapse;width:100%;min-width:560px;font-variant-numeric:tabular-nums}
+th,td{padding:9px 14px;text-align:left;border-bottom:1px solid #eedfc6}th{background:#ffe9c4;font-size:15px}td:nth-child(2),td:nth-child(3),th:nth-child(2),th:nth-child(3){text-align:right}tr:last-child td{border:0}
+td img{height:34px;width:46px;object-fit:contain;vertical-align:middle;margin-right:8px}
+.text{max-width:44em}section.text{padding-bottom:26px}section.text+section:not(.text){padding-top:18px}.outs figure:only-child{grid-column:1/-1}
+@keyframes pop{0%{transform:scale(.2)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+@media (max-width:760px){.hero,.stage,.row{grid-template-columns:minmax(0,1fr)}.hero{padding-top:8px}.langs{margin-left:0}body{font-size:16px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Dog & cat mix simulator: pick two breeds, meet the baby", "description": "Dalmatian + Shiba = ? Pick two dog breeds or two cat breeds and see what their mixed baby could look like, with rare coats and twins.", "url": "https://dldlstjq1212-spec.github.io/pawlings/mix/", "applicationCategory": "EntertainmentApplication", "operatingSystem": "Any", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+</head>
+<body>
+<div class="wrap"><header class="top"><a href="/pawlings/"><img src="/pawlings/img/logo.webp" alt="Pawlings: Dog &amp; Cat Family" width="640" height="213"></a>
+<nav class="nav"><a href="/pawlings/">About</a><a href="/pawlings/mix/" aria-current=page>Mix Simulator</a><a href="/pawlings/guide/">Breeding Guide</a></nav><div class="langs"><a href="/pawlings/ko/mix/" hreflang="ko" lang="ko">한국어</a><a href="/pawlings/ja/mix/" hreflang="ja" lang="ja">日本語</a><a href="/pawlings/zh-TW/mix/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></div></header></div>
+<main><div class="wrap"><h1>Two breeds, one baby. Who will it look like?</h1><p class="text">Choose mom and dad, then press the button. The babies use the same art, rules and odds as the game Pawlings.</p>
+<section id="tool"><div class="tabs"><button type="button" class="tab" data-kind="dog">Dogs</button><button type="button" class="tab" data-kind="cat">Cats</button></div>
+<div class="role">Mom</div><div class="picks" id="mom"></div><div class="role">Dad</div><div class="picks" id="dad"></div>
+<div class="stage"><div class="box"><h2>Babies they could have</h2><div class="outs" id="outs"></div></div>
+<div class="box"><div class="born" id="born"></div><div class="say" id="say" aria-live="polite"></div><div class="acts"><button type="button" class="btn" id="roll">Meet the baby</button><button type="button" class="btn alt" id="share">Share this pair</button></div></div></div></section>
+<section><h2>Pairs worth trying</h2><div class="combos"><a href="/pawlings/mix/?a=dalmatian&amp;b=shiba" data-a="dalmatian" data-b="shiba" rel="nofollow"><img src="/pawlings/img/mix-dalmatian-shiba.webp" alt="Illustrated Dalmatian puppy or kitten with Shiba Inu coloring from the game Pawlings" width="300" height="260" loading="lazy">Dalmatian + Shiba Inu</a><a href="/pawlings/mix/?a=poodle&amp;b=golden" data-a="poodle" data-b="golden" rel="nofollow"><img src="/pawlings/img/mix-poodle-golden.webp" alt="Illustrated Poodle puppy or kitten with Golden Retriever coloring from the game Pawlings" width="300" height="260" loading="lazy">Poodle + Golden Retriever</a><a href="/pawlings/mix/?a=golden&amp;b=italian_greyhound" data-a="golden" data-b="italian_greyhound" rel="nofollow"><img src="/pawlings/img/mix-golden-italian_greyhound.webp" alt="Illustrated Golden Retriever puppy or kitten with Italian Greyhound coloring from the game Pawlings" width="300" height="260" loading="lazy">Golden Retriever + Italian Greyhound</a><a href="/pawlings/mix/?a=beagle&amp;b=dachshund" data-a="beagle" data-b="dachshund" rel="nofollow"><img src="/pawlings/img/mix-beagle-dachshund.webp" alt="Illustrated Beagle puppy or kitten with Dachshund coloring from the game Pawlings" width="300" height="260" loading="lazy">Beagle + Dachshund</a><a href="/pawlings/mix/?a=munchkin&amp;b=british_shorthair" data-a="munchkin" data-b="british_shorthair" rel="nofollow"><img src="/pawlings/img/mix-munchkin-british_shorthair.webp" alt="Illustrated Munchkin puppy or kitten with British Shorthair coloring from the game Pawlings" width="300" height="260" loading="lazy">Munchkin + British Shorthair</a><a href="/pawlings/mix/?a=siamese&amp;b=bengal" data-a="siamese" data-b="bengal" rel="nofollow"><img src="/pawlings/img/mix-siamese-bengal.webp" alt="Illustrated Siamese puppy or kitten with Bengal coloring from the game Pawlings" width="300" height="260" loading="lazy">Siamese + Bengal</a></div></section>
+<section class="text"><h2>Is this what a real mix looks like?</h2><p>No. This follows the game&#x27;s simple rule: shape from one parent, coat color from the other, 50/50. Real coat genetics involve many genes, and littermates can look completely different from each other.</p></section></div>
+<div class="band"><div class="wrap"><div><h2>Start with one puppy. End up with a whole family.</h2><p>Pawlings is a cozy idle game about raising real dog and cat breeds. Pair two of them and their baby takes after mom and dad.</p></div><div><p><a class="btn" href="https://play.google.com/store/apps/details?id=com.isleestudio.pawlings&amp;hl=en&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dmix%26utm_campaign%3Dsite-en">Get it on Google Play</a></p><p class="small">Free for Android. Contains ads and in-app purchases.</p></div></div></div></main>
+<footer><div class="wrap"><p>© islee studio · Pawlings: Dog &amp; Cat Family</p><a href="mailto:islee.studio@gmail.com">Contact</a><a href="/privacy.html">Privacy policy</a></div></footer>
+<script type="application/json" id="data">{"breeds": [{"id": "shiba", "kind": "dog", "coat": "#D9822B", "name": "Shiba Inu"}, {"id": "golden", "kind": "dog", "coat": "#E6B864", "name": "Golden Retriever"}, {"id": "poodle", "kind": "dog", "coat": "#F1E1CC", "name": "Poodle"}, {"id": "beagle", "kind": "dog", "coat": "#C98A4B", "name": "Beagle"}, {"id": "dachshund", "kind": "dog", "coat": "#3A2E2B", "name": "Dachshund"}, {"id": "dalmatian", "kind": "dog", "coat": "#F5EBDD", "name": "Dalmatian"}, {"id": "bulldog", "kind": "dog", "coat": "#5A5250", "name": "Bulldog"}, {"id": "german_shepherd", "kind": "dog", "coat": "#B5793A", "name": "German Shepherd"}, {"id": "italian_greyhound", "kind": "dog", "coat": "#A89F9E", "name": "Italian Greyhound"}, {"id": "sheepdog", "kind": "dog", "coat": "#9EA3AE", "name": "Old English Sheepdog"}, {"id": "siamese", "kind": "cat", "coat": "#F2DEC0", "name": "Siamese"}, {"id": "russian_blue", "kind": "cat", "coat": "#7D7F8C", "name": "Russian Blue"}, {"id": "british_shorthair", "kind": "cat", "coat": "#E08A3A", "name": "British Shorthair"}, {"id": "munchkin", "kind": "cat", "coat": "#9A979B", "name": "Munchkin"}, {"id": "turkish_angora", "kind": "cat", "coat": "#F4F1EC", "name": "Turkish Angora"}, {"id": "bengal", "kind": "cat", "coat": "#D49A4A", "name": "Bengal"}, {"id": "bombay", "kind": "cat", "coat": "#2E2A2A", "name": "Bombay"}, {"id": "maine_coon", "kind": "cat", "coat": "#A0704A", "name": "Maine Coon"}, {"id": "sphynx", "kind": "cat", "coat": "#D9B3AA", "name": "Sphynx"}, {"id": "japanese_bobtail", "kind": "cat", "coat": "#C48A55", "name": "Japanese Bobtail"}], "rare": {"gold": "#FFCB3D", "silver": "#AFC6EE", "rose": "#FF8FB8"}, "rarePct": 5, "twinPct": 10, "t": {"looks": "Looks like a {a}, with {b} coloring", "pure": "A purebred {a}", "rare": "Rare! A {c} {a}", "twins": "Twins!", "rare_names": {"gold": "Golden", "silver": "Silver", "rose": "Rose"}, "roll": "Meet the baby", "roll_again": "Try again", "share": "Share this pair", "copied": "Link copied"}}</script>
+<script>
+(function(){
+var D=JSON.parse(document.getElementById('data').textContent),T=D.t,kind='dog',sel={mom:null,dad:null},cache={};
+function $(s){return document.querySelector(s)}
+function fmt(s,o){return s.replace(/\{(\w)\}/g,function(_,k){return o[k]})}
+function by(id){return D.breeds.filter(function(b){return b.id===id})[0]}
+function load(src){return cache[src]||(cache[src]=new Promise(function(ok,no){var i=new Image();i.onload=function(){ok(i)};i.onerror=no;i.src=src}))}
+function rgb(h){return [1,3,5].map(function(i){return parseInt(h.substr(i,2),16)/255})}
+function smooth(a,b,x){x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)}
+// 게임과 같은 색칠: 믹스는 털색을 35% 곱하고, 희귀는 밝기를 두고 그 색으로 다시 칠한다
+function paint(art,coat,rare){
+  return load('/pawlings/img/pets/'+art+'_baby.webp').then(function(im){
+    var c=document.createElement('canvas');c.width=im.width;c.height=im.height;var g=c.getContext('2d');g.drawImage(im,0,0);
+    var own=by(art).coat;if(!rare&&coat===own)return c;
+    var d=g.getImageData(0,0,c.width,c.height),p=d.data,i,k;
+    if(rare){
+      var r=rgb(D.rare[rare]).map(function(v){return 1+(v-1)*.62});
+      for(i=0;i<p.length;i+=4){if(!p[i+3])continue;var l=(.299*p[i]+.587*p[i+1]+.114*p[i+2])/255,w=smooth(.78,1,l)*.55;
+        for(k=0;k<3;k++){var m=Math.min(1,r[k]*l*1.5);m=m+(1-m)*w;p[i+k]=255*(p[i+k]/255*.2+m*.8)}}
+    }else{
+      var t=rgb(coat),v=Math.max(t[0],t[1],t[2]);if(v<.6)t=t.map(function(x){return x*.6/Math.max(v,.00001)});
+      t=t.map(function(x){return 1+(x-1)*.35});
+      for(i=0;i<p.length;i+=4)for(k=0;k<3;k++)p[i+k]*=t[k];
+    }
+    g.putImageData(d,0,0);return c;
+  });
+}
+function outcomes(){
+  var a=by(sel.mom),b=by(sel.dad);
+  if(a.id===b.id)return [{art:a.id,coat:a.coat,pct:100,text:fmt(T.pure,{a:a.name})}];
+  return [{art:a.id,coat:b.coat,pct:50,text:fmt(T.looks,{a:a.name,b:b.name})},{art:b.id,coat:a.coat,pct:50,text:fmt(T.looks,{a:b.name,b:a.name})}];
+}
+function fig(o,rare,withPct){
+  var f=document.createElement('figure'),cap=document.createElement('figcaption');cap.textContent=o.text;
+  if(withPct){var s=document.createElement('div');s.className='pct';s.textContent=o.pct+'%';cap.appendChild(s)}
+  f.appendChild(cap);paint(o.art,o.coat,rare).then(function(c){c.setAttribute('role','img');c.setAttribute('aria-label',o.text);f.insertBefore(c,cap)});return f;
+}
+function show(push){
+  ['mom','dad'].forEach(function(r){document.querySelectorAll('#'+r+' .pick').forEach(function(e){e.setAttribute('aria-pressed',e.dataset.id===sel[r])})});
+  var o=$('#outs');o.innerHTML='';outcomes().forEach(function(x){o.appendChild(fig(x,null,true))});
+  var w=$('#born');w.innerHTML='';[sel.mom,0,sel.dad].forEach(function(id){var n;if(id){n=document.createElement('img');n.src='/pawlings/img/pets/'+id+'.webp';n.alt=by(id).name}else{n=document.createElement('b');n.textContent='♥'}w.appendChild(n)});$('#say').textContent=by(sel.mom).name+' + '+by(sel.dad).name+' = ?';$('#roll').textContent=T.roll;
+  if(push)history.replaceState(null,'',location.pathname+'?a='+sel.mom+'&b='+sel.dad);
+}
+function picks(){
+  document.querySelectorAll('.tab').forEach(function(e){e.setAttribute('aria-pressed',e.dataset.kind===kind)});
+  ['mom','dad'].forEach(function(r){var w=$('#'+r);w.innerHTML='';D.breeds.filter(function(b){return b.kind===kind}).forEach(function(b){
+    var e=document.createElement('button');e.type='button';e.className='pick';e.dataset.id=b.id;
+    var i=document.createElement('img');i.src='/pawlings/img/pets/'+b.id+'.webp';i.alt='';i.loading='lazy';e.appendChild(i);e.appendChild(document.createTextNode(b.name));
+    e.onclick=function(){sel[r]=b.id;show(true)};w.appendChild(e)})});
+}
+function choose(a,b,push){kind=by(a).kind;sel.mom=a;sel.dad=b;picks();show(push);
+  ['mom','dad'].forEach(function(r){var e=$('#'+r+' .pick[aria-pressed=true]');if(e)$('#'+r).scrollLeft=e.offsetLeft-$('#'+r).offsetLeft-60})}
+function one(){
+  var o=outcomes(),x=o[Math.floor(Math.random()*o.length)],rare=null;
+  if(Math.random()*100<D.rarePct){var k=Object.keys(D.rare);rare=k[Math.floor(Math.random()*k.length)];
+    x={art:x.art,coat:x.coat,text:fmt(T.rare,{c:T.rare_names[rare],a:by(x.art).name})}}
+  return {x:x,rare:rare};
+}
+$('#roll').onclick=function(){
+  var n=Math.random()*100<D.twinPct?2:1,w=$('#born'),r=null;w.innerHTML='';
+  for(var i=0;i<n;i++){var q=one();if(q.rare)r=q.x.text;w.appendChild(fig(q.x,q.rare,false))}
+  $('#say').textContent=(n===2?T.twins+' ':'')+(r||'');$('#roll').textContent=T.roll_again;
+};
+$('#share').onclick=function(){
+  var u=location.origin+location.pathname+'?a='+sel.mom+'&b='+sel.dad,t=by(sel.mom).name+' + '+by(sel.dad).name+' = ?';
+  if(navigator.share)navigator.share({title:t,text:t,url:u}).catch(function(){});
+  else navigator.clipboard.writeText(u).then(function(){$('#share').textContent=T.copied;setTimeout(function(){$('#share').textContent=T.share},1800)});
+};
+document.querySelectorAll('.tab').forEach(function(e){e.onclick=function(){var l=D.breeds.filter(function(b){return b.kind===e.dataset.kind});choose(l[0].id,l[1].id,true)}});
+document.querySelectorAll('.combos a').forEach(function(e){e.onclick=function(ev){ev.preventDefault();choose(e.dataset.a,e.dataset.b,true);$('#tool').scrollIntoView({behavior:'smooth'})}});
+var q=new URLSearchParams(location.search),a=by(q.get('a')),b=by(q.get('b'));
+if(a&&b&&a.kind===b.kind)choose(a.id,b.id,false);else choose('dalmatian','shiba',false);
+})();
+</script>
+</body>
+</html>
