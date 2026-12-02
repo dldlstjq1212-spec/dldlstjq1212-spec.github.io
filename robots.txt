@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 Sitemap: https://dldlstjq1212-spec.github.io/pawlings/sitemap.xml
 Sitemap: https://dldlstjq1212-spec.github.io/tidyhaven/sitemap.xml
+Sitemap: https://dldlstjq1212-spec.github.io/gravoku/sitemap.xml
