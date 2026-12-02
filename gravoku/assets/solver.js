@@ -144,6 +144,7 @@
       best.steps.forEach(function (s, i) { h += stepBoard(s, picked[s.piece], i + 1); });
       h += '</div><button type="button" class="btn s-apply">' + T.apply + '</button> <button type="button" class="btn quiet s-share">' + T.share + '</button>';
     }
+    h += '<p class="s-app">' + T.app + ' <a href="' + T.appUrl.replace(/&/g, '&amp;') + '">' + T.appName + '</a></p>';
     out.innerHTML = h;
     var sh = out.querySelector('.s-share');
     if (sh) sh.addEventListener('click', function () { share(sh); });
