@@ -1,0 +1,50 @@
+# Pawlings: Dog & Cat Family
+
+> Pawlings is a cozy idle game where you raise real dog and cat breeds, pair them up, and meet babies that take after both parents. Free on Google Play for Android, with ads and optional purchases.
+
+You begin with one Shiba Inu in a gift box. Feed her, give her a bath, find her a partner, and the first baby arrives within minutes. From there the family grows to 20 dog and cat breeds and the mixes between them.
+
+A baby takes its shape from one parent and its coat color from the other, so a Dalmatian and a Shiba can have a ginger puppy with spots. There is a 5% chance of a rare gold, silver or rose coat, and a 10% chance of twins when there's room at home.
+
+Care is hands-on when you want it to be: feeding piece by piece, scrubbing with a sponge, throwing a ball, walking under cherry blossoms. When you're busy, one tap takes care of everyone, and the pets earn coins while the game is closed.
+
+## The game
+
+- [About the game](https://dldlstjq1212-spec.github.io/pawlings/): Raise 20 real dog and cat breeds, pair them up and meet babies that take after both parents. Pawlings is a cozy idle breeding game for Android.
+- [Breeding guide](https://dldlstjq1212-spec.github.io/pawlings/guide/): How breeding works in Pawlings: inheritance odds, how to raise your rare coat chance, how twins happen, pregnancy times, and the full breed unlock list.
+- [Google Play](https://play.google.com/store/apps/details?id=com.isleestudio.pawlings): install page
+- [Press kit](https://dldlstjq1212-spec.github.io/pawlings/press/): Press kit for Pawlings: Dog & Cat Family, an idle pet breeding game for Android. Fact sheet, descriptions, screenshots, logo, trailer and contact.
+
+## Free in the browser, no account
+
+- [Cat coat color calculator](https://dldlstjq1212-spec.github.io/pawlings/cat-colors/): Free cat genetics calculator. Pick the mom's and dad's coat and see every kitten color they can have, with pictures and percentages for girls and boys. Calico, tortoiseshell, orange, tuxedo, gray, tabby and Siamese points.
+- [Dog coat color calculator](https://dldlstjq1212-spec.github.io/pawlings/dog-colors/): Free dog color genetics calculator. Pick the mom's and dad's coat and see every puppy color they can have, with pictures and percentages. Black, chocolate and yellow Labs, blue, lilac, fawn, brindle, black and tan, merle.
+- [Cat color chart](https://dldlstjq1212-spec.github.io/pawlings/cat-color-chart/): Find the name of your cat's coat. An illustrated chart of 32 cat colors and patterns, from tuxedo, calico and tortoiseshell to the four tabby patterns and Siamese points. Free to download and print.
+- [Breed mixer](https://dldlstjq1212-spec.github.io/pawlings/mix/): Free dog breed mixer and cat breed mixer with pictures. Dalmatian + Shiba = ? Pick two breeds and see what their puppy or kitten could look like, with rare coats and twins.
+- [Pet name generator](https://dldlstjq1212-spec.github.io/pawlings/names/): Pick a dog or cat and its coat color, and get name ideas in one tap. Plus the full list: names for white, golden, brown, black, gray and spotted puppies and kittens.
+- [Today's baby, a daily breeding puzzle](https://dldlstjq1212-spec.github.io/pawlings/play/): A free breeding game you can play in your browser. Breed dogs or cats to match today's baby in as few births as you can, or fill a codex of 200 looks. No sign-up.
+- [Dog and cat wallpapers](https://dldlstjq1212-spec.github.io/pawlings/wallpaper/): Free cartoon dog and cat wallpapers for phone and desktop. Shiba Inu, Dachshund, Poodle, Golden Retriever, Dalmatian, black cat, Munchkin and more. No sign-up.
+
+The coat color calculators follow published genetics (UC Davis Veterinary Genetics Laboratory and the sources listed on each page). The breed mixer and the game use a simplified rule: shape from one parent, coat color from the other.
+
+## Facts
+
+- Game: Pawlings: Dog & Cat Family
+- Developer: hro_studio, South Korea
+- Released: November 30, 2026
+- Platform: Android (Google Play)
+- Genre: Idle pet breeding, cozy simulation
+- Price: Free, with ads and in-app purchases
+- Trailer: https://www.youtube.com/watch?v=8iyqsy52TxU
+- Contact: islee.studio@gmail.com
+
+## Other languages
+
+- [한국어](https://dldlstjq1212-spec.github.io/pawlings/ko/): 포링스 - 강아지 고양이 교배 게임, 펫 키우기 (안드로이드 무료)
+- [日本語](https://dldlstjq1212-spec.github.io/pawlings/ja/): Pawlings：犬と猫の配合・育成ゲーム（Android無料アプリ）
+- [繁體中文](https://dldlstjq1212-spec.github.io/pawlings/zh-TW/): Pawlings：養狗養貓的繁殖養成遊戲（Android 免費）
+- [Español](https://dldlstjq1212-spec.github.io/pawlings/es/cat-colors/): Calculadora de colores de gatos con dibujos: ¿de qué color serán los gatitos?
+- [Português (Brasil)](https://dldlstjq1212-spec.github.io/pawlings/pt-BR/cat-colors/): Calculadora de cores de gatos com desenhos: de que cor serão os filhotes?
+- [Deutsch](https://dldlstjq1212-spec.github.io/pawlings/de/cat-colors/): Katzen-Farbrechner mit Bildern: Welche Farbe haben die Kitten?
+- [Français](https://dldlstjq1212-spec.github.io/pawlings/fr/cat-colors/): Calculateur de couleur de chaton en images : de quelle couleur seront les petits ?
+- [Bahasa Indonesia](https://dldlstjq1212-spec.github.io/pawlings/id/cat-colors/): Kalkulator warna kucing bergambar: anak kucingnya akan berwarna apa?
