@@ -1,0 +1,56 @@
+# Tidy Haven: Cozy Nonogram
+
+> Tidy Haven is a cozy nonogram game where every couple of number puzzles you solve brings one more piece of furniture to an animal friend's room. Free on Google Play for Android, with ads and optional purchases.
+
+It starts with an empty room and a cat who waves at you. Each nonogram hides a small picture. Solve two, and another piece of furniture drops into place, until the room is done and the next friend moves in.
+
+There are 294 puzzles across ten animal rooms and seven town shops, from 4×4 up to 15×16. Each one has a single answer. The last puzzle of every room turns into a keepsake, with a short story told by whoever lives there.
+
+Players can also draw their own pixel picture. The game checks that it has one answer and turns it into a puzzle to send to a friend as a code. A new picture appears every day, and ten Christmas puzzles are open until December 31, 2026.
+
+Every puzzle on this site is checked by a solver: it has exactly one answer, and logic alone gets you there.
+
+## The game
+
+- [About the game](https://dldlstjq1212-spec.github.io/tidyhaven/): Solve nonogram picture puzzles and furnish cozy rooms for a cat, a capybara and eight more animal friends. Free on Android. Try today's puzzle in your browser.
+- [Google Play](https://play.google.com/store/apps/details?id=com.isleestudio.tidyhaven): install page
+- [Press kit](https://dldlstjq1212-spec.github.io/tidyhaven/press/): Press kit for Tidy Haven, a cozy nonogram game for Android. Fact sheet, descriptions, screenshots, key art, icon, trailer and contact.
+
+## Free in the browser, no account
+
+- [Daily nonogram](https://dldlstjq1212-spec.github.io/tidyhaven/daily-nonogram/): Play a free daily nonogram in your browser. A new 12×12 picture every day, the same one for everyone, plus the last two weeks. No sign-up, no guessing, works on phones.
+- [Free nonograms to play online](https://dldlstjq1212-spec.github.io/tidyhaven/play/): Play 24 free nonograms in your browser, from a 5×5 warm-up to 15×15 pictures. No sign-up, no download, works on phones. Every puzzle has one answer and needs no guessing.
+- [Nonogram maker](https://dldlstjq1212-spec.github.io/tidyhaven/nonogram-maker/): Make your own nonogram online for free. Draw a picture or start from a photo, let the maker check that it has one answer, then print it or send friends a link they can play.
+- [Nonogram solver that explains each step](https://dldlstjq1212-spec.github.io/tidyhaven/nonogram-solver/): Stuck on a nonogram? Type in the row and column numbers and get the next step with the reason behind it, or the full answer. Free, up to 25×25, works on phones.
+- [Nonogram advent calendar](https://dldlstjq1212-spec.github.io/tidyhaven/advent-calendar/): A free online advent calendar with a nonogram behind every window. One new picture puzzle a day from December 1 to 24. No sign-up, no ads, for kids and adults.
+- [How to solve nonograms](https://dldlstjq1212-spec.github.io/tidyhaven/how-to-solve-nonograms/): Learn how to solve nonograms (picture cross, griddlers, hanjie) step by step. Six techniques with diagrams: full lines, overlap, edges, small gaps, splitting runs and crossing out.
+
+## Free printable PDFs
+
+- [Printable Christmas nonograms](https://dldlstjq1212-spec.github.io/tidyhaven/printable-christmas-nonograms/): Download 12 free Christmas nonograms as one printable PDF, from an easy 5×5 bell to a 15×20 candle. Answers in color included. A4 and US Letter, no sign-up.
+- [Printable animal nonograms](https://dldlstjq1212-spec.github.io/tidyhaven/printable-animal-nonograms/): Download 12 free animal nonograms as one printable PDF: cat, puppy, penguin, owl, red panda, capybara and more. Beginner to medium, answers in color included.
+- [Printable nonograms by size](https://dldlstjq1212-spec.github.io/tidyhaven/printable-nonograms/): Print 36 free nonograms in three PDFs: easy puzzles for kids and beginners, 10×10, and 15×15. Answers in color included, A4 and US Letter, no sign-up, every puzzle solvable without guessing.
+- [Printable 2027 calendar with a puzzle each month](https://dldlstjq1212-spec.github.io/tidyhaven/printable-calendar/): Download a free cute 2027 calendar to print: one page per month with an animal friend's cozy room and a nonogram puzzle to solve. A4 and US Letter, answers included, no sign-up.
+- [Mini cross stitch and bead patterns](https://dldlstjq1212-spec.github.io/tidyhaven/cross-stitch-bead-patterns/): Free mini cross stitch and fuse bead patterns: Christmas, animals, sweets and flowers, each 15 squares wide or smaller. Color counts and closest DMC numbers, printable PDF, no sign-up.
+
+## Facts
+
+- Game: Tidy Haven: Cozy Nonogram
+- Developer: hro_studio, South Korea
+- Released: December 1, 2026
+- Platform: Android phones and tablets (Google Play)
+- Genre: Nonogram puzzles, room decorating
+- Price: Free, with ads and optional in-app purchases
+- Languages: 60, including English, Korean, Japanese, German, French, Spanish and Chinese
+- Trailer: https://www.youtube.com/watch?v=58IgnLBvgFg
+- Contact: islee.studio@gmail.com
+
+## Other languages
+
+- [한국어](https://dldlstjq1212-spec.github.io/tidyhaven/ko/): Tidy Haven: 네모로직 풀고 방 꾸미는 힐링 퍼즐 게임
+- [日本語](https://dldlstjq1212-spec.github.io/tidyhaven/ja/): Tidy Haven：ノノグラムを解いてお部屋を飾る癒しパズル
+- [Deutsch](https://dldlstjq1212-spec.github.io/tidyhaven/de/): Tidy Haven: gemütliches Nonogramm-Spiel für Android
+- [Français](https://dldlstjq1212-spec.github.io/tidyhaven/fr/): Tidy Haven : jeu de logimages cosy pour Android
+- [Português (Brasil)](https://dldlstjq1212-spec.github.io/tidyhaven/pt-br/): Tidy Haven: jogo de nonogramas aconchegante para Android
+- [繁體中文](https://dldlstjq1212-spec.github.io/tidyhaven/zh-tw/): Tidy Haven：解數織、布置房間的療癒益智遊戲
+- [Español](https://dldlstjq1212-spec.github.io/tidyhaven/es/): Tidy Haven: nonogramas para decorar cuartos acogedores (Android)

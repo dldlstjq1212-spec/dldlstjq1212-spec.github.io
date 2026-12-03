@@ -2,7 +2,7 @@
 :root{
   --cream:#F7EFE4; --paper:#FFFBF4; --clue:#FBE8D2; --line:#EBD3B9; --wood:#B08968; --bold:#B9885F;
   --cocoa:#5C4033; --soft:#6F5647; --sage:#8FB3A2; --sage2:#86AA99; --sage-ink:#2F5143;
-  --leaf:#5FA032; --leaf2:#7CBB45; --leaf-ink:#36621A; --coral:#C9502F; --honey:#F4B73C;
+  --leaf:#5FA032; --leaf2:#7CBB45; --leaf-ink:#36621A; --coral:#C9502F; --link:#B5401F; --press:#8C6544; --honey:#F4B73C;
   --head:'TH Head',system-ui,-apple-system,'Segoe UI',sans-serif;
   --body:system-ui,-apple-system,'Segoe UI','Noto Sans','Noto Sans KR','Noto Sans JP','Noto Sans TC',sans-serif;
 }
@@ -14,7 +14,7 @@ body{margin:0;background:var(--cream);color:var(--cocoa);font:400 17px/1.65 var(
 body:lang(ko){word-break:keep-all}
 h1:lang(ja),h2:lang(ja),h3:lang(ja){word-break:auto-phrase}
 img{max-width:100%;height:auto;display:block}
-a{color:var(--coral);text-underline-offset:.18em}
+a{color:var(--link);text-underline-offset:.18em}
 h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.18;text-wrap:balance;margin:0}
 h1{font-size:clamp(2.1rem,5.6vw,3.5rem);letter-spacing:-.01em}
 h2{font-size:clamp(1.55rem,3.4vw,2.15rem)}
@@ -53,6 +53,10 @@ p{margin:.6em 0 0;max-width:62ch}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .note{font-size:.92rem;color:var(--soft)}
 
+/* 컴퓨터로 온 사람이 휴대폰으로 넘어가는 QR. 손가락 화면에서는 보이지 않고 그림도 받지 않는다 */
+.qr{display:none}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){.qr{display:flex;align-items:center;gap:18px;margin-top:24px;max-width:470px}.qr img{box-sizing:content-box;flex:none;border:2px solid var(--line);border-radius:14px}.qr p{margin:0;font-size:.98rem;line-height:1.5;text-wrap:pretty}}
+
 section{padding:clamp(34px,6vw,64px) 0}
 .hero{padding:clamp(22px,4vw,44px) 0 clamp(30px,5vw,56px)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(16px,4vw,52px);align-items:center}
@@ -77,7 +81,7 @@ section{padding:clamp(34px,6vw,64px) 0}
 .xmas{background:#28513C;color:#FFF6EA;border-block:0}
 .xmas .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) auto;gap:30px;align-items:center}
 .xmas .pix{display:flex;gap:18px;flex-wrap:wrap;justify-content:center}
-.xmas canvas,.xmas img.px{width:118px;height:auto;background:#FFFDF8;border-radius:14px;padding:8px}
+.xmas canvas,.xmas img.px{width:118px;height:auto;object-fit:contain;background:#FFFDF8;border-radius:14px;padding:8px}
 .xmas .note{color:#DCE9DF}
 @media (max-width:760px){.xmas .wrap{grid-template-columns:1fr}.xmas .pix{justify-content:flex-start}.xmas img.px{width:84px}}
 
@@ -126,7 +130,7 @@ section{padding:clamp(34px,6vw,64px) 0}
 .tools{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
 .tools button{font:600 1rem/1.2 var(--head);color:var(--cocoa);background:#fff;border:2px solid var(--line);border-radius:999px;padding:10px 16px;cursor:pointer;min-height:44px}
 .tools button:hover{border-color:var(--wood)}
-.tools button[aria-pressed=true]{background:var(--wood);border-color:#93694A;color:#fff}
+.tools button[aria-pressed=true]{background:var(--press);border-color:#6F4E33;color:#fff}
 .tools .sub{background:none;border-color:transparent;text-decoration:underline;text-underline-offset:.2em;font-family:var(--body);font-weight:500;font-size:.95rem}
 .won{text-align:center;padding:8px 4px 4px}
 .won p{margin-inline:auto}
@@ -151,7 +155,7 @@ section{padding:clamp(34px,6vw,64px) 0}
 .dia figcaption{font-size:.95rem;color:var(--soft);margin-top:8px}
 ol.steps{counter-reset:s;list-style:none;padding:0;margin:0}
 ol.steps>li{counter-increment:s}
-ol.steps h3::before{content:counter(s) ". ";color:var(--coral)}
+ol.steps h3::before{content:counter(s) ". ";color:var(--link)}
 ul.plain{padding-left:1.15em;max-width:64ch}
 ul.plain li{margin:.45em 0}
 
@@ -252,7 +256,7 @@ ul.plain li{margin:.45em 0}
 .mk-inks .ink{width:42px;height:42px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px var(--line);cursor:pointer}
 .mk-inks .ink[aria-pressed=true]{box-shadow:0 0 0 4px var(--coral)}
 .mk-inks .er{font:600 1rem/1.2 var(--head);color:var(--cocoa);background:#fff;border:2px solid var(--line);border-radius:999px;padding:10px 15px;min-height:44px;cursor:pointer}
-.mk-inks .er[aria-pressed=true]{background:var(--wood);border-color:#93694A;color:#fff}
+.mk-inks .er[aria-pressed=true]{background:var(--press);border-color:#6F4E33;color:#fff}
 .mk-photo{display:grid;gap:6px;max-width:360px;margin:14px auto 0;text-align:center}.mk-photo[hidden],.mk-out[hidden],.mk-friend[hidden],.nono[hidden]{display:none}
 .mk-photo input{width:100%;accent-color:var(--leaf);height:30px}
 .mk-status{text-align:center;margin:14px auto 0;font-weight:600;min-height:1.65em}.mk-status.ok{color:var(--leaf-ink)}.mk-status.multi,.mk-status.hard{color:#B12E22}
@@ -261,7 +265,7 @@ ul.plain li{margin:.45em 0}
 .mk-out .btns{justify-content:center;margin-top:8px}
 .mk-app{font-weight:600}
 .mk-friend{text-align:center;margin-bottom:18px}.mk-friend p{margin-inline:auto}
-.linkish{background:none;border:0;color:var(--coral);font:500 1rem/1.4 var(--body);text-decoration:underline;cursor:pointer;padding:8px}
+.linkish{background:none;border:0;color:var(--link);font:500 1rem/1.4 var(--body);text-decoration:underline;cursor:pointer;padding:8px}
 ol.plain{padding-left:1.3em;max-width:64ch}ol.plain li{margin:.45em 0}
 /* 풀이 도우미 */
 .sv{max-width:760px}
