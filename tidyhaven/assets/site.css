@@ -305,3 +305,11 @@ body.embed{background:transparent}
 .embed p{margin:8px 4px 0;max-width:none;font-size:.95rem}
 .embed>p a{display:inline-flex;align-items:center;gap:8px;color:var(--cocoa);font-weight:600}
 .embed>p img{border-radius:7px}
+
+/* 첫 화면의 얇은 설치 띠 (크리스마스 인쇄용·어드벤트) */
+.strip{display:flex;align-items:center;gap:12px;margin-top:18px;max-width:560px;padding:10px 12px;background:var(--paper);border:2px solid var(--line);border-radius:16px;color:var(--cocoa);text-decoration:none}
+.strip img{width:48px;height:48px;border-radius:12px;flex:none}
+.strip>span:nth-child(2){flex:1;min-width:0;display:grid;gap:2px;font-size:.84rem;line-height:1.35}
+.strip strong{font:600 1rem/1.25 var(--head);text-wrap:balance}
+.strip:hover{border-color:var(--wood)}
+@media (max-width:480px){.strip{gap:10px;padding:8px 10px;margin-top:16px}.strip img{width:40px;height:40px}.strip strong{font-size:.95rem}.strip>span:nth-child(2){font-size:.8rem}.strip .get{font-size:.82rem;padding:8px 10px 9px}}
