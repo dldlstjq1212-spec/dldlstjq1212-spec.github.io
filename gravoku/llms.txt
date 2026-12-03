@@ -1,0 +1,47 @@
+# Gravoku: Gravity Block Puzzle
+
+> Gravoku is an 8x8 block puzzle where you can tilt the whole board and pour every block to one side when you run out of room. Free on Google Play for Android, with ads and optional in-app purchases.
+
+You place three blocks at a time on an 8x8 board and fill rows or columns. Clearing lines charges a gravity gauge, and a full gauge lets you tilt the board up, down, left or right. Blocks slide and fill new lines, full lines vanish where they are, and whatever is left keeps falling into a chain. The decision at the heart of the game is whether to tilt now for points or save it for the moment you are stuck.
+
+In the levels you collect every gem on the board. Bolted stones, ice, balloons, time bombs, arrow cells and warp walls arrive one after another, and a boss waits every 30 levels. Every level has been checked by a program to be solvable. There is also an endless mode for high scores and a daily challenge with the same board for players around the world.
+
+There are no hearts or energy to wait for, and the game works offline.
+
+## The game
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.islee.gravoku): install page
+- [Gravoku press kit](https://dldlstjq1212-spec.github.io/gravoku/press/): Press kit for Gravoku, the block puzzle you can tilt. Fact sheet, descriptions, clean in-game screenshots, logo, trailer and contact.
+
+## Free in the browser, no account
+
+- [Tilt the board once and collect all four gems](https://dldlstjq1212-spec.github.io/gravoku/): A free gravity puzzle you can play right in the browser. Tilt the board once and collect all four gems. Three new puzzles every day, and only one direction works in each.
+- [Play block puzzle online, no download](https://dldlstjq1212-spec.github.io/gravoku/play/): A free block puzzle that runs right in your browser. Fill lines on an 8x8 board, and when you get stuck, tilt the whole board. No download, no sign-up and no ad breaks, on phone or computer.
+- [8x8 block puzzle solver](https://dldlstjq1212-spec.github.io/gravoku/solver/): Enter your board and three pieces to get the best order and placement. Reads the board and pieces from a screenshot, and everything runs inside your browser. No sign-up, no install, no upload.
+
+## Data you can quote (name the source)
+
+- [Is an 8x8 block puzzle always solvable?](https://dldlstjq1212-spec.github.io/gravoku/always-solvable/): How often do games like Block Blast deal three pieces that cannot all be placed? A simulation of 210,750 deals on an 8x8 board, plus a comparison of four ways to play.
+- 210,750 deals of three random pieces were checked. With fewer than 16 of the 64 cells filled, 10 of 86,016 deals had no solution. With 40 or more cells filled, 38% had none.
+- A computer player that only clears as many lines as it can lasts 13 deals (median). One that also keeps open space for the next pieces lasts 140.
+
+## Facts
+
+- Game: Gravoku: Gravity Block Puzzle
+- Developer: hro_studio, South Korea
+- Released: November 29, 2026
+- Platform: Android (Google Play)
+- Genre: Block puzzle
+- Price: Free, with ads and in-app purchases
+- Languages: 53
+- Trailer: https://www.youtube.com/watch?v=8pUrCCtHDXA
+- Contact: islee.studio@gmail.com
+
+## Other languages
+
+- [한국어](https://dldlstjq1212-spec.github.io/gravoku/ko/): 중력 퍼즐: 판을 한 번 기울여 보석 4개 모으기 (설치 없이 바로) | Gravoku
+- [日本語](https://dldlstjq1212-spec.github.io/gravoku/ja/): 重力パズル:盤面を1回傾けて宝石4個を集める(ブラウザで無料) | Gravoku
+- [Deutsch](https://dldlstjq1212-spec.github.io/gravoku/de/): Schwerkraft-Puzzle: Brett einmal kippen, 4 Juwelen holen (im Browser) | Gravoku
+- [Français](https://dldlstjq1212-spec.github.io/gravoku/fr/): Puzzle de gravité : incline le plateau une fois, prends les 4 gemmes (en ligne) | Gravoku
+- [Español](https://dldlstjq1212-spec.github.io/gravoku/es/): Puzle de gravedad: inclina el tablero una vez y consigue las 4 gemas (en línea) | Gravoku
+- [Português](https://dldlstjq1212-spec.github.io/gravoku/pt/): Puzzle de gravidade: incline o tabuleiro uma vez e pegue as 4 gemas (online) | Gravoku
