@@ -26,6 +26,12 @@ h2{font-size:24px;line-height:1.35;margin:46px 0 10px;text-wrap:balance;word-bre
 h3{font-size:18px;margin:26px 0 4px}
 p,li{max-width:42em}
 :lang(ko){word-break:keep-all;overflow-wrap:anywhere}
+h1:lang(ja),h2:lang(ja){word-break:normal;word-break:auto-phrase;overflow-wrap:anywhere}
+.applink{display:flex;align-items:center;gap:12px;max-width:42em;margin:0 0 22px;color:var(--text);font-size:15px;line-height:1.45;text-decoration:none}
+.applink img{border-radius:11px;flex:none}
+.applink b{display:block;color:var(--gem)}
+.applink:hover b{text-decoration:underline}
+.g-side .applink{margin:0 0 12px}
 .lead{font-size:18px;color:var(--muted);margin:0 0 24px}
 small,.note{color:var(--muted);font-size:14.5px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;border:0;background:var(--gem);color:#251a00;font-weight:700;cursor:pointer;text-decoration:none}
@@ -37,10 +43,11 @@ small,.note{color:var(--muted);font-size:14.5px}
 /* 기울이기 퀴즈 */
 .quiz{display:grid;grid-template-columns:minmax(0,460px) minmax(0,1fr);gap:20px 44px;align-items:center}
 .stage{display:grid;grid-template:"u u u" 48px "l b r" auto "d d d" 48px/48px minmax(0,1fr) 48px;touch-action:none}
-.stage [data-dir]{border:0;background:none;cursor:pointer;display:grid;place-items:center;border-radius:10px}
+.stage [data-dir]{border:0;padding:0;background:none;cursor:pointer;display:grid;place-items:center;border-radius:10px}
 .stage [data-dir]::before{content:"";width:26px;height:19px;background:var(--gem);clip-path:polygon(50% 0,100% 100%,0 100%);transition:transform .12s}
 .stage [data-dir]:hover::before{transform:scale(1.25)}
-.stage [data-dir=U]{grid-area:u}.stage [data-dir=D]{grid-area:d;rotate:180deg}.stage [data-dir=L]{grid-area:l;rotate:-90deg}.stage [data-dir=R]{grid-area:r;rotate:90deg}
+.stage [data-dir=U]{grid-area:u}.stage [data-dir=D]{grid-area:d}.stage [data-dir=L]{grid-area:l}.stage [data-dir=R]{grid-area:r}
+.stage [data-dir=D]::before{rotate:180deg}.stage [data-dir=L]::before{rotate:-90deg}.stage [data-dir=R]::before{rotate:90deg}
 .board{grid-area:b;position:relative;aspect-ratio:1;border-radius:10px;overflow:hidden;background:var(--cell);box-shadow:0 0 0 3px #39c7f2,0 0 0 6px var(--deep);
   background-image:linear-gradient(#18215a 1px,transparent 1px),linear-gradient(90deg,#18215a 1px,transparent 1px);background-size:12.5% 12.5%;touch-action:none;cursor:grab;transition:box-shadow .2s}
 .tile{position:absolute;left:0;top:0;width:12.5%;height:12.5%;background:url(gems.webp) 0 0/600% 100%;transition:transform .08s linear,opacity .2s,scale .2s;pointer-events:none}
@@ -195,11 +202,12 @@ footer p{margin:0 0 8px;max-width:60em}
   .g-top,.g-tray,.g-side{max-width:none}
   .g-top b{font-size:30px}
   .play .stage{margin:0 -14px;grid-template:"u u u" 34px "l b r" auto "d d d" 34px/30px minmax(0,1fr) 30px}
-  .g-slot{aspect-ratio:auto;height:104px}
+  .g-slot{aspect-ratio:auto;height:96px}
   .g-slot .pc{width:calc(var(--w)*18px)}
-  .g-msg{min-height:1.4em;font-size:17px}
+  .g-msg{min-height:1.4em;font-size:17px;margin-bottom:4px}
+  .g-side .applink{font-size:14px;line-height:1.35}
   .p-endless main{display:flex;flex-direction:column}
-  .p-endless h1{margin:12px 0 8px;font-size:21px}
+  .p-endless h1{margin:8px 0 6px;font-size:21px}
   .p-endless .lead{order:1;margin:18px 0 0}
   .p-endless article{order:2}
   .p-endless .promo{order:3}
