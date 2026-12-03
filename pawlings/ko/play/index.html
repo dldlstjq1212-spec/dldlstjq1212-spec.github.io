@@ -106,16 +106,17 @@ td img{height:34px;width:46px;object-fit:contain;vertical-align:middle;margin-ri
 <div class="tabs" style="flex-wrap:wrap"><button type="button" class="tab" data-mode="daily">오늘의 아기</button><button type="button" class="tab" data-mode="dog">강아지 도감</button><button type="button" class="tab" data-mode="cat">고양이 도감</button></div><p id="count" style="font-weight:700;margin:0 0 10px"></p>
 <div class="gm" id="stage"><div class="box" id="goalbox"><h2>오늘의 목표</h2><div id="goal"></div><p id="goaltext" style="margin:8px 0 0"></p></div>
 <div class="box"><div class="couple"><div id="mom"></div><b>♥</b><div id="dad"></div></div><div id="born"></div><div class="say" id="say" aria-live="polite"></div>
-<button type="button" class="btn" id="go">짝지어 주기</button><div id="win" hidden><p class="say" id="wintext"></p><div class="acts"><button type="button" class="btn alt" id="share">결과 공유하기</button><a class="btn" href="https://play.google.com/store/apps/details?id=com.isleestudio.pawlings&amp;hl=ko&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dplay%26utm_campaign%3Dsite-ko">Google Play에서 받기</a></div></div></div></div>
+<button type="button" class="btn" id="go">짝지어 주기</button><div id="win" hidden><p class="say" id="wintext"></p><div class="acts"><button type="button" class="btn alt" id="share">결과 공유하기</button><button type="button" class="btn alt" id="more">한 문제 더 하기</button><a class="btn" href="https://play.google.com/store/apps/details?id=com.isleestudio.pawlings&amp;hl=ko&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dplay%26utm_campaign%3Dsite-ko">Google Play에서 받기</a></div></div></div></div>
 <section style="padding-top:22px"><div id="offer" hidden><h2>문 앞에 누가 왔어요. 누구를 데려올까요?</h2><div class="petsg" id="offers" style="max-width:420px;margin-bottom:22px"></div></div>
 <h2>우리 집 펫</h2><div class="petsg" id="pets"></div><p style="margin-top:14px"><button type="button" class="btn alt" id="send" hidden></button></p></section>
 <section id="dex" hidden><h2>도감: 생김새 × 털색</h2><div class="tbl"><table id="grid"></table></div></section>
 <section class="text"><h2>알아 두면 좋은 것</h2><ul><li>암컷끼리, 수컷끼리, 가족끼리는 짝지을 수 없어요. 필요한 생김새와 털색이 같은 성별에 있으면, 다른 성별의 새끼를 거쳐 옮겨 주세요.</li><li>생김새가 틀려도 털색이 맞는 새끼는 쓸모가 있어요. 생김새가 맞는, 가족이 아닌 펫과 짝지어 보세요.</li><li>도감 모드에서는 한 마리가 세 번까지 부모가 되고, 출산 세 번마다 새 손님이 찾아와요. 희귀 털색은 5% 확률이고, 부모가 희귀면 한 마리마다 15%가 더해져요.</li></ul><p class="small">기록은 이 브라우저에만 저장돼요.</p></section></div>
 <div class="band"><div class="wrap"><div><h2>직접 키워 보고 싶다면</h2><p>안드로이드 게임 포링스에서는 밥을 주고, 목욕시키고, 산책하고, 집을 꾸미면서 가족이 늘어나는 것을 볼 수 있어요.</p></div><div><div class="cta"><div><p><a class="btn" href="https://play.google.com/store/apps/details?id=com.isleestudio.pawlings&amp;hl=ko&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dplay%26utm_campaign%3Dsite-ko">Google Play에서 받기</a></p><p class="small">안드로이드 무료. 광고와 인앱 구매가 있어요.</p></div><div class="qr"><img src="/pawlings/img/qr/ko.svg" alt="QR: Pawlings, Google Play" width="153" height="153" loading="lazy"><p>컴퓨터로 보고 계신가요? 휴대폰으로 찍으면 Google Play가 열려요.</p></div></div></div></div></div></main>
 <footer><div class="wrap"><p>© islee studio · 포링스: 강아지 고양이 가족</p><a href="mailto:islee.studio@gmail.com">문의</a><a href="/privacy.html">개인정보처리방침</a><a href="/pawlings/ko/press/">보도 자료</a><p><a href="/tidyhaven/ko/play/">네모로직 무료로 풀기</a><a href="/gravoku/ko/solver/">8x8 블록 퍼즐 솔버</a></p></div></footer>
-<script type="application/json" id="data">{"breeds": [{"id": "shiba", "kind": "dog", "coat": "#D9822B", "name": "시바견"}, {"id": "golden", "kind": "dog", "coat": "#E6B864", "name": "골든 리트리버"}, {"id": "poodle", "kind": "dog", "coat": "#F1E1CC", "name": "푸들"}, {"id": "beagle", "kind": "dog", "coat": "#C98A4B", "name": "비글"}, {"id": "dachshund", "kind": "dog", "coat": "#3A2E2B", "name": "닥스훈트"}, {"id": "dalmatian", "kind": "dog", "coat": "#F5EBDD", "name": "달마시안"}, {"id": "bulldog", "kind": "dog", "coat": "#5A5250", "name": "불독"}, {"id": "german_shepherd", "kind": "dog", "coat": "#B5793A", "name": "저먼 셰퍼드"}, {"id": "italian_greyhound", "kind": "dog", "coat": "#A89F9E", "name": "이탈리안 그레이하운드"}, {"id": "sheepdog", "kind": "dog", "coat": "#9EA3AE", "name": "올드 잉글리시 쉽독"}, {"id": "siamese", "kind": "cat", "coat": "#F2DEC0", "name": "샴고양이"}, {"id": "russian_blue", "kind": "cat", "coat": "#7D7F8C", "name": "러시안블루"}, {"id": "british_shorthair", "kind": "cat", "coat": "#E08A3A", "name": "브리티시 숏헤어"}, {"id": "munchkin", "kind": "cat", "coat": "#9A979B", "name": "먼치킨"}, {"id": "turkish_angora", "kind": "cat", "coat": "#F4F1EC", "name": "터키시 앙고라"}, {"id": "bengal", "kind": "cat", "coat": "#D49A4A", "name": "벵갈"}, {"id": "bombay", "kind": "cat", "coat": "#2E2A2A", "name": "봄베이"}, {"id": "maine_coon", "kind": "cat", "coat": "#A0704A", "name": "메인쿤"}, {"id": "sphynx", "kind": "cat", "coat": "#D9B3AA", "name": "스핑크스"}, {"id": "japanese_bobtail", "kind": "cat", "coat": "#C48A55", "name": "재패니즈 밥테일"}], "rare": {"gold": "#FFCB3D", "silver": "#AFC6EE", "rose": "#FF8FB8"}, "t": {"nav": "웹에서 하기", "h1": "오늘의 아기, 몇 번 만에 만들 수 있을까요?", "daily": "오늘의 아기", "dog": "강아지 도감", "cat": "고양이 도감", "goal_h": "오늘의 목표", "goal": "{a} 생김새에 {b} 털색", "day": "{n}번째 문제", "births": "출산 {n}번", "pick_mom": "♀ 고르기", "pick_dad": "♂ 고르기", "go": "짝지어 주기", "home": "우리 집 펫", "born": "새끼가 태어났어요!", "twins": "쌍둥이예요!", "fresh": "도감에 새로 올랐어요!", "same": "바로 이 아기예요!", "only_art": "생김새는 맞는데 털색이 달라요. 조금만 더!", "only_coat": "털색은 맞는데 생김새가 달라요. 조금만 더!", "none": "아직이에요. 그래도 나중에 도움이 될지 몰라요.", "win": "{n}번 만에 성공!", "least": "가장 적게는 {n}번에 풀 수 있었어요.", "streak": "{n}일 연속 성공 중이에요.", "share": "결과 공유하기", "copied": "복사했어요", "share_text": "포링스 오늘의 아기 {d}번, {n}번 만에 성공!", "family": "가족끼리는 짝지을 수 없어요. 다른 펫을 골라 주세요.", "left": "번식 {n}번 남음", "retired": "번식을 마쳤어요", "dex": "도감 {n}/100 · 희귀 털색 {r}/30", "full": "집이 꽉 찼어요. 한 마리를 새 가족에게 보내 주세요.", "send": "{a} 새 가족에게 보내기", "offer_h": "문 앞에 누가 왔어요. 누구를 데려올까요?", "dex_h": "도감: 생김새 × 털색", "rules_h": "알아 두면 좋은 것", "save": "기록은 이 브라우저에만 저장돼요.", "game_h": "직접 키워 보고 싶다면", "game_p": "안드로이드 게임 포링스에서는 밥을 주고, 목욕시키고, 산책하고, 집을 꾸미면서 가족이 늘어나는 것을 볼 수 있어요.", "looks": "{a} 생김새에 {b} 털색", "rare": "희귀! {c} {a}", "rare_names": {"gold": "금빛", "silver": "은빛", "rose": "장밋빛"}}}</script>
+<script type="application/json" id="data">{"breeds": [{"id": "shiba", "kind": "dog", "coat": "#D9822B", "name": "시바견"}, {"id": "golden", "kind": "dog", "coat": "#E6B864", "name": "골든 리트리버"}, {"id": "poodle", "kind": "dog", "coat": "#F1E1CC", "name": "푸들"}, {"id": "beagle", "kind": "dog", "coat": "#C98A4B", "name": "비글"}, {"id": "dachshund", "kind": "dog", "coat": "#3A2E2B", "name": "닥스훈트"}, {"id": "dalmatian", "kind": "dog", "coat": "#F5EBDD", "name": "달마시안"}, {"id": "bulldog", "kind": "dog", "coat": "#5A5250", "name": "불독"}, {"id": "german_shepherd", "kind": "dog", "coat": "#B5793A", "name": "저먼 셰퍼드"}, {"id": "italian_greyhound", "kind": "dog", "coat": "#A89F9E", "name": "이탈리안 그레이하운드"}, {"id": "sheepdog", "kind": "dog", "coat": "#9EA3AE", "name": "올드 잉글리시 쉽독"}, {"id": "siamese", "kind": "cat", "coat": "#F2DEC0", "name": "샴고양이"}, {"id": "russian_blue", "kind": "cat", "coat": "#7D7F8C", "name": "러시안블루"}, {"id": "british_shorthair", "kind": "cat", "coat": "#E08A3A", "name": "브리티시 숏헤어"}, {"id": "munchkin", "kind": "cat", "coat": "#9A979B", "name": "먼치킨"}, {"id": "turkish_angora", "kind": "cat", "coat": "#F4F1EC", "name": "터키시 앙고라"}, {"id": "bengal", "kind": "cat", "coat": "#D49A4A", "name": "벵갈"}, {"id": "bombay", "kind": "cat", "coat": "#2E2A2A", "name": "봄베이"}, {"id": "maine_coon", "kind": "cat", "coat": "#A0704A", "name": "메인쿤"}, {"id": "sphynx", "kind": "cat", "coat": "#D9B3AA", "name": "스핑크스"}, {"id": "japanese_bobtail", "kind": "cat", "coat": "#C48A55", "name": "재패니즈 밥테일"}], "rare": {"gold": "#FFCB3D", "silver": "#AFC6EE", "rose": "#FF8FB8"}, "t": {"nav": "웹에서 하기", "h1": "오늘의 아기, 몇 번 만에 만들 수 있을까요?", "daily": "오늘의 아기", "dog": "강아지 도감", "cat": "고양이 도감", "goal_h": "오늘의 목표", "goal": "{a} 생김새에 {b} 털색", "day": "{n}번째 문제", "births": "출산 {n}번", "pick_mom": "♀ 고르기", "pick_dad": "♂ 고르기", "go": "짝지어 주기", "home": "우리 집 펫", "born": "새끼가 태어났어요!", "twins": "쌍둥이예요!", "fresh": "도감에 새로 올랐어요!", "same": "바로 이 아기예요!", "only_art": "생김새는 맞는데 털색이 달라요. 조금만 더!", "only_coat": "털색은 맞는데 생김새가 달라요. 조금만 더!", "none": "아직이에요. 그래도 나중에 도움이 될지 몰라요.", "win": "{n}번 만에 성공!", "least": "가장 적게는 {n}번에 풀 수 있었어요.", "streak": "{n}일 연속 성공 중이에요.", "share": "결과 공유하기", "copied": "복사했어요", "more": "한 문제 더 하기", "more_n": "추가 문제 {n}", "goal_x": "목표", "share_text": "포링스 오늘의 아기 {d}번, {n}번 만에 성공!", "family": "가족끼리는 짝지을 수 없어요. 다른 펫을 골라 주세요.", "left": "번식 {n}번 남음", "retired": "번식을 마쳤어요", "dex": "도감 {n}/100 · 희귀 털색 {r}/30", "full": "집이 꽉 찼어요. 한 마리를 새 가족에게 보내 주세요.", "send": "{a} 새 가족에게 보내기", "offer_h": "문 앞에 누가 왔어요. 누구를 데려올까요?", "dex_h": "도감: 생김새 × 털색", "rules_h": "알아 두면 좋은 것", "save": "기록은 이 브라우저에만 저장돼요.", "game_h": "직접 키워 보고 싶다면", "game_p": "안드로이드 게임 포링스에서는 밥을 주고, 목욕시키고, 산책하고, 집을 꾸미면서 가족이 늘어나는 것을 볼 수 있어요.", "looks": "{a} 생김새에 {b} 털색", "rare": "희귀! {c} {a}", "rare_names": {"gold": "금빛", "silver": "은빛", "rose": "장밋빛"}}}</script>
 <script>/* 브라우저 교배 게임 (/pawlings/play/, 2026-12-02). make-site.py가 쪽 안에 넣는다.
    오늘의 아기: 날짜마다 같은 네 마리로 시작해 목표 아기를 적은 출산으로 만든다 (모두 같은 문제, 같은 난수).
+   오늘 문제를 풀면 추가 문제를 얼마든지 더 푼다 (2026-12-04, 無料ゲームnet 운영자 의견. 기록·공유에는 넣지 않는다).
    도감 채우기: 생김새 10 × 털색 10을 모은다. 규칙은 게임과 같다: 한쪽의 생김새, 다른 쪽의 털색, 반반. */
 (function () {
   var D = JSON.parse(document.getElementById('data').textContent), T = D.t, KEY = 'pawlings-play-1';
@@ -196,17 +197,18 @@ td img{height:34px;width:46px;object-fit:contain;vertical-align:middle;margin-ri
       P.least = least(P); if (P.least) return P;
     }
   }
-  var P, G;
-  function startDaily() {
-    P = puzzle(dayNo());
-    if (!S.day || S.day.seed !== P.seed) S.day = { no: P.no, seed: P.seed, pets: P.pets, births: [], won: false };
-    G = { mode: 'daily', pets: S.day.pets, pick: {} };
+  var P, G, Q;                          // Q: 지금 문제의 기록 (오늘 문제 S.day, 추가 문제 S.more)
+  function startDaily(more) {
+    var k = more ? 'more' : 'day'; P = puzzle(more ? 1e5 + S.xn : dayNo());
+    if (!S[k] || S[k].seed !== P.seed) S[k] = { no: P.no, seed: P.seed, pets: P.pets, births: [], won: false };
+    Q = S[k]; G = { mode: 'daily', more: !!more, pets: Q.pets, pick: {} };
   }
   function birthDaily(mom, dad) {
-    var b = nth(P, S.day.births.length, mom, dad);
-    S.day.pets.push(b); S.day.births.push([b.art === P.goal.art ? 1 : 0, b.coat === P.goal.coat ? 1 : 0]);
-    if (hit(P, b)) {
-      S.day.won = true; var c = S.day.births.length; S.best.n = (S.best.n || 0) + 1; S.best.min = Math.min(S.best.min || 99, c);
+    var b = nth(P, Q.births.length, mom, dad);
+    Q.pets.push(b); Q.births.push([b.art === P.goal.art ? 1 : 0, b.coat === P.goal.coat ? 1 : 0]);
+    if (hit(P, b)) Q.won = true;
+    if (Q.won && !G.more) {
+      var c = Q.births.length; S.best.n = (S.best.n || 0) + 1; S.best.min = Math.min(S.best.min || 99, c);
       S.best.streak = S.best.last === P.no - 1 ? (S.best.streak || 0) + 1 : 1; S.best.last = P.no;
     }
     save(); return [b];
@@ -250,7 +252,7 @@ td img{height:34px;width:46px;object-fit:contain;vertical-align:middle;margin-ri
     b.setAttribute('aria-pressed', G.pick[p.s] === i); b.appendChild(pic(p, false));
     b.appendChild(el('span', 'sx ' + p.s, p.s === 'f' ? '♀' : '♂')); b.appendChild(el('span', 'nm2', label(p)));
     if (G.mode === 'home') b.appendChild(el('span', 'lf', used ? T.retired : fmt(T.left, { n: p.left })));
-    b.disabled = G.mode === 'daily' && S.day.won;
+    b.disabled = G.mode === 'daily' && Q.won;
     b.onclick = function () { if (used) { G.sel = i; G.pick = {} } else { G.pick[p.s] = G.pick[p.s] === i ? null : i; G.sel = i } draw() };
     return b;
   }
@@ -259,18 +261,19 @@ td img{height:34px;width:46px;object-fit:contain;vertical-align:middle;margin-ri
     box.appendChild(pic(G.pets[i], false)); box.appendChild(el('span', null, label(G.pets[i])));
   }
   function draw() {
-    var daily = G.mode === 'daily', won = daily && S.day.won, w = $('#pets'); w.innerHTML = '';
+    var daily = G.mode === 'daily', won = daily && Q.won, w = $('#pets'); w.innerHTML = '';
     document.querySelectorAll('[data-mode]').forEach(function (e) { e.setAttribute('aria-pressed', e.dataset.mode === (daily ? 'daily' : G.kind)) });
     G.pets.forEach(function (p, i) { w.appendChild(card(p, i)) });
     slot($('#mom'), 'f'); slot($('#dad'), 'm');
     var kin = G.pick.f != null && G.pick.m != null && family(G.pets[G.pick.f], G.pets[G.pick.m]);
-    if (kin) { $('#born').innerHTML = ''; $('#say').textContent = T.family }
+    if (kin) { $('#born').innerHTML = ''; $('#say').textContent = T.family } else if ($('#say').textContent === T.family) $('#say').textContent = '';
     $('#go').disabled = G.pick.f == null || G.pick.m == null || kin || won || (!daily && G.pets.length >= CAP);
     $('#goalbox').hidden = !daily; $('#go').hidden = won; $('#stage').classList.toggle('one', !daily); $('#dex').hidden = daily; $('#offer').hidden = true; $('#send').hidden = true;
     if (daily) {
       $('#goal').innerHTML = ''; $('#goal').appendChild(pic(P.goal, true)); $('#goaltext').textContent = fmt(T.goal, { a: by[P.goal.art].name, b: by[P.goal.coat].name });
-      $('#count').textContent = fmt(T.day, { n: P.no }) + ' · ' + fmt(T.births, { n: S.day.births.length });
-      $('#win').hidden = !won; if (won) $('#wintext').textContent = fmt(T.win, { n: S.day.births.length }) + ' ' + fmt(T.least, { n: P.least }) + (S.best.streak > 1 ? ' ' + fmt(T.streak, { n: S.best.streak }) : '');
+      $('#count').textContent = fmt(G.more ? T.more_n : T.day, { n: G.more ? S.xn : P.no }) + ' · ' + fmt(T.births, { n: Q.births.length });
+      $('#goalbox h2').textContent = G.more ? T.goal_x : T.goal_h; $('#share').hidden = G.more;
+      $('#win').hidden = !won; if (won) $('#wintext').textContent = fmt(T.win, { n: Q.births.length }) + ' ' + fmt(T.least, { n: P.least }) + (!G.more && S.best.streak > 1 ? ' ' + fmt(T.streak, { n: S.best.streak }) : '');
     } else {
       var h = S.home[G.kind], n = Object.keys(h.seen).length; $('#win').hidden = true;
       $('#count').textContent = fmt(T.dex, { n: n, r: Object.keys(h.rare).length }) + (G.pets.length >= CAP ? ' · ' + T.full : '');
@@ -289,7 +292,7 @@ td img{height:34px;width:46px;object-fit:contain;vertical-align:middle;margin-ri
   }
   function born(bs) {
     var w = $('#born'); w.innerHTML = ''; bs.forEach(function (b) { var f = el('figure'); f.appendChild(pic(b, true)); f.appendChild(el('figcaption', null, (b.s === 'f' ? '♀ ' : '♂ ') + label(b))); w.appendChild(f) });
-    var s = bs.length > 1 ? T.twins : T.born; if (G.mode === 'daily') { var l = S.day.births[S.day.births.length - 1]; s = S.day.won ? T.same : l[0] ? T.only_art : l[1] ? T.only_coat : T.none } else if (bs.some(function (b) { return b.fresh })) s += ' ' + T.fresh;
+    var s = bs.length > 1 ? T.twins : T.born; if (G.mode === 'daily') { var l = Q.births[Q.births.length - 1]; s = Q.won ? T.same : l[0] ? T.only_art : l[1] ? T.only_coat : T.none } else if (bs.some(function (b) { return b.fresh })) s += ' ' + T.fresh;
     $('#say').textContent = s;
   }
   $('#go').onclick = function () {
@@ -299,6 +302,7 @@ td img{height:34px;width:46px;object-fit:contain;vertical-align:middle;margin-ri
   $('#send').onclick = function () { G.pets.splice(G.sel, 1); G.sel = null; G.pick = {}; var h = S.home[G.kind]; if (!canPair(h.pets) && !h.offer) offer(h); save(); draw() };
   function clear() { $('#born').innerHTML = ''; $('#say').textContent = '' }
   document.querySelectorAll('[data-mode]').forEach(function (e) { e.onclick = function () { clear(); if (e.dataset.mode === 'daily') startDaily(); else startHome(e.dataset.mode); draw() } });
+  $('#more').onclick = function () { clear(); if (!S.more || S.more.won) { S.xn = (S.xn || 0) + 1; S.more = null } startDaily(true); save(); draw(); $('#stage').scrollIntoView({ block: 'nearest', behavior: 'smooth' }) };
   $('#share').onclick = function () {
     var u = location.origin + location.pathname, t = fmt(T.share_text, { d: P.no, n: S.day.births.length }) + '\n' + S.day.births.map(function (b) { return b[0] && b[1] ? '🐾' : b[0] || b[1] ? '🟨' : '⬜' }).join('');
     if (navigator.share) navigator.share({ text: t, url: u }).catch(function () { });
