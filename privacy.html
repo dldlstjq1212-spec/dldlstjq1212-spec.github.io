@@ -22,7 +22,7 @@ nav a{margin-right:1em} a{color:#1a5fb4;word-break:break-all}
 <tr><th>앱</th><th>광고</th><th>인앱 구매</th><th>클라우드 저장</th><th>알림</th><th>분석&#183;오류 추적</th><th>그 밖의 기능</th></tr>
 <tr><td>Gravoku: Gravity Block Puzzle</td><td>O</td><td>O</td><td>-</td><td>O</td><td>O</td><td>-</td></tr>
 <tr><td>Sunset Chef: Food Cooking Game</td><td>O</td><td>O</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
-<tr><td>MAXOUT: Idle RPG Squad</td><td>O</td><td>O</td><td>O</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>MAXOUT: Idle RPG Squad</td><td>O</td><td>O</td><td>O</td><td>-</td><td>O</td><td>-</td></tr>
 <tr><td>Pawlings: Dog &amp; Cat Family (포링스)</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>이메일 문의</td></tr>
 <tr><td>Tidy Haven: Cozy Room Puzzle</td><td>O</td><td>O</td><td>O</td><td>-</td><td>O</td><td>퍼즐 공유, 설치 링크, 이메일로 퍼즐 보내기</td></tr>
 </table>
@@ -38,9 +38,9 @@ nav a{margin-right:1em} a{color:#1a5fb4;word-break:break-all}
 <li>Google Play 결제(인앱 구매, 모든 앱): 구매 기록과 영수증을 처리합니다. 구매한 상품을 제공하고 복원하기 위해서입니다. 카드 등 결제 수단 정보는 Google이 처리하며 앱은 받지 않습니다.</li>
 <li>Google Play 게임즈 서비스(클라우드 저장, MAXOUT&#183;포링스&#183;Tidy Haven): Play 게임즈 플레이어 ID와 게임 저장 데이터를 처리합니다. 기기를 바꾸거나 앱을 다시 설치했을 때 게임 기록을 되살리기 위해서입니다. 로그인하지 않거나 거부하면 기록은 기기에만 저장됩니다.</li>
 <li>Google Play 설치 정보(Install Referrer, Tidy Haven): 친구가 공유한 스토어 링크로 앱을 설치하면, 처음 실행할 때 그 링크에 담긴 퍼즐 코드를 읽어 받은 퍼즐에 넣습니다. 이 정보는 기기 안에서만 쓰이며 개발자에게 보내지 않습니다.</li>
-<li>Google Firebase(분석&#183;오류 추적&#183;원격 설정, Gravoku&#183;포링스&#183;Tidy Haven): Google 애널리틱스, Crashlytics, Remote Config를 사용합니다. 게임 이용 기록(레벨 시작과 완료, 점수, 아이템 사용, 광고 시청, 인앱 구매 결과 등), 앱 설치를 구분하는 식별자와 광고 ID, 기기 정보(기종&#183;운영체제&#183;언어&#183;앱 버전), IP 주소를 바탕으로 한 대략적인 위치, 앱이 비정상 종료되었을 때의 앱&#183;기기 상태를 처리합니다. 게임이 어떻게 이용되는지 파악하고, 오류를 고치고, 게임 밸런스를 조정하기 위해서입니다. 이용자가 쓴 글(퍼즐 이름, 만든 사람 이름 등)은 분석 기록에 넣지 않습니다.</li>
+<li>Google Firebase(분석&#183;오류 추적&#183;원격 설정, Gravoku&#183;MAXOUT&#183;포링스&#183;Tidy Haven): Google 애널리틱스, Crashlytics, Remote Config를 사용합니다. 게임 이용 기록(레벨&#183;스테이지 시작과 완료, 점수, 아이템 사용, 광고 시청, 인앱 구매 결과 등), 앱 설치를 구분하는 식별자와 광고 ID, 기기 정보(기종&#183;운영체제&#183;언어&#183;앱 버전), IP 주소를 바탕으로 한 대략적인 위치, 앱이 비정상 종료되었을 때의 앱&#183;기기 상태를 처리합니다. 게임이 어떻게 이용되는지 파악하고, 오류를 고치고, 게임 밸런스를 조정하기 위해서입니다. 이용자가 쓴 글(퍼즐 이름, 만든 사람 이름 등)은 분석 기록에 넣지 않습니다.</li>
 </ul>
-<p>Firebase는 AdMob과 연결되어 있고, 포링스와 Tidy Haven은 Google Ads와 Google Play와도 연결되어 있습니다. 그래서 광고&#183;구매&#183;게임 이용 정보가 함께 분석되어 게임과 광고를 개선하고 광고 성과를 측정하는 데 쓰일 수 있습니다.</p>
+<p>Firebase는 AdMob과 연결되어 있고, MAXOUT&#183;포링스&#183;Tidy Haven은 Google Ads와 Google Play와도 연결되어 있습니다. 그래서 광고&#183;구매&#183;게임 이용 정보가 함께 분석되어 게임과 광고를 개선하고 광고 성과를 측정하는 데 쓰일 수 있습니다.</p>
 <p>유럽 경제 지역(EEA)&#183;영국&#183;스위스 등 동의가 필요한 지역에서는 앱을 처음 실행할 때 광고를 위한 정보 사용에 대한 동의를 묻습니다. 미국 일부 주(캘리포니아 등)에서는 광고를 위한 개인정보 &quot;판매&#183;공유&quot;를 거부할 수 있습니다. 두 선택 모두 앱 안의 개인정보 설정(메인 메뉴의 PRIVACY 버튼 또는 설정의 &quot;광고 개인정보 설정&quot;)에서 언제든 바꿀 수 있습니다.</p>
 <p>동의가 필요한 지역에서는 이 선택이 Firebase에도 적용됩니다. 기기에 정보를 저장하고 읽는 데 동의한 뒤에만 Firebase의 수집이 시작되며, 동의하지 않거나 나중에 거두면 수집하지 않습니다.</p>
 <p>각 서비스의 정보 처리는 Google 개인정보처리방침을 따릅니다.</p>
@@ -107,7 +107,7 @@ nav a{margin-right:1em} a{color:#1a5fb4;word-break:break-all}
 <tr><th>App</th><th>Ads</th><th>In-app purchases</th><th>Cloud save</th><th>Notifications</th><th>Analytics and crash reports</th><th>Other features</th></tr>
 <tr><td>Gravoku: Gravity Block Puzzle</td><td>Yes</td><td>Yes</td><td>-</td><td>Yes</td><td>Yes</td><td>-</td></tr>
 <tr><td>Sunset Chef: Food Cooking Game</td><td>Yes</td><td>Yes</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
-<tr><td>MAXOUT: Idle RPG Squad</td><td>Yes</td><td>Yes</td><td>Yes</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>MAXOUT: Idle RPG Squad</td><td>Yes</td><td>Yes</td><td>Yes</td><td>-</td><td>Yes</td><td>-</td></tr>
 <tr><td>Pawlings: Dog &amp; Cat Family</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Contact by email</td></tr>
 <tr><td>Tidy Haven: Cozy Room Puzzle</td><td>Yes</td><td>Yes</td><td>Yes</td><td>-</td><td>Yes</td><td>Puzzle sharing, install links, sending puzzles by email</td></tr>
 </table>
@@ -123,9 +123,9 @@ nav a{margin-right:1em} a{color:#1a5fb4;word-break:break-all}
 <li>Google Play Billing (in-app purchases, all Apps): processes your purchase history and receipts, in order to deliver and restore purchases. Payment details are handled by Google and never reach the App.</li>
 <li>Google Play Games Services (cloud save, MAXOUT, Pawlings and Tidy Haven): processes your Play Games player ID and saved game data, in order to restore your progress on a new device or after reinstalling. If you do not sign in, or decline, your progress stays only on your device.</li>
 <li>Google Play Install Referrer (Tidy Haven): if you install the App from a store link shared by a friend, the App reads the puzzle code in that link on first launch to add the puzzle to your game. It is used only on your device and is not sent to us.</li>
-<li>Google Firebase (analytics, crash reports and remote settings; Gravoku, Pawlings and Tidy Haven): we use Google Analytics for Firebase, Crashlytics and Remote Config. They process gameplay events (such as levels started and finished, scores, items used, ads watched, and the result of in-app purchases), app installation identifiers and your advertising ID, device information (model, operating system, language, app version), approximate location derived from your IP address, and the state of the app and device when a crash happens, in order to understand how the games are played, fix crashes, and adjust game balance. Text you write (such as puzzle names and creator names) is not included in analytics events.</li>
+<li>Google Firebase (analytics, crash reports and remote settings; Gravoku, MAXOUT, Pawlings and Tidy Haven): we use Google Analytics for Firebase, Crashlytics and Remote Config. They process gameplay events (such as levels and stages started and finished, scores, items used, ads watched, and the result of in-app purchases), app installation identifiers and your advertising ID, device information (model, operating system, language, app version), approximate location derived from your IP address, and the state of the app and device when a crash happens, in order to understand how the games are played, fix crashes, and adjust game balance. Text you write (such as puzzle names and creator names) is not included in analytics events.</li>
 </ul>
-<p>Firebase is linked to AdMob, and for Pawlings and Tidy Haven also to Google Ads and Google Play, so ad, purchase and gameplay information may be combined to improve the games and their ads and to measure ad performance.</p>
+<p>Firebase is linked to AdMob, and for MAXOUT, Pawlings and Tidy Haven also to Google Ads and Google Play, so ad, purchase and gameplay information may be combined to improve the games and their ads and to measure ad performance.</p>
 <p>In regions where consent is required, such as the European Economic Area (EEA), the UK and Switzerland, the App asks for your consent to use information for ads when you first launch it. In certain US states (such as California), you can opt out of the &quot;sale&quot; or &quot;sharing&quot; of personal information for advertising. You can change either choice at any time with the privacy option in the App (the PRIVACY button on the main menu, or &quot;Ad privacy settings&quot; in Settings).</p>
 <p>In regions where consent is required, this choice also covers Firebase: Firebase data collection starts only after you allow information to be stored on and accessed from your device, and stays off if you decline or later withdraw your consent.</p>
 <p>These services follow Google&#39;s Privacy Policy:</p>
