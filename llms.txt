@@ -2,13 +2,15 @@
 
 > islee studio (hro_studio on Google Play) makes small Android games, plus free tools and puzzles that run in the browser without an account. Based in South Korea. Contact: islee.studio@gmail.com
 
-All three games are free on Google Play, with ads and optional purchases. They are Android only. The browser pages below work on any device.
+All five games are free on Google Play, with ads and optional purchases. They are Android only. The browser pages below work on any device.
 
 ## Games
 
 - [Pawlings: Dog & Cat Family](https://dldlstjq1212-spec.github.io/pawlings/): Raise 20 real dog and cat breeds, pair them up and meet babies that take after both parents. An idle pet breeding game. Summary for AI tools: https://dldlstjq1212-spec.github.io/pawlings/llms.txt
 - [Tidy Haven: Cozy Nonogram](https://dldlstjq1212-spec.github.io/tidyhaven/): Solve 294 nonogram picture puzzles and furnish rooms for animal friends. Summary for AI tools: https://dldlstjq1212-spec.github.io/tidyhaven/llms.txt
 - [Gravoku: Gravity Block Puzzle](https://dldlstjq1212-spec.github.io/gravoku/): An 8x8 block puzzle where you can tilt the whole board and let every block fall. Summary for AI tools: https://dldlstjq1212-spec.github.io/gravoku/llms.txt
+- [MAXOUT: Idle RPG Squad](https://play.google.com/store/apps/details?id=com.isleestudio.maxout): An idle RPG. A five-hero squad auto-battles through endless rift stages and bosses; collect and upgrade gear, and the squad keeps fighting while the game is closed. Includes optional random gear boxes with drop rates shown in the shop.
+- [Sunset Chef: Food Cooking Game](https://play.google.com/store/apps/details?id=com.isleestudio.sunsetchef): A time-management cooking game on a seaside terrace at sunset. Grill steaks, add salad or sauce, pour lemonade and serve guests before they lose patience; upgrade and decorate the restaurant.
 
 ## Free in the browser
 
