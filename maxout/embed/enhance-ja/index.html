@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>装備強化シミュレーター</title><link rel="stylesheet" href="site.css"><style>body{background:#14111c}.sim{margin:8px auto}.lead{margin:6px auto;text-align:center;font-size:13px;max-width:560px}</style></head>
+<body><p class="lead">タップで強化。失敗するたびに同じ段階の次の成功率が+5%上がる（最大+25%）。+5からは失敗で1段階下がることがあるが、保護券をオンにすれば下がらない。装備が壊れることはない。</p>
+<section class="sim" id="enh">
+  <div class="grades" role="group"><button type="button" class="gchip" data-g="0" style="--c:#9aa0b8">コモン</button><button type="button" class="gchip" data-g="1" style="--c:#3fb47f">アンコモン</button><button type="button" class="gchip" data-g="2" style="--c:#4d9bff">レア</button><button type="button" class="gchip" data-g="3" style="--c:#b66bff">エピック</button><button type="button" class="gchip" data-g="4" style="--c:#ffa12e">レジェンド</button><button type="button" class="gchip" data-g="5" style="--c:#ff4d5e">ミシック</button><button type="button" class="gchip" data-g="6" style="--c:#3ff2e6">トランセンド</button><button type="button" class="gchip" data-g="7" style="--c:#ffe066">プライマル</button><button type="button" class="gchip" data-g="8" style="--c:#ff8e63">MAX</button></div>
+  <div class="stage"><div class="glow"></div><img id="wimg" src="img/greatsword-8.webp" alt="" width="300" height="300"><div class="lvl" id="lvl">+0</div><div class="wname" id="wname"></div><div class="msg" id="msg">&nbsp;</div></div>
+  <div class="rates"><div><span>成功率</span><b id="rS">100%</b></div><div><span>失敗時の降格</span><b id="rD">0%</b></div><div><span>失敗補正</span><b id="rP">+0%</b></div></div>
+  <button type="button" class="big" id="go">強化</button>
+  <label class="toggle"><input type="checkbox" id="prot"> 保護券を使う</label>
+  <div class="autorow"><select id="target" aria-label="target"><option value="10">+10</option><option value="12">+12</option><option value="15" selected>+15</option><option value="18">+18</option><option value="20">+20</option><option value="25">+25</option></select><button type="button" id="auto">自動強化</button><button type="button" id="reset" class="ghost">最初から</button></div>
+  <div class="stats"><div><span>強化回数</span><b id="sT">0</b></div><div><span>強化石</span><b id="sS">0</b></div><div><span>使った保護券</span><b id="sP">0</b></div><div><span>最高段階</span><b id="sB">+0</b></div></div>
+  <p class="record" id="rec"></p>
+  <button type="button" class="share" id="share" hidden>結果をシェア</button>
+  <ol class="log" id="log"></ol>
+</section>
+<script>window.MX={"succ": [100, 100, 100, 95, 90, 80, 70, 60, 50, 45, 35, 30, 25, 20, 15], "drop": [0, 0, 0, 0, 0, 30, 30, 30, 30, 30, 50, 50, 50, 50, 50], "tailS": 25, "tailD": 30, "pityStep": 5, "pityMax": 25, "stoneBase": 1, "grades": ["コモン", "アンコモン", "レア", "エピック", "レジェンド", "ミシック", "トランセンド", "プライマル", "MAX"], "colors": ["#9aa0b8", "#3fb47f", "#4d9bff", "#b66bff", "#ffa12e", "#ff4d5e", "#3ff2e6", "#ffe066", "#ff8e63"], "img": "img/greatsword-", "url": "https://dldlstjq1212-spec.github.io/maxout/ja/enhance-simulator/", "L": {"weapon": "大剣", "ok": "強化成功！", "fail": "失敗 – 段階そのまま", "down": "失敗 – 1段階ダウン", "saved": "失敗 – 保護券で段階キープ", "goal": "{n}回で{t}達成！", "record": "+15 の最高記録: {n}回", "share_txt": "MAXOUT強化シミュレーターで{g}の大剣を{n}回で+{k}まで強化した！", "copied": "コピーしました", "auto": "自動強化", "stop": "ストップ"}};</script><script src="enhance.js"></script></body></html>
