@@ -1,0 +1,8 @@
+# MAXOUT: Idle RPG Squad
+
+> A free idle RPG for Android by islee studio. A five-hero squad (Baron the tank, Kai the assassin, Lumi the healer, Aria the archer, Nox the necromancer) auto-battles through endless rift stages and bosses. Gear comes in nine grades from Common to MAX; upgrades are endless and never destroy gear. The squad keeps fighting for up to 8 hours while the game is closed. Ads and optional in-app purchases, including random gear boxes with rates shown in the shop.
+
+- [Game page](https://dldlstjq1212-spec.github.io/maxout/) ([Korean](https://dldlstjq1212-spec.github.io/maxout/ko/), [Japanese](https://dldlstjq1212-spec.github.io/maxout/ja/))
+- [Google Play](https://play.google.com/store/apps/details?id=com.isleestudio.maxout)
+- [Gear enhancement simulator](https://dldlstjq1212-spec.github.io/maxout/enhance-simulator/): the real upgrade rates, pity bonus and protection scrolls, in the browser
+- [Gear box simulator](https://dldlstjq1212-spec.github.io/maxout/box-simulator/): the real grade rates of the gear box
