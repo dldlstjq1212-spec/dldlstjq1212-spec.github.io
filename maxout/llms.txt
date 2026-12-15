@@ -6,3 +6,4 @@
 - [Google Play](https://play.google.com/store/apps/details?id=com.isleestudio.maxout)
 - [Gear enhancement simulator](https://dldlstjq1212-spec.github.io/maxout/enhance-simulator/): the real upgrade rates, pity bonus and protection scrolls, in the browser
 - [Gear box simulator](https://dldlstjq1212-spec.github.io/maxout/box-simulator/): the real grade rates of the gear box
+- [Gacha odds calculator](https://dldlstjq1212-spec.github.io/maxout/gacha-odds-calculator/): chance of at least one hit in n tries (1% over 100 tries is about 63%), tries needed for 50/90/99%, and the effect of pity ([Korean](https://dldlstjq1212-spec.github.io/maxout/ko/gacha-odds-calculator/), [Japanese](https://dldlstjq1212-spec.github.io/maxout/ja/gacha-odds-calculator/))

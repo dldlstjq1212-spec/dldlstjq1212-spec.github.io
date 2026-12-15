@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>뽑기 확률 계산기 – 1% 확률 100번 하면 몇 %? (천장·n번 뽑기)</title>
+<meta name="description" content="확률과 뽑기 횟수를 넣으면 한 번 이상 나올 확률, 50%·90%·99%가 되는 횟수, 천장이 있을 때를 바로 계산하는 무료 가챠 확률 계산기.">
+<link rel="canonical" href="https://dldlstjq1212-spec.github.io/maxout/ko/gacha-odds-calculator/">
+<link rel="alternate" hreflang="en" href="https://dldlstjq1212-spec.github.io/maxout/gacha-odds-calculator/"><link rel="alternate" hreflang="ko" href="https://dldlstjq1212-spec.github.io/maxout/ko/gacha-odds-calculator/"><link rel="alternate" hreflang="ja" href="https://dldlstjq1212-spec.github.io/maxout/ja/gacha-odds-calculator/"><link rel="alternate" hreflang="x-default" href="https://dldlstjq1212-spec.github.io/maxout/gacha-odds-calculator/">
+<meta property="og:type" content="website"><meta property="og:title" content="뽑기 확률 계산기 – 1% 확률 100번 하면 몇 %? (천장·n번 뽑기)"><meta property="og:description" content="확률과 뽑기 횟수를 넣으면 한 번 이상 나올 확률, 50%·90%·99%가 되는 횟수, 천장이 있을 때를 바로 계산하는 무료 가챠 확률 계산기.">
+<meta property="og:url" content="https://dldlstjq1212-spec.github.io/maxout/ko/gacha-odds-calculator/"><meta property="og:image" content="https://dldlstjq1212-spec.github.io/maxout/assets/og-ko.jpg"><meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14111c">
+<meta name="google-play-app" content="app-id=com.isleestudio.maxout">
+<link rel="icon" href="https://dldlstjq1212-spec.github.io/maxout/assets/icon-192.webp"><link rel="apple-touch-icon" href="https://dldlstjq1212-spec.github.io/maxout/assets/icon-180.png">
+<link rel="manifest" href="https://dldlstjq1212-spec.github.io/maxout/ko/manifest.webmanifest">
+<link rel="stylesheet" href="https://dldlstjq1212-spec.github.io/maxout/assets/site.css?v=2026-12-13">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "뽑기 확률 계산기", "url": "https://dldlstjq1212-spec.github.io/maxout/ko/gacha-odds-calculator/", "description": "확률과 뽑기 횟수를 넣으면 한 번 이상 나올 확률, 50%·90%·99%가 되는 횟수, 천장이 있을 때를 바로 계산하는 무료 가챠 확률 계산기.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": "ko", "author": {"@type": "Organization", "name": "islee studio", "url": "https://dldlstjq1212-spec.github.io/", "email": "islee.studio@gmail.com"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "1% 확률이면 100번 하면 꼭 나오나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 1 − 0.99^100 ≈ 63.4%이에요. 세 명 중 한 명쯤은 100번 해도 못 뽑아요."}}, {"@type": "Question", "name": "1% 아이템은 몇 번 뽑아야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "50% 확률은 69번, 90%는 230번, 99%는 459번이에요."}}, {"@type": "Question", "name": "많이 실패하면 다음 확률이 올라가나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 천장이 없으면 매번 같은 확률인 독립 시행이에요."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MAXOUT", "item": "https://dldlstjq1212-spec.github.io/maxout/ko/"}, {"@type": "ListItem", "position": 2, "name": "뽑기 확률 계산기", "item": "https://dldlstjq1212-spec.github.io/maxout/ko/gacha-odds-calculator/"}]}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="https://dldlstjq1212-spec.github.io/maxout/ko/"><img src="https://dldlstjq1212-spec.github.io/maxout/assets/icon-192.webp" alt="" width="36" height="36">MAXOUT</a><nav class="nav"><a href="https://dldlstjq1212-spec.github.io/maxout/ko/">게임 소개</a><a href="https://dldlstjq1212-spec.github.io/maxout/ko/enhance-simulator/">강화 시뮬레이터</a><a href="https://dldlstjq1212-spec.github.io/maxout/ko/box-simulator/">장비 상자 뽑기</a><a href="https://dldlstjq1212-spec.github.io/maxout/ko/gacha-odds-calculator/" aria-current="page">뽑기 확률 계산기</a></nav><nav class="langs"><a href="https://dldlstjq1212-spec.github.io/maxout/gacha-odds-calculator/" hreflang="en" lang="en">English</a><a href="https://dldlstjq1212-spec.github.io/maxout/ko/gacha-odds-calculator/" hreflang="ko" lang="ko" aria-current="true">한국어</a><a href="https://dldlstjq1212-spec.github.io/maxout/ja/gacha-odds-calculator/" hreflang="ja" lang="ja">日本語</a></nav></div></header>
+<div class="getbar"><a href="https://play.google.com/store/apps/details?id=com.isleestudio.maxout&hl=ko&referrer=utm_source%3Dsite%26utm_medium%3Dmaxout-odds-bar%26utm_campaign%3Dko" rel="noopener">▶ Google Play에서 받기</a><span>안드로이드 무료 · 광고와 인앱 구매가 있어요</span></div>
+<style>
+.oc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:8px 0 14px}
+.oc label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted)}
+.oc input{font:inherit;font-size:18px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:#0e0c14;color:var(--text);width:100%;box-sizing:border-box}
+.obig{text-align:center;margin:6px 0}.obig b{display:block;font-size:46px;color:var(--gold);line-height:1.1}.obig span{color:var(--muted);font-size:14px}
+.oneed{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}.oneed div{background:#0e0c14;border:1px solid var(--line);border-radius:10px;padding:8px;text-align:center}.oneed span{display:block;font-size:12px;color:var(--muted)}.oneed b{font-size:20px}
+#ocurve{width:100%;height:auto;background:#0e0c14;border:1px solid var(--line);border-radius:10px}
+.onote{color:var(--muted);font-size:13px;min-height:1.2em}
+td.hot{color:var(--gold);font-weight:700}
+</style>
+<main><div class="wrap">
+<h1>뽑기 확률 계산기</h1><p class="lead">1% 확률을 100번 해도 100%가 아니라 63.4%예요. 확률과 횟수를 넣으면 진짜 확률을 천장이 있을 때와 없을 때로 보여 드려요.</p>
+<section class="sim" id="odds">
+  <div class="oc">
+    <label>한 번 확률 (%)<input id="op" type="number" inputmode="decimal" min="0.0001" max="100" step="any" value="1"></label>
+    <label>뽑는 횟수<input id="on" type="number" inputmode="numeric" min="1" max="100000" step="1" value="100"></label>
+    <label>필요한 개수<input id="ok" type="number" inputmode="numeric" min="1" max="1000" step="1" value="1"></label>
+    <label>천장 (몇 번째에 확정, 0 = 없음)<input id="oc" type="number" inputmode="numeric" min="0" max="100000" step="1" value="0"></label>
+  </div>
+  <div class="obig"><b id="oP">63.4%</b><span>나올 확률</span></div>
+  <p class="onote" id="onote"></p>
+  <div class="stats"><div><span>평균 나오는 개수</span><b id="oE">1</b></div></div>
+  <h3>이 확률이 되는 횟수</h3>
+  <div class="oneed"><div><span>50%</span><b id="o50">69번</b></div><div><span>90%</span><b id="o90">230번</b></div><div><span>99%</span><b id="o99">459번</b></div></div>
+  <h3>횟수에 따른 확률</h3>
+  <svg id="ocurve" viewBox="0 0 600 220" role="img" aria-label="횟수에 따른 확률"></svg>
+</section>
+<section><h2>한 번 이상 나올 확률 표</h2><p>줄은 한 번 확률, 칸은 뽑는 횟수예요. 매번 독립 시행으로 계산했어요.</p><div class="tw"><table><thead><tr><th>확률</th><th>10번</th><th>30번</th><th>50번</th><th>100번</th><th>200번</th><th>300번</th></tr></thead><tbody><tr><td>10%</td><td>65.1%</td><td>95.8%</td><td>99.5%</td><td>>99.9%</td><td>>99.9%</td><td>>99.9%</td></tr><tr><td>5%</td><td>40.1%</td><td>78.5%</td><td>92.3%</td><td>99.4%</td><td>>99.9%</td><td>>99.9%</td></tr><tr><td>3%</td><td>26.3%</td><td>59.9%</td><td>78.2%</td><td>95.2%</td><td>99.8%</td><td>>99.9%</td></tr><tr><td>1%</td><td>9.6%</td><td>26.0%</td><td>39.5%</td><td class=hot>63.4%</td><td>86.6%</td><td>95.1%</td></tr><tr><td>0.5%</td><td>4.9%</td><td>14.0%</td><td>22.2%</td><td>39.4%</td><td>63.3%</td><td>77.8%</td></tr><tr><td>0.1%</td><td>1.0%</td><td>3.0%</td><td>4.9%</td><td>9.5%</td><td>18.1%</td><td>25.9%</td></tr></tbody></table></div></section>
+<section><h2>1% 확률 100번이 왜 63.4%일까</h2><p>한 번 뽑을 때 실패할 확률은 99%예요. 100번 연속 실패하려면 0.99를 100번 곱해야 하고, 0.99^100 ≈ 0.366이에요. 이게 한 번도 안 나올 확률이라, 한 번 이상 나올 확률은 1 − 0.99^100 ≈ 63.4%이에요.</p><p>공식은 확률 = 1 − (1 − p)^n (p = 한 번 확률, n = 횟수)이에요.</p><p>평균으로는 1 ÷ p = 100번이지만, 100번을 뽑아도 세 명 중 한 명쯤은 못 뽑아요. 50%는 69번, 90%는 230번, 99%는 459번이 필요해요.</p><p>앞에서 많이 실패했다고 다음 확률이 오르지는 않아요. 99번 실패한 뒤에도 다음 한 번은 그대로 1%예요. 이걸 바꾸는 건 천장뿐이에요.</p></section>
+<section><h2>천장이 있으면 달라지는 것</h2><p>천장은 정해진 횟수에 확정으로 주는 장치라, 운이 아무리 나빠도 끝이 있어요. 제가 만든 게임 맥스아웃의 장비 상자는 전설 확률이 위와 같은 1%이고, 100번째 상자마다 전설이 확정이에요. 천장이 없으면 100개를 열어도 전설이 나올 확률은 63.4%이지만, 천장이 있어 100%예요. 10개 묶음에는 희귀 이상도 꼭 1개 들어 있어요.</p><p><a href="https://dldlstjq1212-spec.github.io/maxout/ko/box-simulator/">맥스아웃 장비 상자 뽑기 시뮬레이터 해 보기 ▶</a></p></section>
+<section><h2>자주 묻는 것</h2><details><summary>1% 확률이면 100번 하면 꼭 나오나요?</summary><p>아니요. 1 − 0.99^100 ≈ 63.4%이에요. 세 명 중 한 명쯤은 100번 해도 못 뽑아요.</p></details><details><summary>1% 아이템은 몇 번 뽑아야 하나요?</summary><p>50% 확률은 69번, 90%는 230번, 99%는 459번이에요.</p></details><details><summary>많이 실패하면 다음 확률이 올라가나요?</summary><p>아니요. 천장이 없으면 매번 같은 확률인 독립 시행이에요.</p></details></section>
+<section class="cta"><img src="https://dldlstjq1212-spec.github.io/maxout/assets/icon-192.webp" alt="MAXOUT" width="96" height="96" loading="lazy"><div><h2>천장이 있는 뽑기를 해 보고 싶다면</h2><p>맥스아웃은 안드로이드 무료 방치형 RPG예요. 장비 상자는 상점에 확률이 적혀 있고 100번째마다 전설이 확정이에요. 광고와 선택 인앱 구매가 있어요.</p><a class="play" href="https://play.google.com/store/apps/details?id=com.isleestudio.maxout&hl=ko&referrer=utm_source%3Dsite%26utm_medium%3Dmaxout-odds-cta%26utm_campaign%3Dko" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19l17-9.5z"/></svg>Google Play에서 받기</a></div></section></div></main>
+<script>window.OD={"times": "번", "pity_on": "천장이 있으면 {c}번째까지 꼭 나오니, {n}번 이상 뽑으면 100%예요.", "pity_k": "천장은 1개가 필요할 때만 계산해요."};</script><script src="https://dldlstjq1212-spec.github.io/maxout/assets/odds.js?v=2026-12-15" defer></script>
+<footer><div class="wrap"><p>한국의 1인 개발자 islee studio가 만들었습니다. <a href="https://dldlstjq1212-spec.github.io/">스튜디오·연락처</a> · <a href="https://dldlstjq1212-spec.github.io/privacy.html">개인정보 처리방침</a></p><p class="small">Google Play 및 Google Play 로고는 Google LLC의 상표입니다.</p></div></footer>
+</body>
+</html>

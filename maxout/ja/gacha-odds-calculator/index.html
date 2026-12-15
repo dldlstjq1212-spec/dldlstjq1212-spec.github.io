@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ガチャ確率計算機 – 1%を100回引いたら何%？（天井・何連で当たる）</title>
+<meta name="description" content="排出率と回数を入れるだけで、1回以上当たる確率、50%・90%・99%に必要な回数、天井ありの場合をすぐ計算できる無料のガチャ確率計算機。">
+<link rel="canonical" href="https://dldlstjq1212-spec.github.io/maxout/ja/gacha-odds-calculator/">
+<link rel="alternate" hreflang="en" href="https://dldlstjq1212-spec.github.io/maxout/gacha-odds-calculator/"><link rel="alternate" hreflang="ko" href="https://dldlstjq1212-spec.github.io/maxout/ko/gacha-odds-calculator/"><link rel="alternate" hreflang="ja" href="https://dldlstjq1212-spec.github.io/maxout/ja/gacha-odds-calculator/"><link rel="alternate" hreflang="x-default" href="https://dldlstjq1212-spec.github.io/maxout/gacha-odds-calculator/">
+<meta property="og:type" content="website"><meta property="og:title" content="ガチャ確率計算機 – 1%を100回引いたら何%？（天井・何連で当たる）"><meta property="og:description" content="排出率と回数を入れるだけで、1回以上当たる確率、50%・90%・99%に必要な回数、天井ありの場合をすぐ計算できる無料のガチャ確率計算機。">
+<meta property="og:url" content="https://dldlstjq1212-spec.github.io/maxout/ja/gacha-odds-calculator/"><meta property="og:image" content="https://dldlstjq1212-spec.github.io/maxout/assets/og-ja.jpg"><meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14111c">
+<meta name="google-play-app" content="app-id=com.isleestudio.maxout">
+<link rel="icon" href="https://dldlstjq1212-spec.github.io/maxout/assets/icon-192.webp"><link rel="apple-touch-icon" href="https://dldlstjq1212-spec.github.io/maxout/assets/icon-180.png">
+<link rel="manifest" href="https://dldlstjq1212-spec.github.io/maxout/ja/manifest.webmanifest">
+<link rel="stylesheet" href="https://dldlstjq1212-spec.github.io/maxout/assets/site.css?v=2026-12-13">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "ガチャ確率計算機", "url": "https://dldlstjq1212-spec.github.io/maxout/ja/gacha-odds-calculator/", "description": "排出率と回数を入れるだけで、1回以上当たる確率、50%・90%・99%に必要な回数、天井ありの場合をすぐ計算できる無料のガチャ確率計算機。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": "ja", "author": {"@type": "Organization", "name": "islee studio", "url": "https://dldlstjq1212-spec.github.io/", "email": "islee.studio@gmail.com"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "1%のガチャを100回引けば必ず当たる？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。1 − 0.99^100 ≈ 63.4%。3人に1人ほどは100回引いても当たりません。"}}, {"@type": "Question", "name": "1%は何回引けばいい？", "acceptedAnswer": {"@type": "Answer", "text": "50%なら69回、90%なら230回、99%なら459回。"}}, {"@type": "Question", "name": "たくさん外れると次の確率は上がる？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。天井がなければ毎回同じ確率の独立試行です。"}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MAXOUT", "item": "https://dldlstjq1212-spec.github.io/maxout/ja/"}, {"@type": "ListItem", "position": 2, "name": "ガチャ確率計算機", "item": "https://dldlstjq1212-spec.github.io/maxout/ja/gacha-odds-calculator/"}]}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="https://dldlstjq1212-spec.github.io/maxout/ja/"><img src="https://dldlstjq1212-spec.github.io/maxout/assets/icon-192.webp" alt="" width="36" height="36">MAXOUT</a><nav class="nav"><a href="https://dldlstjq1212-spec.github.io/maxout/ja/">ゲーム紹介</a><a href="https://dldlstjq1212-spec.github.io/maxout/ja/enhance-simulator/">強化シミュレーター</a><a href="https://dldlstjq1212-spec.github.io/maxout/ja/box-simulator/">ガチャシミュレーター</a><a href="https://dldlstjq1212-spec.github.io/maxout/ja/gacha-odds-calculator/" aria-current="page">ガチャ確率計算機</a></nav><nav class="langs"><a href="https://dldlstjq1212-spec.github.io/maxout/gacha-odds-calculator/" hreflang="en" lang="en">English</a><a href="https://dldlstjq1212-spec.github.io/maxout/ko/gacha-odds-calculator/" hreflang="ko" lang="ko">한국어</a><a href="https://dldlstjq1212-spec.github.io/maxout/ja/gacha-odds-calculator/" hreflang="ja" lang="ja" aria-current="true">日本語</a></nav></div></header>
+<div class="getbar"><a href="https://play.google.com/store/apps/details?id=com.isleestudio.maxout&hl=ja&referrer=utm_source%3Dsite%26utm_medium%3Dmaxout-odds-bar%26utm_campaign%3Dja" rel="noopener">▶ Google Play で手に入れよう</a><span>Android 無料 · 広告とアプリ内課金あり</span></div>
+<style>
+.oc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:8px 0 14px}
+.oc label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted)}
+.oc input{font:inherit;font-size:18px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:#0e0c14;color:var(--text);width:100%;box-sizing:border-box}
+.obig{text-align:center;margin:6px 0}.obig b{display:block;font-size:46px;color:var(--gold);line-height:1.1}.obig span{color:var(--muted);font-size:14px}
+.oneed{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}.oneed div{background:#0e0c14;border:1px solid var(--line);border-radius:10px;padding:8px;text-align:center}.oneed span{display:block;font-size:12px;color:var(--muted)}.oneed b{font-size:20px}
+#ocurve{width:100%;height:auto;background:#0e0c14;border:1px solid var(--line);border-radius:10px}
+.onote{color:var(--muted);font-size:13px;min-height:1.2em}
+td.hot{color:var(--gold);font-weight:700}
+</style>
+<main><div class="wrap">
+<h1>ガチャ確率計算機</h1><p class="lead">1%のガチャを100回引いても100%ではなく63.4%。排出率と回数を入れると、天井あり・なしの本当の確率がわかります。</p>
+<section class="sim" id="odds">
+  <div class="oc">
+    <label>1回の確率 (%)<input id="op" type="number" inputmode="decimal" min="0.0001" max="100" step="any" value="1"></label>
+    <label>引く回数<input id="on" type="number" inputmode="numeric" min="1" max="100000" step="1" value="100"></label>
+    <label>欲しい個数<input id="ok" type="number" inputmode="numeric" min="1" max="1000" step="1" value="1"></label>
+    <label>天井（何回目で確定、0 = なし）<input id="oc" type="number" inputmode="numeric" min="0" max="100000" step="1" value="0"></label>
+  </div>
+  <div class="obig"><b id="oP">63.4%</b><span>当たる確率</span></div>
+  <p class="onote" id="onote"></p>
+  <div class="stats"><div><span>平均で出る個数</span><b id="oE">1</b></div></div>
+  <h3>この確率に必要な回数</h3>
+  <div class="oneed"><div><span>50%</span><b id="o50">69回</b></div><div><span>90%</span><b id="o90">230回</b></div><div><span>99%</span><b id="o99">459回</b></div></div>
+  <h3>回数ごとの確率</h3>
+  <svg id="ocurve" viewBox="0 0 600 220" role="img" aria-label="回数ごとの確率"></svg>
+</section>
+<section><h2>1回以上当たる確率の表</h2><p>行は1回の確率、列は引く回数。毎回独立した試行として計算。</p><div class="tw"><table><thead><tr><th>確率</th><th>10回</th><th>30回</th><th>50回</th><th>100回</th><th>200回</th><th>300回</th></tr></thead><tbody><tr><td>10%</td><td>65.1%</td><td>95.8%</td><td>99.5%</td><td>>99.9%</td><td>>99.9%</td><td>>99.9%</td></tr><tr><td>5%</td><td>40.1%</td><td>78.5%</td><td>92.3%</td><td>99.4%</td><td>>99.9%</td><td>>99.9%</td></tr><tr><td>3%</td><td>26.3%</td><td>59.9%</td><td>78.2%</td><td>95.2%</td><td>99.8%</td><td>>99.9%</td></tr><tr><td>1%</td><td>9.6%</td><td>26.0%</td><td>39.5%</td><td class=hot>63.4%</td><td>86.6%</td><td>95.1%</td></tr><tr><td>0.5%</td><td>4.9%</td><td>14.0%</td><td>22.2%</td><td>39.4%</td><td>63.3%</td><td>77.8%</td></tr><tr><td>0.1%</td><td>1.0%</td><td>3.0%</td><td>4.9%</td><td>9.5%</td><td>18.1%</td><td>25.9%</td></tr></tbody></table></div></section>
+<section><h2>1%を100回引いても63.4%なのはなぜ</h2><p>1回で外れる確率は99%。100回続けて外れる確率は0.99を100回かけて 0.99^100 ≈ 0.366。これが1回も出ない確率なので、1回以上当たる確率は 1 − 0.99^100 ≈ 63.4%。</p><p>式は 確率 = 1 − (1 − p)^n（p = 1回の確率、n = 回数）。</p><p>平均は 1 ÷ p = 100回ですが、100回引いても3人に1人ほどは当たりません。50%には69回、90%には230回、99%には459回必要です。</p><p>たくさん外れても次の確率は上がりません。99回外れた後の1回もやはり1%。これを変えるのは天井だけです。</p></section>
+<section><h2>天井があると何が変わる</h2><p>天井は決まった回数で確定にする仕組みで、どんなに運が悪くても終わりがあります。私が作ったゲーム MAXOUT の装備ボックスはレジェンドの確率が上と同じ1%で、100個目ごとにレジェンド確定。天井がなければ100個開けてもレジェンドが出る確率は63.4%ですが、天井があるので100%。10連にはレア以上も必ず1つ入っています。</p><p><a href="https://dldlstjq1212-spec.github.io/maxout/ja/box-simulator/">MAXOUT のガチャシミュレーターを試す ▶</a></p></section>
+<section><h2>よくある質問</h2><details><summary>1%のガチャを100回引けば必ず当たる？</summary><p>いいえ。1 − 0.99^100 ≈ 63.4%。3人に1人ほどは100回引いても当たりません。</p></details><details><summary>1%は何回引けばいい？</summary><p>50%なら69回、90%なら230回、99%なら459回。</p></details><details><summary>たくさん外れると次の確率は上がる？</summary><p>いいえ。天井がなければ毎回同じ確率の独立試行です。</p></details></section>
+<section class="cta"><img src="https://dldlstjq1212-spec.github.io/maxout/assets/icon-192.webp" alt="MAXOUT" width="96" height="96" loading="lazy"><div><h2>天井のあるガチャを遊ぶなら</h2><p>MAXOUT は Android の無料放置RPG。装備ボックスはショップに確率が表示され、100個目ごとにレジェンド確定。広告とアプリ内課金（任意）があります。</p><a class="play" href="https://play.google.com/store/apps/details?id=com.isleestudio.maxout&hl=ja&referrer=utm_source%3Dsite%26utm_medium%3Dmaxout-odds-cta%26utm_campaign%3Dja" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19l17-9.5z"/></svg>Google Play で手に入れよう</a></div></section></div></main>
+<script>window.OD={"times": "回", "pity_on": "天井があれば{c}回目までに必ず出るので、{n}回以上なら100%。", "pity_k": "天井は1個欲しいときだけ計算します。"};</script><script src="https://dldlstjq1212-spec.github.io/maxout/assets/odds.js?v=2026-12-15" defer></script>
+<footer><div class="wrap"><p>韓国の個人開発者 islee studio が作りました。 <a href="https://dldlstjq1212-spec.github.io/">スタジオ・お問い合わせ</a> · <a href="https://dldlstjq1212-spec.github.io/privacy.html">プライバシーポリシー</a></p><p class="small">Google Play および Google Play ロゴは Google LLC の商標です。</p></div></footer>
+</body>
+</html>
