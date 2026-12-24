@@ -5,5 +5,6 @@
 - [Game page](https://dldlstjq1212-spec.github.io/luciddreamhero/) ([Korean](https://dldlstjq1212-spec.github.io/luciddreamhero/ko/), [Japanese](https://dldlstjq1212-spec.github.io/luciddreamhero/ja/))
 - [Google Play](https://play.google.com/store/apps/details?id=com.isleestudio.luciddreamhero)
 - [Sleep Till 7](https://dldlstjq1212-spec.github.io/luciddreamhero/sleep-till-7/): free two-minute browser survivor game with the same characters, a boss every in-game hour from 12 AM to 7 AM, phone and PC, no sign-up ([Korean](https://dldlstjq1212-spec.github.io/luciddreamhero/ko/sleep-till-7/), [Japanese](https://dldlstjq1212-spec.github.io/luciddreamhero/ja/sleep-till-7/))
+- [Which nightmare boss lives rent-free in your head?](https://dldlstjq1212-spec.github.io/luciddreamhero/boss-test/): free one-minute personality quiz just for fun, nine questions and twelve results that are all bosses in the game, seven languages, no sign-up ([Korean](https://dldlstjq1212-spec.github.io/luciddreamhero/ko/boss-test/), [Japanese](https://dldlstjq1212-spec.github.io/luciddreamhero/ja/boss-test/))
 - [Trailer](https://www.youtube.com/watch?v=0IXROveMxdY)
 - [Press images](https://dldlstjq1212-spec.github.io/luciddreamhero/#press)
