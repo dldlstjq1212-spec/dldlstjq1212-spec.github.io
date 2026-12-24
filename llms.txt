@@ -2,7 +2,7 @@
 
 > islee studio (hro_studio on Google Play) makes small Android games, plus free tools and puzzles that run in the browser without an account. Based in South Korea. Contact: islee.studio@gmail.com
 
-All five games are free on Google Play, with ads and optional purchases. They are Android only. The browser pages below work on any device.
+All six games are free on Google Play, with ads and optional purchases. They are Android only. The browser pages below work on any device.
 
 ## Games
 
@@ -11,6 +11,7 @@ All five games are free on Google Play, with ads and optional purchases. They ar
 - [Gravoku: Gravity Block Puzzle](https://dldlstjq1212-spec.github.io/gravoku/): An 8x8 block puzzle where you can tilt the whole board and let every block fall. Summary for AI tools: https://dldlstjq1212-spec.github.io/gravoku/llms.txt
 - [MAXOUT: Idle RPG Squad](https://dldlstjq1212-spec.github.io/maxout/): An idle RPG. A five-hero squad auto-battles through endless rift stages and bosses; collect and upgrade gear, and the squad keeps fighting while the game is closed. Includes optional random gear boxes with drop rates shown in the shop. Summary for AI tools: https://dldlstjq1212-spec.github.io/maxout/llms.txt
 - [Sunset Chef: Food Cooking Game](https://play.google.com/store/apps/details?id=com.isleestudio.sunsetchef): A time-management cooking game on a seaside terrace at sunset. Grill steaks, add salad or sauce, pour lemonade and serve guests before they lose patience; upgrade and decorate the restaurant.
+- [Lucid Dream Hero: Action RPG](https://dldlstjq1212-spec.github.io/luciddreamhero/): A one-thumb offline action RPG set in a dream. 30 islands and 30 bosses based on everyday annoyances (Monday Morning, Endless Meeting, The 3 A.M. Mosquito); every attack is marked on the ground so you can dodge it. Includes optional random gear boxes with odds shown in the game. Summary for AI tools: https://dldlstjq1212-spec.github.io/luciddreamhero/llms.txt
 
 ## Free in the browser
 
@@ -25,6 +26,7 @@ All five games are free on Google Play, with ads and optional purchases. They ar
 - [Daily tilt puzzle](https://dldlstjq1212-spec.github.io/gravoku/): clear the gems with one tilt
 - [Gear enhancement simulator](https://dldlstjq1212-spec.github.io/maxout/enhance-simulator/): idle RPG upgrade rates from +0 to +20, with pity bonus and protection scrolls
 - [Gear box simulator](https://dldlstjq1212-spec.github.io/maxout/box-simulator/): open gear boxes with the real MAXOUT grade rates
+- [Sleep Till 7](https://dldlstjq1212-spec.github.io/luciddreamhero/sleep-till-7/): a two-minute survivor game with a boss every in-game hour from 12 AM to 7 AM
 
 ## Optional
 

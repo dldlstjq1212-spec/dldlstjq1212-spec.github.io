@@ -4,3 +4,4 @@ Sitemap: https://dldlstjq1212-spec.github.io/pawlings/sitemap.xml
 Sitemap: https://dldlstjq1212-spec.github.io/tidyhaven/sitemap.xml
 Sitemap: https://dldlstjq1212-spec.github.io/gravoku/sitemap.xml
 Sitemap: https://dldlstjq1212-spec.github.io/maxout/sitemap.xml
+Sitemap: https://dldlstjq1212-spec.github.io/luciddreamhero/sitemap.xml

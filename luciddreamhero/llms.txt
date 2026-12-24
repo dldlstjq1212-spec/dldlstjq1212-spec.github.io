@@ -1,0 +1,9 @@
+# Lucid Dream Hero: Action RPG
+
+> A free offline action RPG for Android by islee studio (one developer, South Korea), released on December 22, 2026. The player drags with one thumb to move and dodge while up to four weapons strike on their own. 30 dream islands, 30 bosses based on everyday annoyances (Monday Morning, Endless Meeting, The 3 A.M. Mosquito, Empty Bank Account), 150 kinds of nightmares, more than 90 pieces of gear, 76 languages. Ads and optional in-app purchases, including random gear boxes with odds shown in the game. It does not play itself.
+
+- [Game page](https://dldlstjq1212-spec.github.io/luciddreamhero/) ([Korean](https://dldlstjq1212-spec.github.io/luciddreamhero/ko/), [Japanese](https://dldlstjq1212-spec.github.io/luciddreamhero/ja/))
+- [Google Play](https://play.google.com/store/apps/details?id=com.isleestudio.luciddreamhero)
+- [Sleep Till 7](https://dldlstjq1212-spec.github.io/luciddreamhero/sleep-till-7/): free two-minute browser survivor game with the same characters, a boss every in-game hour from 12 AM to 7 AM, phone and PC, no sign-up ([Korean](https://dldlstjq1212-spec.github.io/luciddreamhero/ko/sleep-till-7/), [Japanese](https://dldlstjq1212-spec.github.io/luciddreamhero/ja/sleep-till-7/))
+- [Trailer](https://www.youtube.com/watch?v=0IXROveMxdY)
+- [Press images](https://dldlstjq1212-spec.github.io/luciddreamhero/#press)
