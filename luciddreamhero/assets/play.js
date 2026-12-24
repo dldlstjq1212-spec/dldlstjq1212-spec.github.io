@@ -106,7 +106,7 @@ function size() {
 new ResizeObserver(size).observe(root); size();
 
 // ---------- 상태 ----------
-let S = null, mode = 'title', shake = 0, stop = 0, input = { x: 0, z: 0 }, joy = null, keys = {}, bot = false;
+let S = null, mode = 'title', shake = 0, stop = 0, input = { x: 0, z: 0 }, joy = null, keys = {}, bot = false; const dn = {}, up1 = {}, OPP = { KeyA: 'KeyD', KeyD: 'KeyA', KeyW: 'KeyS', KeyS: 'KeyW', ArrowLeft: 'ArrowRight', ArrowRight: 'ArrowLeft', ArrowUp: 'ArrowDown', ArrowDown: 'ArrowUp' }, PC = matchMedia('(hover:hover) and (pointer:fine)').matches;
 function fresh() {
   return { t: 0, hour: 0, x: 0, z: 90, hp: 100, max: 100, lv: 1, xp: 0, need: 5, face: 1, inv: 0, walk: 0, w: { pillow: 1 }, cd: {}, saw: 0, gauge: 0, lucid: 0, lucidT: 0, kills: 0, foes: [], shots: [], haz: [], parts: [], nums: [], shards: [], fx: [], spawn: .4, boss: 0, by: null, cx: 0, cz: 0, slow: 0, owed: 0, flash: 0, hurtT: 0, won: false, moved: 0 };
 }
@@ -326,7 +326,7 @@ function hud(dt) {
   set('hp', Math.ceil(S.hp) + '/' + S.max, v => { ui.hp.style.width = S.hp / S.max * 100 + '%'; ui.hpT.textContent = Math.ceil(S.hp); }); set('xp', Math.round(S.xp / S.need * 100), v => ui.xp.style.width = Math.min(100, v) + '%');
   const b = S.foes.filter(f => f.boss).pop(); set('bb', b ? b.k : '', v => { ui.bb.hidden = !v; if (v) ui.bbN.textContent = C.names[v]; }); if (b) set('bbI', Math.round(b.hp / b.max * 200), v => ui.bbI.style.width = Math.max(0, v / 2) + '%');
   set('luc', S.lucid > 0 ? 'on' : S.gauge >= 1 ? 'go' : Math.round(S.gauge * 50), v => { ui.luc.classList.toggle('go', v === 'go'); ui.luc.classList.toggle('on', v === 'on'); ui.luc.disabled = v !== 'go'; ui.luc.style.setProperty('--p', (v === 'on' || v === 'go' ? 100 : v * 2) + '%'); });
-  if (banT > 0 && (banT -= dt) <= 0) ui.ban.className = 's7ban'; set('hint', S.moved < 1.2 && S.t < 9, v => ui.hint.hidden = !v);
+  if (banT > 0 && (banT -= dt) <= 0) ui.ban.className = 's7ban'; set('hint', S.moved < 1.2 && S.t < (PC ? 14 : 9), v => { ui.hint.hidden = !v; if (v && PC) ui.hint.textContent = T.hold; });
 }
 function weaponsRow() { ui.wp.innerHTML = ''; for (const k of ['moon', 'bow', 'saw', 'star', 'ham', 'boot']) if (S.w[k]) { const d = document.createElement('div'); stamp(d, ICON[k], 30); d.appendChild(Object.assign(document.createElement('i'), { textContent: S.w[k] })); ui.wp.appendChild(d); } }
 function offer() {
@@ -367,10 +367,11 @@ cv.addEventListener('pointermove', e => { if (!joy || joy.id !== e.pointerId) re
 const up = e => { if (joy && joy.id === e.pointerId) { joy = null; input.x = input.z = 0; } }; cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up); cv.addEventListener('contextmenu', e => e.preventDefault());
 addEventListener('keydown', e => {
   if (e.target && /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return; const move = /^(Arrow|Key[WASD]$)/.test(e.code);
-  if (mode === 'run' && (move || e.code === 'Space')) e.preventDefault(); if (move) keys[e.code] = true; if (e.repeat) return;
+  if (mode === 'run' && (move || e.code === 'Space')) e.preventDefault(); if (move) { keys[e.code] = true; up1[e.code] = false; if (!e.repeat) { dn[e.code] = performance.now(); const o = OPP[e.code]; if (up1[o]) keys[o] = up1[o] = false; } } if (e.repeat) return;
   if (e.code === 'Space' && mode === 'run') lucidOn(); if (mode === 'cards' && /^(Digit|Numpad)[123]$/.test(e.code)) { const b = ui.row.children[+e.code.slice(-1) - 1]; if (b) b.click(); } if (e.code === 'Escape' || e.code === 'KeyP') pause(mode === 'run');
 });
-addEventListener('keyup', e => { keys[e.code] = false; }); addEventListener('blur', () => { keys = {}; }); document.addEventListener('visibilitychange', () => { if (document.hidden) pause(true); });
+// 톡 눌렀다 떼도 한 걸음(0.17초)은 간다. 그사이 반대쪽을 누르면 바로 멈춘다
+addEventListener('keyup', e => { const c = e.code, t = dn[c], left = 170 - (performance.now() - t); if (left > 0) { up1[c] = true; setTimeout(() => { if (dn[c] === t && up1[c]) keys[c] = up1[c] = false; }, left); } else keys[c] = false; }); addEventListener('blur', () => { keys = {}; }); document.addEventListener('visibilitychange', () => { if (document.hidden) pause(true); });
 $('#s7go').onclick = $('#s7again').onclick = begin; $('#s7share').onclick = share; $('#s7res').onclick = () => pause(false); $('#s7pse').onclick = () => pause(mode === 'run'); ui.luc.onclick = lucidOn; ui.snd.onclick = () => { mute = !mute; store.set('s7mute', mute ? '1' : '0'); audio(); if (out) out.gain.value = mute ? 0 : .5; sndIcon(); }; sndIcon();
 
 // ---------- 되풀이 ----------
