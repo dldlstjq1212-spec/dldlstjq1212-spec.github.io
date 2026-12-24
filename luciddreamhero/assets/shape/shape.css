@@ -1,0 +1,79 @@
+/* 브라우저 게임 "이 악몽의 이름은?" (site.css 뒤에 붙는다) */
+@font-face{font-family:"NT";src:url(n-latin.woff2) format("woff2");font-display:swap;unicode-range:U+0020-024F,U+2013-2026}
+@font-face{font-family:"NTk";src:url(n-ko.woff2) format("woff2");font-display:swap;unicode-range:U+0020-007E,U+00B7,U+2018-2026,U+3130-318F,U+AC00-D7AF}
+@font-face{font-family:"NTj";src:url(n-ja.woff2) format("woff2");font-display:swap;unicode-range:U+0020-007E,U+2026,U+3000-30FF,U+4E00-9FFF,U+FF00-FFEF}
+@font-face{font-family:"NTt";src:url(n-tw.woff2) format("woff2");font-display:swap;unicode-range:U+0020-007E,U+2026,U+3000-30FF,U+4E00-9FFF,U+FF00-FFEF}
+.nt{--head:"NT",system-ui,sans-serif;--ink:#2a1257;--ok:#2fc08b;--mid:#ffc93b;--far:#ff8a3d;--no:#5a4a96;position:relative;display:grid;gap:14px;padding:14px;color:#fff;background:radial-gradient(120% 90% at 50% 0,#4a2bb0,#2a1874 46%,#170e42)}
+.nt[lang=ko]{--head:"NTk","Malgun Gothic",sans-serif;word-break:keep-all}
+.nt[lang=ja]{--head:"NTj","Hiragino Sans",sans-serif;line-break:strict;word-break:auto-phrase}
+.nt[lang=zh-TW]{--head:"NTt","PingFang TC","Microsoft JhengHei",sans-serif;line-break:strict}
+.nt h1,.nt h2{font-family:var(--head);font-weight:400;margin:0;text-wrap:balance}
+.nt button,.nt select{font-family:inherit;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.nt p{margin:0}
+
+/* 모눈종이: 악몽이 그려지는 자리 */
+.ntpaper{position:relative;overflow:hidden;min-height:0;border:4px solid var(--line);border-radius:26px;box-shadow:0 7px 0 rgba(18,10,53,.55);background:#f6f1ff;background-image:linear-gradient(#cbbcf2 1.5px,transparent 1.5px),linear-gradient(90deg,#cbbcf2 1.5px,transparent 1.5px),linear-gradient(#e2d8fa 1px,transparent 1px),linear-gradient(90deg,#e2d8fa 1px,transparent 1px);background-size:100px 100px,100px 100px,20px 20px,20px 20px;background-position:-1.5px 30px,30px -1.5px,-1px 10px,10px -1px}
+.ntpaper canvas{position:absolute;inset:0;width:100%;height:100%}
+.ntcount{position:absolute;left:16px;top:22px;color:#5b43a8;font:700 16px/1 var(--body)}.ntcount b{font:400 34px/1 var(--head);color:var(--ink)}
+.ntpts{position:absolute;right:16px;top:22px;font:400 34px/1 var(--head);color:var(--ink)}
+.ntkind{position:absolute;left:16px;bottom:12px;color:#7a62c4;font:700 15px/1.2 ui-monospace,Consolas,monospace}
+.ntgauge{position:absolute;inset:0 0 auto;height:11px;background:#d9cdfa;border-bottom:3px solid var(--line)}.ntgauge i{display:block;height:100%;background:linear-gradient(90deg,var(--far) 0 33%,var(--mid) 33% 67%,var(--ok) 67%);background-size:100% 100%;transform-origin:0 50%;transition:transform .2s linear}
+
+/* 첫 화면 */
+.nt.start{align-content:safe center;justify-items:center;text-align:center}
+.start .ntpaper{width:min(100%,430px);height:min(38vh,330px)}
+.ntintro{max-width:520px}.nt h1{font-size:clamp(35px,10vw,58px);line-height:1.08;text-shadow:0 4px 0 var(--line),0 0 14px var(--line)}
+.ntlead{margin:10px 0 18px!important;font-size:17px;line-height:1.5;color:#e8e0ff;text-wrap:pretty}
+.ntbtns{display:grid;gap:12px;justify-items:center}.ntbtns .btn{width:min(100%,340px);font:400 23px/1.2 var(--head);padding:14px 20px}.ntbtns small{margin-left:2px;font-size:.72em;opacity:.72}.ntbtns .btn.alt{font-size:19px;padding:11px 20px}
+.ntrow{font-family:"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif;letter-spacing:.08em}
+.ntsub{min-height:26px;margin-top:12px!important;color:var(--soft);font-size:16px}.ntsub b{color:var(--gold);font:400 21px/1 var(--head)}
+.nttools{display:flex;gap:8px;justify-content:center;align-items:center;margin-top:6px}
+.ntlang{padding:8px 12px;border:2px solid rgba(203,189,245,.4);border-radius:12px;background:rgba(21,13,61,.6);color:#fff;font-size:15px;font-weight:600}
+.ntmute{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:14px;background:rgba(18,10,53,.45);color:#fff;cursor:pointer}
+
+/* 맞히기 */
+.nt.play{grid-template-rows:auto minmax(0,1fr) auto;cursor:default}.play.over{cursor:pointer}
+.ntbar{display:flex;align-items:center;gap:12px;height:44px}
+.ntdots{display:flex;gap:7px;flex:1}.ntdots i{width:19px;height:19px;border:3px solid var(--line);border-radius:6px;background:rgba(203,189,245,.28)}.ntdots .now{background:#fff;transform:rotate(45deg) scale(.92)}.ntdots .g0{background:var(--ok)}.ntdots .g1{background:var(--mid)}.ntdots .g2{background:var(--far)}.ntdots .g3{background:#1a1040}
+.ntsum{font:400 32px/1 var(--head);color:var(--gold);text-shadow:0 3px 0 var(--line)}
+.ntans{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ntans button{position:relative;display:grid;place-items:center;min-height:74px;padding:9px 12px;border:3px solid var(--line);border-radius:18px;background:#fbf8ff;color:var(--ink);font:400 clamp(17px,4.7vw,21px)/1.18 var(--head);text-wrap:balance;overflow-wrap:break-word;cursor:pointer;box-shadow:0 4px 0 var(--line)}
+.ntans kbd{display:none}
+@media (hover:hover) and (pointer:fine){.ntans button:not(:disabled):hover{background:#ffe9a8}.ntans button{padding:9px 34px}.ntans kbd{display:block;position:absolute;left:10px;top:8px;width:22px;height:22px;border-radius:7px;background:#ddd0fb;color:#5b43a8;font:800 13px/22px var(--body)}}
+.ntans button:active{transform:translateY(3px);box-shadow:0 1px 0 var(--line)}
+.ntans .ok{background:var(--ok)!important;color:#05281b}.ntans .no{background:#ff5a78!important;color:#fff;animation:ntno .3s}.ntans .off{opacity:.42}
+@keyframes ntno{25%{transform:translateX(-7px)}60%{transform:translateX(6px)}}
+.ntname{position:absolute;inset:auto 0 0;padding:40px 14px 13px;text-align:center;background:linear-gradient(180deg,rgba(42,24,116,0),rgba(42,24,116,.9) 42%);animation:ntup .3s cubic-bezier(.2,1.4,.4,1) both}
+.ntname h2{font-size:clamp(27px,7.6vw,44px);line-height:1.05;color:var(--gold);text-shadow:0 4px 0 var(--line),0 0 3px var(--line),0 0 3px var(--line),0 0 12px var(--line)}.ntname p{margin-top:5px;font-size:16px;font-weight:700;color:#fff}
+.over .ntpts{visibility:hidden}.ntplus{position:absolute;right:16px;top:20px;font:400 40px/1 var(--head);color:#128a5d;animation:ntin .3s .1s both}
+@keyframes ntup{from{transform:translateY(40px);opacity:0}}@keyframes ntin{from{opacity:0;scale:.5}}
+.shake .ntpaper{animation:ntshake .1s 5 alternate}@keyframes ntshake{from{transform:translate(-5px,2px) rotate(-.7deg)}to{transform:translate(5px,-2px) rotate(.7deg)}}
+
+/* 끝 */
+.nt.end{align-content:start;justify-items:center;text-align:center;gap:18px;padding-top:26px}
+.ntcard{width:min(100%,440px)}.end .ntrow{font-size:clamp(24px,7.4vw,34px);line-height:1.3}
+.nttotal{font-size:clamp(66px,20vw,104px)!important;line-height:1!important;color:var(--gold);text-shadow:0 6px 0 var(--line),0 0 18px var(--line);font-variant-numeric:tabular-nums}
+.ntrank{font:400 clamp(23px,6.4vw,30px)/1.2 var(--head)}.end .ntbtns{margin-top:12px}
+.ntgrid{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;width:min(100%,900px)}
+.ntgrid figure{display:flex;flex-direction:column;width:calc(25% - 7px);max-width:150px;margin:0;border:3px solid var(--line);border-radius:16px;background:#f6f1ff;color:var(--ink);overflow:hidden}.ntgrid figure:after{content:"";height:8px;background:#1a1040}
+.ntgrid img{width:100%;height:84px;object-fit:contain;padding:5px 5px 0}.ntgrid figcaption{display:grid;grid-template-columns:minmax(0,1fr);gap:3px;flex:1;align-content:space-between;padding:4px 5px 7px;font-size:13px;line-height:1.2}.ntgrid b{font:400 14.5px/1.15 var(--head);word-break:normal;overflow-wrap:anywhere;hyphens:auto}.nt[lang=ko] .ntgrid b{word-break:keep-all}.ntgrid span{color:#6a54b5;font-weight:700}
+.ntgrid .g0:after{background:var(--ok)}.ntgrid .g1:after{background:var(--mid)}.ntgrid .g2:after{background:var(--far)}.ntgrid .g3 img{filter:grayscale(1);opacity:.55}
+.ntcta{width:min(100%,560px);padding:18px 18px 16px;border:4px solid var(--line);border-radius:24px;background:linear-gradient(135deg,#5b35d6,#a846c4)}.ntcta p{margin:0 0 14px;font-size:16.5px;line-height:1.5;text-wrap:pretty}.ntcta .btn{width:min(100%,380px);font:400 21px/1.2 var(--head)}.ntcta small{display:block;margin-top:11px;font-size:13.5px;color:#efe6ff}
+
+/* 긴 낱말이 많은 독일어는 폰에서 세 칸 */
+@media (max-width:779px){.nt[lang=de] .ntgrid figure{width:calc(33.3% - 7px)}.nt[lang=de] .ntgrid b{font-size:13px}}
+/* 넓은 화면: 왼쪽에 종이, 오른쪽에 이름 */
+@media (min-width:780px) and (min-height:480px){
+.nt{padding:20px 24px}
+.nt.start{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:34px;align-items:center;max-width:1180px;margin:0 auto}.start .ntpaper{width:100%;height:min(74vh,520px)}.start .ntintro{text-align:left}.start .ntbtns{justify-items:start}.start .nttools{justify-content:flex-start}.nt h1{font-size:clamp(44px,5.4vw,66px)}
+.nt.play{grid-template-columns:minmax(0,1fr) minmax(250px,31%);grid-template-rows:auto minmax(0,1fr);gap:14px 20px}.ntbar{grid-column:1/-1}.ntans{grid-template-columns:1fr;align-content:center;gap:14px}.ntans button{min-height:88px;font-size:24px}.ntname h2{font-size:46px}.ntcount b,.ntpts{font-size:44px}.ntplus{font-size:52px}
+.ntgrid figure{width:calc(14.28% - 8px)}
+}
+/* 우리 사이트의 쪽 안 */
+.ntwrap .nt{min-height:calc(100svh - 128px)}.ntwrap .nt.play{height:calc(100svh - 128px);min-height:540px}
+@media (min-width:761px){.ntwrap{max-width:1080px;margin:0 auto;padding:18px 18px 0}.ntwrap .nt{min-height:min(80vh,700px);border:4px solid var(--line);border-radius:28px}.ntwrap .nt.play{height:min(80vh,700px)}}
+/* 게임 모음 사이트의 창 안 */
+.ntemb,.ntemb body{height:100%;margin:0;background:#170e42;overflow:hidden}.ntemb .nt{height:100%;overflow-y:auto;border:0;border-radius:0;max-width:none}
+@media (max-height:680px) and (max-width:779px){.start .ntpaper{height:27vh}.ntlead{margin:7px 0 12px!important;font-size:16px;line-height:1.4}.ntsub:empty{display:none}}
+@media (max-height:560px) and (max-width:779px){.start .ntpaper{display:none}.ntans button{min-height:54px}}
+@media (prefers-reduced-motion:reduce){.nt *{animation:none!important;transition:none!important}}
