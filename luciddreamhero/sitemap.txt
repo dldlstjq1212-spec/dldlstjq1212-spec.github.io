@@ -82,6 +82,11 @@ https://dldlstjq1212-spec.github.io/luciddreamhero/ko/baku/
 https://dldlstjq1212-spec.github.io/luciddreamhero/first-dream/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ja/first-dream/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ko/first-dream/
+https://dldlstjq1212-spec.github.io/luciddreamhero/perler-bead-patterns/
+https://dldlstjq1212-spec.github.io/luciddreamhero/ko/perler-bead-patterns/
+https://dldlstjq1212-spec.github.io/luciddreamhero/ja/perler-bead-patterns/
+https://dldlstjq1212-spec.github.io/luciddreamhero/es/perler-bead-patterns/
+https://dldlstjq1212-spec.github.io/luciddreamhero/de/perler-bead-patterns/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ko/videos/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ko/videos/review/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ko/videos/devlog/
