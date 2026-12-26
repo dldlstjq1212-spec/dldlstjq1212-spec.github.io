@@ -1,0 +1,8 @@
+:root{--night:#150d3d;--deep:#1e1357;--panel:#2f1e7c;--line:#120a35;--soft:#cbbdf5;--text:#fbf8ff;--gold:#ffc93b;--gold2:#ff9426;--pink:#ff7fb4;--head:"S7","S7k","S7j","Apple SD Gothic Neo","Malgun Gothic","Hiragino Sans",system-ui,sans-serif;--body:system-ui,-apple-system,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic","Hiragino Sans","Noto Sans JP",sans-serif}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;background:var(--night)}
+body{margin:0;color:var(--text);font:17px/1.65 var(--body);background:linear-gradient(180deg,#1b1150 0,#2a1874 900px,#1b1150 2200px,var(--night));overflow-x:hidden}
+a{color:var(--gold)}img{max-width:100%;height:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 24px;border-radius:18px;border:3px solid var(--line);background:linear-gradient(180deg,#ffe07a,var(--gold) 45%,var(--gold2));color:#2a1257;font:800 18px/1.25 var(--body);text-decoration:none;cursor:pointer;box-shadow:0 5px 0 var(--line);text-align:center}
+.btn:hover{filter:brightness(1.06)}.btn:active{transform:translateY(3px);box-shadow:0 2px 0 var(--line)}.btn.alt{background:linear-gradient(180deg,#9a7bff,#6a45e0);color:#fff}.btn svg{flex:none}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
