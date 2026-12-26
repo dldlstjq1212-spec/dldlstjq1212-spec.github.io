@@ -1,7 +1,3 @@
-https://dldlstjq1212-spec.github.io/luciddreamhero/bosses/
-https://dldlstjq1212-spec.github.io/luciddreamhero/ko/bosses/
-https://dldlstjq1212-spec.github.io/luciddreamhero/ja/bosses/
-https://dldlstjq1212-spec.github.io/luciddreamhero/zh-TW/bosses/
 https://dldlstjq1212-spec.github.io/luciddreamhero/meeting-cost/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ko/meeting-cost/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ja/meeting-cost/
@@ -95,6 +91,18 @@ https://dldlstjq1212-spec.github.io/luciddreamhero/es/monster-coloring-pages/
 https://dldlstjq1212-spec.github.io/luciddreamhero/pt-br/monster-coloring-pages/
 https://dldlstjq1212-spec.github.io/luciddreamhero/de/monster-coloring-pages/
 https://dldlstjq1212-spec.github.io/luciddreamhero/fr/monster-coloring-pages/
+https://dldlstjq1212-spec.github.io/luciddreamhero/bosses/
+https://dldlstjq1212-spec.github.io/luciddreamhero/ko/bosses/
+https://dldlstjq1212-spec.github.io/luciddreamhero/ja/bosses/
+https://dldlstjq1212-spec.github.io/luciddreamhero/zh-TW/bosses/
+https://dldlstjq1212-spec.github.io/luciddreamhero/monster-calendar-2027/
+https://dldlstjq1212-spec.github.io/luciddreamhero/ko/monster-calendar-2027/
+https://dldlstjq1212-spec.github.io/luciddreamhero/ja/monster-calendar-2027/
+https://dldlstjq1212-spec.github.io/luciddreamhero/zh-TW/monster-calendar-2027/
+https://dldlstjq1212-spec.github.io/luciddreamhero/es/monster-calendar-2027/
+https://dldlstjq1212-spec.github.io/luciddreamhero/pt-br/monster-calendar-2027/
+https://dldlstjq1212-spec.github.io/luciddreamhero/de/monster-calendar-2027/
+https://dldlstjq1212-spec.github.io/luciddreamhero/fr/monster-calendar-2027/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ko/videos/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ko/videos/review/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ko/videos/devlog/
