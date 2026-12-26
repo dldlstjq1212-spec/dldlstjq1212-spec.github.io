@@ -28,6 +28,7 @@ All six games are free on Google Play, with ads and optional purchases. They are
 - [Gear box simulator](https://dldlstjq1212-spec.github.io/maxout/box-simulator/): open gear boxes with the real MAXOUT grade rates
 - [Sleep Till 7](https://dldlstjq1212-spec.github.io/luciddreamhero/sleep-till-7/): a two-minute survivor game with a boss every in-game hour from 12 AM to 7 AM
 - [Name That Nightmare](https://dldlstjq1212-spec.github.io/luciddreamhero/name-that-nightmare/): a daily guessing game where a boss is built one shape at a time and you name it before it is finished, seven new ones every day, nine languages
+- [Meeting Cost Calculator](https://dldlstjq1212-spec.github.io/luciddreamhero/meeting-cost/): a free live meeting cost counter (people x hourly pay x time) that ends with a shareable receipt; no sign-up, nothing is sent anywhere; English, Korean, Japanese, Traditional Chinese
 
 ## Optional
 
