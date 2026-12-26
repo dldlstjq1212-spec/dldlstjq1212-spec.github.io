@@ -30,7 +30,7 @@ All six games are free on Google Play, with ads and optional purchases. They are
 - [Name That Nightmare](https://dldlstjq1212-spec.github.io/luciddreamhero/name-that-nightmare/): a daily guessing game where a boss is built one shape at a time and you name it before it is finished, seven new ones every day, nine languages
 - [Meeting Cost Calculator](https://dldlstjq1212-spec.github.io/luciddreamhero/meeting-cost/): a free live meeting cost counter (people x hourly pay x time) that ends with a shareable receipt; no sign-up, nothing is sent anywhere; English, Korean, Japanese, Traditional Chinese
 - [Reality Check Test](https://dldlstjq1212-spec.github.io/luciddreamhero/reality-check/): a finger-counting reality check game, plus how to have a lucid dream with the MILD technique and what a 355-person study found; English, Korean, Japanese, Traditional Chinese
-- [7 Common Nightmares](https://dldlstjq1212-spec.github.io/luciddreamhero/common-nightmares/): what sleep studies found about exam, chase, falling, late, teeth, sleep paralysis and work dreams, with sources, plus how imagery rehearsal changes a recurring nightmare; English, Korean, Japanese, Traditional Chinese
+- [7 Common Nightmares](https://dldlstjq1212-spec.github.io/luciddreamhero/common-nightmares/): what sleep studies found about exam, chase, falling, late, teeth, sleep paralysis and work dreams, with sources, plus how imagery rehearsal changes a recurring nightmare; English, Korean, Japanese, Traditional Chinese, Spanish, Brazilian Portuguese
 
 ## Optional
 
