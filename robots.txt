@@ -6,3 +6,4 @@ Sitemap: https://dldlstjq1212-spec.github.io/gravoku/sitemap.xml
 Sitemap: https://dldlstjq1212-spec.github.io/maxout/sitemap.xml
 Sitemap: https://dldlstjq1212-spec.github.io/luciddreamhero/sitemap.xml
 Sitemap: https://dldlstjq1212-spec.github.io/luciddreamhero/videos-sitemap.xml
+Sitemap: https://dldlstjq1212-spec.github.io/luciddreamhero/sitemap.txt
