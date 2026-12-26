@@ -9,3 +9,4 @@
 - [Which nightmare boss lives rent-free in your head?](https://dldlstjq1212-spec.github.io/luciddreamhero/boss-test/): free one-minute personality quiz just for fun, nine questions and twelve results that are all bosses in the game, seven languages, no sign-up ([Korean](https://dldlstjq1212-spec.github.io/luciddreamhero/ko/boss-test/), [Japanese](https://dldlstjq1212-spec.github.io/luciddreamhero/ja/boss-test/))
 - [Trailer](https://www.youtube.com/watch?v=0IXROveMxdY)
 - [Press images](https://dldlstjq1212-spec.github.io/luciddreamhero/#press)
+- Videos made by the developer: [Korean](https://dldlstjq1212-spec.github.io/luciddreamhero/ko/videos/), [Traditional Chinese](https://dldlstjq1212-spec.github.io/luciddreamhero/zh-TW/videos/)
