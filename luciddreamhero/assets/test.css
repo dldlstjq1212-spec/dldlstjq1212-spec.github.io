@@ -1,9 +1,11 @@
 /* 유형 테스트 "내 머릿속에 사는 악몽 보스는?" (site.css 뒤에 붙는다) */
 @font-face{font-family:"BT";src:url(t-latin.woff2) format("woff2");font-display:swap;unicode-range:U+0020-024F,U+2013-2026}
+@font-face{font-family:"BTe";src:url(t-east.woff2) format("woff2");font-display:swap;unicode-range:U+0020-024F,U+0400-045F,U+2013-2026}
 @font-face{font-family:"BTk";src:url(t-ko.woff2) format("woff2");font-display:swap;unicode-range:U+0020-007E,U+00B7,U+2018-2026,U+3130-318F,U+AC00-D7AF}
 @font-face{font-family:"BTj";src:url(t-ja.woff2) format("woff2");font-display:swap;unicode-range:U+0020-007E,U+2026,U+3000-30FF,U+4E00-9FFF,U+FF00-FFEF}
 @font-face{font-family:"BTt";src:url(t-tw.woff2) format("woff2");font-display:swap;unicode-range:U+0020-007E,U+2026,U+3000-30FF,U+4E00-9FFF,U+FF00-FFEF}
 .bt,.btp,.btpic{--head:"BT",system-ui,sans-serif}
+.btp[lang=pl],.bt[lang=pl],.btpic[lang=pl],.btp[lang=ru],.bt[lang=ru],.btpic[lang=ru],.btp[lang=tr],.bt[lang=tr],.btpic[lang=tr]{--head:"BTe",system-ui,sans-serif}
 .btp[lang=ko],.bt[lang=ko],.btpic[lang=ko]{--head:"BTk","Malgun Gothic",sans-serif;word-break:keep-all}
 .btp[lang=ja],.bt[lang=ja],.btpic[lang=ja]{--head:"BTj","Hiragino Sans",sans-serif;line-break:strict}
 .btp[lang=zh-TW],.bt[lang=zh-TW],.btpic[lang=zh-TW]{--head:"BTt","PingFang TC","Microsoft JhengHei",sans-serif;line-break:strict}
@@ -78,3 +80,4 @@
 .btemb,.btemb body{height:100%;background:#150d3d}.btemb .bt:not(.res){min-height:100vh;border:0;border-radius:0}.btemb .btwrap{padding:0;max-width:none}
 .btpic{position:fixed;inset:0;z-index:99;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px;background:rgba(18,10,53,.93);text-align:center}.btpic img{max-width:92vw;max-height:calc(100svh - 190px);border-radius:18px;-webkit-touch-callout:default;user-select:auto}.btpic p{margin:0;font-size:16px}@media (hover:hover) and (pointer:fine){.btpic p{display:none}}.btpic>div{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center}
 @media (prefers-reduced-motion:reduce){.bt *,.bt{animation:none!important;transition:none!important}}
+@media (max-width:760px){.btp[lang=pl] .btgrid b,.btp[lang=ru] .btgrid b{font-size:15px}}
