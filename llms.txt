@@ -11,7 +11,7 @@ All six games are free on Google Play, with ads and optional purchases. They are
 - [Gravoku: Gravity Block Puzzle](https://dldlstjq1212-spec.github.io/gravoku/): An 8x8 block puzzle where you can tilt the whole board and let every block fall. Summary for AI tools: https://dldlstjq1212-spec.github.io/gravoku/llms.txt
 - [MAXOUT: Idle RPG Squad](https://dldlstjq1212-spec.github.io/maxout/): An idle RPG. A five-hero squad auto-battles through endless rift stages and bosses; collect and upgrade gear, and the squad keeps fighting while the game is closed. Includes optional random gear boxes with drop rates shown in the shop. Summary for AI tools: https://dldlstjq1212-spec.github.io/maxout/llms.txt
 - [Sunset Chef: Food Cooking Game](https://play.google.com/store/apps/details?id=com.isleestudio.sunsetchef): A time-management cooking game on a seaside terrace at sunset. Grill steaks, add salad or sauce, pour lemonade and serve guests before they lose patience; upgrade and decorate the restaurant.
-- [Lucid Dream Hero: Action RPG](https://dldlstjq1212-spec.github.io/luciddreamhero/): A one-thumb offline action RPG set in a dream. 30 islands and 30 bosses based on everyday annoyances (Monday Morning, Endless Meeting, The 3 A.M. Mosquito); every attack is marked on the ground so you can dodge it. Includes optional random gear boxes with odds shown in the game. Summary for AI tools: https://dldlstjq1212-spec.github.io/luciddreamhero/llms.txt
+- [Lucid Dream Hero: Action RPG](https://dldlstjq1212-spec.github.io/luciddreamhero/): A one-thumb offline action RPG set in a dream. 50 islands and 50 bosses based on everyday annoyances (Monday Morning, Endless Meeting, The 3 A.M. Mosquito); every attack is marked on the ground so you can dodge it. Includes optional random gear boxes with odds shown in the game. Summary for AI tools: https://dldlstjq1212-spec.github.io/luciddreamhero/llms.txt
 
 ## Free in the browser
 
@@ -35,6 +35,9 @@ All six games are free on Google Play, with ads and optional purchases. They are
 - [What Monster Is Your Name?](https://dldlstjq1212-spec.github.io/luciddreamhero/nightmare-monster/): free monster generator; a name picks one of 864 3D nightmare monsters built from the game's own models, then you can change body, head, face and color and save the card; English, Korean, Japanese, Traditional Chinese, Spanish, Brazilian Portuguese
 - [Clock-out timer](https://dldlstjq1212-spec.github.io/luciddreamhero/clock-out/): free workday countdown; set your start and finish and the time left becomes the HP of that day's boss from the game, with the countdown in the tab title and optional earnings so far; ten languages
 - [7 Common Nightmares](https://dldlstjq1212-spec.github.io/luciddreamhero/common-nightmares/): what sleep studies found about exam, chase, falling, late, teeth, sleep paralysis and work dreams, with sources, plus how imagery rehearsal changes a recurring nightmare; English, Korean, Japanese, Traditional Chinese, Spanish, Brazilian Portuguese
+- [2027 monster calendar](https://dldlstjq1212-spec.github.io/luciddreamhero/monster-calendar-2027/): free printable 2027 calendar in 8 languages (13-page PDF) where every month is a boss and every day is one block of its health bar; matching [phone and PC wallpapers](https://dldlstjq1212-spec.github.io/luciddreamhero/calendar-wallpaper-2027/)
+- [Monster coloring pages](https://dldlstjq1212-spec.github.io/luciddreamhero/monster-coloring-pages/): 12 free printable PDFs that can also be colored online
+- [Perler bead patterns](https://dldlstjq1212-spec.github.io/luciddreamhero/perler-bead-patterns/): 8 free small monster patterns with bead counts
 
 ## Optional
 
