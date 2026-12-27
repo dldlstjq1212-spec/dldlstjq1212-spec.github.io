@@ -119,6 +119,11 @@ https://dldlstjq1212-spec.github.io/luciddreamhero/es/2027-bingo-card/
 https://dldlstjq1212-spec.github.io/luciddreamhero/pt-br/2027-bingo-card/
 https://dldlstjq1212-spec.github.io/luciddreamhero/de/2027-bingo-card/
 https://dldlstjq1212-spec.github.io/luciddreamhero/fr/2027-bingo-card/
+https://dldlstjq1212-spec.github.io/luciddreamhero/reaction-gifs/
+https://dldlstjq1212-spec.github.io/luciddreamhero/ko/reaction-gifs/
+https://dldlstjq1212-spec.github.io/luciddreamhero/ja/reaction-gifs/
+https://dldlstjq1212-spec.github.io/luciddreamhero/zh-TW/reaction-gifs/
+https://dldlstjq1212-spec.github.io/luciddreamhero/es/reaction-gifs/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ko/videos/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ko/videos/review/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ko/videos/devlog/
