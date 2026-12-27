@@ -30,7 +30,7 @@ The coat color calculators follow published genetics (UC Davis Veterinary Geneti
 ## Facts
 
 - Game: Pawlings: Dog & Cat Family
-- Developer: hro_studio, South Korea
+- Developer: HRO Games, South Korea
 - Released: November 30, 2026
 - Platform: Android (Google Play)
 - Genre: Idle pet breeding, cozy simulation

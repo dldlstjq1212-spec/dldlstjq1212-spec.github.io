@@ -28,7 +28,7 @@ There are no hearts or energy to wait for, and the game works offline.
 ## Facts
 
 - Game: Gravoku: Gravity Block Puzzle
-- Developer: hro_studio, South Korea
+- Developer: HRO Games, South Korea
 - Released: November 29, 2026
 - Platform: Android (Google Play)
 - Genre: Block puzzle

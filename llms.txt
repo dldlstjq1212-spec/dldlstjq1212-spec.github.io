@@ -1,6 +1,6 @@
-# islee studio
+# HRO Games
 
-> islee studio (hro_studio on Google Play) makes small Android games, plus free tools and puzzles that run in the browser without an account. Based in South Korea. Contact: islee.studio@gmail.com
+> HRO Games makes small Android games, plus free tools and puzzles that run in the browser without an account. Based in South Korea. Contact: islee.studio@gmail.com
 
 All six games are free on Google Play, with ads and optional purchases. They are Android only. The browser pages below work on any device.
 
