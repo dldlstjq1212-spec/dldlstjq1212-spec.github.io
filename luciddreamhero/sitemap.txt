@@ -135,6 +135,10 @@ https://dldlstjq1212-spec.github.io/luciddreamhero/rule-horror/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ja/rule-horror/
 https://dldlstjq1212-spec.github.io/luciddreamhero/zh-TW/rule-horror/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ko/rule-horror/
+https://dldlstjq1212-spec.github.io/luciddreamhero/count-sheep/
+https://dldlstjq1212-spec.github.io/luciddreamhero/ja/count-sheep/
+https://dldlstjq1212-spec.github.io/luciddreamhero/zh-TW/count-sheep/
+https://dldlstjq1212-spec.github.io/luciddreamhero/ko/count-sheep/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ko/videos/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ko/videos/review/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ko/videos/devlog/
