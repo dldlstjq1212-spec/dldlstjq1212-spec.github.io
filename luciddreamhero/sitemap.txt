@@ -131,6 +131,7 @@ https://dldlstjq1212-spec.github.io/luciddreamhero/nightmare-check/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ja/nightmare-check/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ko/nightmare-check/
 https://dldlstjq1212-spec.github.io/luciddreamhero/zh-TW/nightmare-check/
+https://dldlstjq1212-spec.github.io/luciddreamhero/rule-horror/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ja/rule-horror/
 https://dldlstjq1212-spec.github.io/luciddreamhero/zh-TW/rule-horror/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ko/rule-horror/
