@@ -80,10 +80,6 @@ https://dldlstjq1212-spec.github.io/luciddreamhero/es/monster-coloring-pages/
 https://dldlstjq1212-spec.github.io/luciddreamhero/pt-br/monster-coloring-pages/
 https://dldlstjq1212-spec.github.io/luciddreamhero/de/monster-coloring-pages/
 https://dldlstjq1212-spec.github.io/luciddreamhero/fr/monster-coloring-pages/
-https://dldlstjq1212-spec.github.io/luciddreamhero/bosses/
-https://dldlstjq1212-spec.github.io/luciddreamhero/ko/bosses/
-https://dldlstjq1212-spec.github.io/luciddreamhero/ja/bosses/
-https://dldlstjq1212-spec.github.io/luciddreamhero/zh-TW/bosses/
 https://dldlstjq1212-spec.github.io/luciddreamhero/monster-calendar-2027/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ko/monster-calendar-2027/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ja/monster-calendar-2027/
@@ -127,6 +123,14 @@ https://dldlstjq1212-spec.github.io/luciddreamhero/baku/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ja/baku/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ko/baku/
 https://dldlstjq1212-spec.github.io/luciddreamhero/zh-TW/baku/
+https://dldlstjq1212-spec.github.io/luciddreamhero/bosses/
+https://dldlstjq1212-spec.github.io/luciddreamhero/ko/bosses/
+https://dldlstjq1212-spec.github.io/luciddreamhero/ja/bosses/
+https://dldlstjq1212-spec.github.io/luciddreamhero/zh-TW/bosses/
+https://dldlstjq1212-spec.github.io/luciddreamhero/nightmare-check/
+https://dldlstjq1212-spec.github.io/luciddreamhero/ja/nightmare-check/
+https://dldlstjq1212-spec.github.io/luciddreamhero/ko/nightmare-check/
+https://dldlstjq1212-spec.github.io/luciddreamhero/zh-TW/nightmare-check/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ko/videos/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ko/videos/review/
 https://dldlstjq1212-spec.github.io/luciddreamhero/ko/videos/devlog/
