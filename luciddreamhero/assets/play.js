@@ -363,7 +363,7 @@ const sndIcon = () => { ui.snd.setAttribute('aria-pressed', String(!mute)); ui.s
 // ---------- 조작 ----------
 const at = e => { const r = root.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
 cv.addEventListener('pointerdown', e => { if (mode !== 'run') return; audio(); const [x, y] = at(e); joy = { id: e.pointerId, x, y }; try { cv.setPointerCapture(e.pointerId); } catch (e2) {} e.preventDefault(); });
-cv.addEventListener('pointermove', e => { if (!joy || joy.id !== e.pointerId) return; const [x, y] = at(e), dx = x - joy.x, dy = y - joy.y, l = Math.hypot(dx, dy), m = 44; if (l > m) { joy.x += dx / l * (l - m) * .6; joy.y += dy / l * (l - m) * .6; } const k = clamp(l / 26, 0, 1); input.x = l > 4 ? dx / l * k : 0; input.z = l > 4 ? dy / l * k : 0; });
+cv.addEventListener('pointermove', e => { if (!joy || joy.id !== e.pointerId) return; const [x, y] = at(e), dx = x - joy.x, dy = y - joy.y, l = Math.hypot(dx, dy); const k = clamp(l / 26, 0, 1); input.x = l > 4 ? dx / l * k : 0; input.z = l > 4 ? dy / l * k : 0; });
 const up = e => { if (joy && joy.id === e.pointerId) { joy = null; input.x = input.z = 0; } }; cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up); cv.addEventListener('contextmenu', e => e.preventDefault());
 addEventListener('keydown', e => {
   if (e.target && /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return; const move = /^(Arrow|Key[WASD]$)/.test(e.code);
